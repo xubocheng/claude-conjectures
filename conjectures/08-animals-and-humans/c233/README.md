@@ -1,22 +1,24 @@
-[← Claude Conjectures](../../../README.md) · [Chapter VIII: Animal and human biology](../README.md) · [Official Page ↗](https://conjectures.claude.com/genome-gazing/233)
+[← Home](../../../README.md) · [Chapter VIII: Animal and human biology](../README.md) · **[中文精译版](./README.zh.md)** / English · [Official Page ↗](https://conjectures.claude.com/genome-gazing/233)
 
 # Conjecture #233: Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves
 
 > **Sleep slow waves in MRI** — Ordinary MRI scans could pick up electrical activity in the sleeping brain directly, rather than through blood flow.
 
+**Quick Jump:** [Significance](#significance-if-true) · [Summary](#summary) · [Figure](#overview-figure) · [Evidence](#computational-evidence) · [Follow-ups](#potential-follow-ups) · [Data Sources](#data-sources--public-accessions) · [References](#references)
+
 | Field | Value |
 |---|---|
-| **ID** | `#233` (`c233`) |
-| **Status** | Conjecture |
-| **Catalog & Chapter** | Catalog I: *Genome Gazing* — Chapter VIII: Animal and human biology |
-| **Version & Release** | `v2` (first released `2026-12-17`, page updated `2026-12-17`) |
+| **ID / Status** | `#233` (`c233`) · Conjecture |
+| **Chapter** | Catalog I: *Genome Gazing* — Chapter VIII: Animal and human biology |
+| **Version** | `v2` (first released `2026-12-17`, updated `2026-12-17`) |
 | **Organisms** | Vertebrates, Humans |
 | **Topics** | Signaling and physiology |
 | **Data Modalities** | Human biology |
 | **Tools** | — |
-| **Keywords** | Neuroscience, Mammals, Magnetic resonance imaging, sleep slow waves, simultaneous EEG-fMRI, neuronal current MRI, Healthy adult humans, non-REM sleep |
-| **Evidence / Figures / Data Sources** | 4 evidence blocks · 5 figures · 3 data sources (3 accessions) · 12 references |
-| **Canonical Files** | [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+| **Contents** | 4 evidence blocks · 5 figures · 3 data sources (3 accessions) · 12 references |
+| **Files** | [`README.zh.md`](./README.zh.md) · [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+
+<sub>**Keywords:** Neuroscience · Mammals · Magnetic resonance imaging · sleep slow waves · simultaneous EEG-fMRI · neuronal current MRI · Healthy adult humans, non-REM sleep</sub>
 
 ## Significance if true
 
@@ -24,7 +26,7 @@ Functional MRI is thought to detect neuronal activity only indirectly, through d
 
 ## Summary
 
-Perhaps the best evidence yet that MRI can detect neuronal magnetic fields comes from the isolated turtle cerebellum [1]. In humans, MRI studies have reported fields from delta and theta waves [2] and signal changes during epileptic spikes [3], but results for alpha waves conflict [4][5]. A spin-lock study also reported suggestive evidence (reviewed in [1]). A public dataset of simultaneous EEG and 3-tesla MRI now shows that, during non-REM sleep, the phase (angle) of the MRI signal tracks the magnetic field predicted from slow waves in frontal EEG. In ten adults, the phase shift was estimated at 0.67 times its predicted size, and a separate reanalysis of the same dataset gave a similar value (0.64) in five additional sleepers (Fig. 1a, b). As expected for a weak magnetic field, image brightness did not track the prediction, and phase tracked it best at zero delay. The neuronal currents of slow waves may thus shift MRI phase directly, through their magnetic field (Fig. 1a).
+Perhaps the best evidence yet that MRI can detect neuronal magnetic fields comes from the isolated turtle cerebellum <sup>[[1]](#ref-1)</sup>. In humans, MRI studies have reported fields from delta and theta waves <sup>[[2]](#ref-2)</sup> and signal changes during epileptic spikes <sup>[[3]](#ref-3)</sup>, but results for alpha waves conflict <sup>[[4]](#ref-4),[[5]](#ref-5)</sup>. A spin-lock study also reported suggestive evidence (reviewed in <sup>[[1]](#ref-1)</sup>). A public dataset of simultaneous EEG and 3-tesla MRI now shows that, during non-REM sleep, the phase (angle) of the MRI signal tracks the magnetic field predicted from slow waves in frontal EEG. In ten adults, the phase shift was estimated at 0.67 times its predicted size, and a separate reanalysis of the same dataset gave a similar value (0.64) in five additional sleepers (Fig. 1a, b). As expected for a weak magnetic field, image brightness did not track the prediction, and phase tracked it best at zero delay. The neuronal currents of slow waves may thus shift MRI phase directly, through their magnetic field (Fig. 1a).
 
 ## Overview Figure
 
@@ -36,18 +38,23 @@ The neuronal magnetic field of frontal sleep slow waves may shift MRI phase (sig
 
 ### Evidence 1: Simultaneous EEG and MRI of ten adults in non-REM sleep show that MRI phase tracks the magnetic field predicted from frontal slow waves.
 
-Any phase shift from slow waves would be tiny, so functional MRI scans in a public dataset were averaged across 39 hours of sleep to detect such a shift. The magnetic field of the waves was predicted from frontal EEG, assuming a simple frontal source of current, and phase was regressed on this prediction. The resulting slope expresses the measured shift as a fraction of the predicted one. In a split-sample analysis, this slope was 0.56 ± 0.05 in the seven adults used to develop the method (Fig. 2). Applied unchanged to three held-out adults, the method gave a slope of 0.48 ± 0.05, so the association extends beyond the development data. A final analysis of all ten adults, with further corrections, put the slope at 0.67 ± 0.15 (Fig. 2). The shift also behaved as expected in six tests on the held-out adults. In particular, it peaked at zero delay, as a magnetic effect should, whereas the hemodynamic and cerebrospinal fluid oscillations that follow slow waves [6] lag by seconds. Together, the slopes and the timing support a phase shift that is locked to slow waves in these recordings.
+Any phase shift from slow waves would be tiny, so functional MRI scans in a public dataset were averaged across 39 hours of sleep to detect such a shift. The magnetic field of the waves was predicted from frontal EEG, assuming a simple frontal source of current, and phase was regressed on this prediction. The resulting slope expresses the measured shift as a fraction of the predicted one. In a split-sample analysis, this slope was 0.56 ± 0.05 in the seven adults used to develop the method (Fig. 2). Applied unchanged to three held-out adults, the method gave a slope of 0.48 ± 0.05, so the association extends beyond the development data. A final analysis of all ten adults, with further corrections, put the slope at 0.67 ± 0.15 (Fig. 2). The shift also behaved as expected in six tests on the held-out adults. In particular, it peaked at zero delay, as a magnetic effect should, whereas the hemodynamic and cerebrospinal fluid oscillations that follow slow waves <sup>[[6]](#ref-6)</sup> lag by seconds. Together, the slopes and the timing support a phase shift that is locked to slow waves in these recordings.
 
 ![Bars between no MRI phase shift at 0 and the EEG-predicted shift at 1 show slopes of 0.56 in seven development adults, 0.48 in three held-out adults and 0.67 in all ten.](figures/ev-phase-chart.svg)
 
 MRI phase tracks the magnetic field predicted from frontal EEG slow waves. EEG and MRI were recorded simultaneously during sleep. Regression slopes express the measured shift as a fraction of the predicted shift. Slopes were 0.56 ± 0.05 in seven adults used for method development, 0.48 ± 0.05 in three held-out adults, and 0.67 ± 0.15 in all ten after further corrections. Error bars show standard errors, the first two covering only scanner noise. The held-out shift peaked at zero delay but was not specific to a frontal current source.
 
-**Limitations.** Correlation with the predicted field does not establish the shift’s source. A smooth map of white matter currents explained most of the slope in held-out adults, leaving 0.10 ± 0.11 for the frontal source.
+> **Limitations:** Correlation with the predicted field does not establish the shift’s source. A smooth map of white matter currents explained most of the slope in held-out adults, leaving 0.10 ± 0.11 for the frontal source.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** OpenNeuro ds005127; Simultaneous sleep EEG; Overnight sleep fMRI
 - **Inputs** OpenNeuro dataset ds005127 provided simultaneous 61-channel EEG and 3-tesla MRI (an ordinary sequence, with phase images reconstructed from raw coil data by the dataset’s authors) from ten healthy adults. Each slept in the scanner for two nights, yielding a total of 39 hours of usable non-REM sleep.
 - **Method** MRI phase was regressed on the field that a custom program predicted from frontal EEG slow waves. The sign was checked independently of slow waves, using image shifts caused by breathing. The split-sample analysis, its six held-out tests, and the 570 further tests were specified in advance. The further tests reused data already seen, and the corrections in the final analysis were post hoc.
 - **Outputs** Phase slopes and their standard errors were obtained for the seven development adults, the three held-out adults, and, in the final analysis, all ten.
+
+</details>
 
 ### Evidence 2: A separate reanalysis of the same dataset finds the phase shift in five additional sleepers and argues against artifacts locked to heartbeat or breathing.
 
@@ -57,64 +64,79 @@ The reanalysis added five sleepers to the original ten adults and predicted the 
 
 A reanalysis of the same dataset finds the MRI phase shift in five additional sleepers and argues against artifacts locked to heartbeat or breathing. Idealized traces (left) show the swapped EEG control, taken from the same point of another cardiac and respiratory cycle. Bars (right) show slopes of MRI phase on the EEG-predicted magnetic field. The slope is 0.64 (95% interval 0.39–0.88) in the additional sleepers and 0.59 (0.43–0.76) in all 15. Swapped EEG gives 0.01 ± 0.02, whereas artifacts locked to heartbeat or breathing should leave the slope unchanged (dashed bar). Artifacts locked to slow waves remain possible.
 
-**Limitations.** The EEG swap does not exclude artifacts locked to the slow waves themselves, such as tiny movements. All sleep data came from one scanner and one scan type, so there is no independent-site replication.
+> **Limitations:** The EEG swap does not exclude artifacts locked to the slow waves themselves, such as tiny movements. All sleep data came from one scanner and one scan type, so there is no independent-site replication.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** OpenNeuro ds005127; Simultaneous sleep EEG; Waking visual fMRI
 - **Inputs** The reanalysis used simultaneous EEG and 3-tesla MRI from 15 sleepers in OpenNeuro ds005127. The search in waking people used functional MRI alone.
 - **Method** MRI phase was regressed on the EEG-predicted field, both across the 15 sleepers and in the five additional sleepers, and the regression was repeated with the swapped EEG. Slow waves that are larger over one hemisphere (lateralized waves) provided the test for movement.
 - **Outputs** A slope and its uncertainty were obtained for the 15 sleepers, the five additional sleepers, the EEG swap, and the lateralized waves.
 
+</details>
+
 ### Evidence 3: MRI magnitude images, analyzed as a control in ten adults, show that brightness does not track the predicted field.
 
-In the final analysis of the original ten adults, regression on the predicted magnetic field gave a slope of −0.03 ± 0.04 for brightness, compared with 0.67 ± 0.15 for phase (Fig. 4). This contrast is expected of a weak neuronal field, although one modeling study predicts brightness changes of up to a few percent and phase shifts that can cancel out [7]. Two other tests addressed the cause more directly in 15 sleepers, using a detailed source model that estimates the brain’s currents from all EEG channels. First, phase should track a neuronal field only along the one direction that MRI senses. The slope was indeed far larger for this direction (1.43 ± 0.12) than for the two unsensed directions (0.14 ± 0.10 and 0.20 ± 0.06). Second, a field proportional to the currents should shift phase during both halves of each wave, and phase did track both halves. The slope was 1.4 times as large for the negative half-wave as for the positive, compared with a ratio of 1.2 predicted from the unfiltered EEG. Together, these results are compatible with a neuronal field.
+In the final analysis of the original ten adults, regression on the predicted magnetic field gave a slope of −0.03 ± 0.04 for brightness, compared with 0.67 ± 0.15 for phase (Fig. 4). This contrast is expected of a weak neuronal field, although one modeling study predicts brightness changes of up to a few percent and phase shifts that can cancel out <sup>[[7]](#ref-7)</sup>. Two other tests addressed the cause more directly in 15 sleepers, using a detailed source model that estimates the brain’s currents from all EEG channels. First, phase should track a neuronal field only along the one direction that MRI senses. The slope was indeed far larger for this direction (1.43 ± 0.12) than for the two unsensed directions (0.14 ± 0.10 and 0.20 ± 0.06). Second, a field proportional to the currents should shift phase during both halves of each wave, and phase did track both halves. The slope was 1.4 times as large for the negative half-wave as for the positive, compared with a ratio of 1.2 predicted from the unfiltered EEG. Together, these results are compatible with a neuronal field.
 
 ![Under a predicted magnetic field that falls and rises, phase dials swing while brain images keep one brightness, and below a dashed bar for the predicted shift of 1, solid bars show a slope of 0.67 ± 0.15 for MRI phase against −0.03 ± 0.04 for brightness, the control, in 10 adults.](figures/ev-specificity-chart.svg)
 
 In ten sleeping adults, MRI phase (signal angle) tracks the magnetic field predicted from EEG, whereas the control, brightness (signal magnitude), does not. At left, idealized drawings follow the field, phase, and brightness over time, with angles exaggerated. At right, solid bars show slopes (± uncertainty) from regression on the predicted field, which are 0.67 ± 0.15 for phase and −0.03 ± 0.04 for brightness. The dashed bar marks the predicted phase shift, a slope of 1. A shift in phase alone is expected of a weak neuronal field, although fluid flow or small movements could also produce it.
 
-**Limitations.** The brightness control cannot distinguish a neuronal field from fluid flow or small movements. A much larger movement-like phase gradient tracked the waves, and the strictest artifact control was inconclusive in held-out adults.
+> **Limitations:** The brightness control cannot distinguish a neuronal field from fluid flow or small movements. A much larger movement-like phase gradient tracked the waves, and the strictest artifact control was inconclusive in held-out adults.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** OpenNeuro ds005127; Simultaneous sleep EEG; Overnight sleep fMRI
 - **Inputs** The controls used EEG, phase images, and magnitude images of the original ten adults, including the three held out, and recordings of 15 sleepers from the same dataset (OpenNeuro ds005127).
 - **Method** Brightness was regressed on the field of the frontal source, and phase was fitted for each field direction and each half-wave. Unsensed directions served as negative controls except with the frontal source, whose unsensed (front–back) and sensed fields are similar in shape but opposite in sign. The 15-sleeper analysis was specified after the results for the original ten were known, and the detailed source model was tuned on seven of those ten. The further analysis (15 sleepers, 64 hours of sleep) used all EEG channels to predict the field without fitting to the images. The strictest control used a combination of artifact regressors.
 - **Outputs** The analyses gave brightness slopes for all ten adults and for the three held out, the strength of fit for each field direction, and a phase slope for each half-wave.
 
+</details>
+
 ### Evidence 4: Maps of each sleeper’s own functional networks predict the phase shift better than average maps, and a related shift appears in waking people after they see letters.
 
-Slow waves look smooth on the scalp, but their currents may follow functional networks, whose layout differs between people. In patients, the correlation pattern of slow potentials recorded on the brain resembled that of spontaneous functional MRI signals, even in deep sleep [8]. To test whether the currents follow functional networks, the magnetic field’s fine detail was predicted from the EEG and a map of each sleeper’s own networks. In the original ten adults, the measured phase shift was 0.61 times the predicted one (95% interval 0.47–0.74). When both kinds of map were fitted together, the slope was 0.57 for own networks and 0.12 for the average networks of the other sleepers (Fig. 5a). In the five additional sleepers, own networks alone gave 0.64 (0.51–0.77). A separate analysis of the same sleepers had also found this link (0.44 ± 0.06; 14 of 15 people). The shift in sleep also had opposite signs on the two walls of the cortical folds, as if current circled inside each wall. Waking people who saw letters and were scanned without EEG on four other scanners showed this pattern too. It appeared within half a second of a letter (Fig. 5b), whereas the blood response peaked at four seconds. The pattern had the same sign in 93 of 119 people and was about as strong in 79 others. Phase may thus carry a trace of cortical currents in waking people as well.
+Slow waves look smooth on the scalp, but their currents may follow functional networks, whose layout differs between people. In patients, the correlation pattern of slow potentials recorded on the brain resembled that of spontaneous functional MRI signals, even in deep sleep <sup>[[8]](#ref-8)</sup>. To test whether the currents follow functional networks, the magnetic field’s fine detail was predicted from the EEG and a map of each sleeper’s own networks. In the original ten adults, the measured phase shift was 0.61 times the predicted one (95% interval 0.47–0.74). When both kinds of map were fitted together, the slope was 0.57 for own networks and 0.12 for the average networks of the other sleepers (Fig. 5a). In the five additional sleepers, own networks alone gave 0.64 (0.51–0.77). A separate analysis of the same sleepers had also found this link (0.44 ± 0.06; 14 of 15 people). The shift in sleep also had opposite signs on the two walls of the cortical folds, as if current circled inside each wall. Waking people who saw letters and were scanned without EEG on four other scanners showed this pattern too. It appeared within half a second of a letter (Fig. 5b), whereas the blood response peaked at four seconds. The pattern had the same sign in 93 of 119 people and was about as strong in 79 others. Phase may thus carry a trace of cortical currents in waking people as well.
 
 ![Two bar charts show that sleepers' own networks predict MRI phase shifts better than average networks and that a related shift appears in waking adults after letters, although another field model found no similar shift.](figures/ev-networks-chart.svg)
 
 Sleepers' own networks predicted MRI phase shifts better than average networks (post hoc). (a) Slopes in ten sleepers were 0.57 (own) and 0.12 (average) fitted together. Own networks alone gave 0.61, and 0.64 in five others. (b) In waking adults, a related pattern measured 33 µV·mm per 1% brightness before letters and 345 at 0.1–0.4 seconds afterward. Over 0.1–0.9 seconds, it measured 329 (119 adults) and 324 (79 others). Another field model found no similar shift in 61 held-out adults. Whiskers show 95% intervals.
 
-**Limitations.** The network test was chosen after the results in the original ten adults were known. Analyses of the same letter scans with other models of the field disagree, and one found no similar shift in a held-out group of 61 people.
+> **Limitations:** The network test was chosen after the results in the original ten adults were known. Analyses of the same letter scans with other models of the field disagree, and one found no similar shift in a held-out group of 61 people.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Overnight sleep fMRI; Simultaneous sleep EEG; Waking visual fMRI
 - **Inputs** The sleep analyses used simultaneous EEG and 3-tesla MRI from the original ten adults and the five additional sleepers (ds005127). The letter task used functional MRI alone, from 198 waking adults on four other 3-tesla scanners (ds008792).
 - **Method** Functional networks were mapped from correlations in image brightness, and MRI phase was regressed on the magnetic field predicted from these maps and the EEG. This network test was post hoc. For the letter task, the field was predicted from the folds of the cortex whose brightness responded to letters. The code was rerun independently on the five additional sleepers and on 79 waking people whose data were not seen during development.
 - **Outputs** The analyses gave phase slopes for each sleeper’s own networks and for average networks, along with the strength, sign, and timing of the pattern in the cortical folds.
 
-## Potential follow-ups
+</details>
+
+## Potential Follow-ups
 
 *If the magnetic field of slow waves in the sleeping human brain shifts MRI phase…*
 
-1. **Does each brain region’s slow-wave current set the size of its own blood-flow response?** Waves of blood flow may help clear waste from the sleeping brain, but what controls them is unsettled. In humans, neural slow waves precede blood-flow oscillations coupled to cerebrospinal fluid flow [6], yet brain-wide arousal signals might trigger all three. In monkey visual cortex, blood responses track local electrical activity in a site-specific way [9], and within each human brain region they might grow with the currents that shift MRI phase. Such coupling could mean that each region’s slow waves help regulate its own fluid exchange.
-2. **Do slow waves arising near the lateral sulci begin in the buried insula or in the overlying cortex?** Where slow waves start may reveal what pushes the cortex into deep sleep. In humans, scalp waves start more often in prefrontal regions [10], yet EEG modeling finds diffuse hot spots of origin around the lateral sulci [11], the folds hiding the insula. Averaged MRI phase, which indicated where currents flowed [12] in isolated turtle cerebellum, is measurable at depth and might reveal insular currents preceding those in overlying cortex. That order could mean that the insula, which senses bodily states, helps launch slow waves.
+1. **Does each brain region’s slow-wave current set the size of its own blood-flow response?** Waves of blood flow may help clear waste from the sleeping brain, but what controls them is unsettled. In humans, neural slow waves precede blood-flow oscillations coupled to cerebrospinal fluid flow <sup>[[6]](#ref-6)</sup>, yet brain-wide arousal signals might trigger all three. In monkey visual cortex, blood responses track local electrical activity in a site-specific way <sup>[[9]](#ref-9)</sup>, and within each human brain region they might grow with the currents that shift MRI phase. Such coupling could mean that each region’s slow waves help regulate its own fluid exchange.
+2. **Do slow waves arising near the lateral sulci begin in the buried insula or in the overlying cortex?** Where slow waves start may reveal what pushes the cortex into deep sleep. In humans, scalp waves start more often in prefrontal regions <sup>[[10]](#ref-10)</sup>, yet EEG modeling finds diffuse hot spots of origin around the lateral sulci <sup>[[11]](#ref-11)</sup>, the folds hiding the insula. Averaged MRI phase, which indicated where currents flowed <sup>[[12]](#ref-12)</sup> in isolated turtle cerebellum, is measurable at depth and might reveal insular currents preceding those in overlying cortex. That order could mean that the insula, which senses bodily states, helps launch slow waves.
 
 ## References
 
-1. Roth 2023, Sensors. “Can MRI Be Used as a Sensor to Record Neural Activity?” This review judged the isolated turtle cerebellum study possibly the best evidence yet for direct neuronal current detection. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC9918955/)
-2. Chow et al. 2021, IEEE Access. “Investigating the Axonal Magnetic Fields Corresponding to Delta and Theta Waves in the Human Brain Using Direct Detection MRI.” In 3-tesla echo-planar scans of 15 volunteers with closed eyes, the authors reported the magnetic fields of delta and theta waves. [Link](https://doi.org/10.1109/access.2021.3120711)
-3. Sundaram et al. 2010, Magnetic Resonance in Medicine. “Fast human brain magnetic resonance responses associated with epileptiform spikes.” Reported MRI phase and magnitude changes concurrent with EEG spikes in epilepsy. [Link](https://doi.org/10.1002/mrm.22561)
-4. Konn et al. 2004, Magnetic Resonance Imaging. “Initial attempts at directly detecting alpha wave activity in the brain using MRI.” The study made initial attempts to detect alpha wave activity in the human brain directly with MRI, and its data were consistent with detection in three of four people. [Link](https://doi.org/10.1016/j.mri.2004.10.012)
-5. Mandelkow et al. 2007, NeuroImage. “Heart beats brain: The problem of detecting alpha waves by neuronal current imaging in joint EEG–MRI experiments.” Simultaneous EEG and MRI showed no sign of alpha waves, and heartbeat artifacts affected both signals. [Link](https://doi.org/10.1016/j.neuroimage.2007.04.034)
-6. Fultz et al. 2019, Science. “Coupled electrophysiological, hemodynamic, and cerebrospinal fluid oscillations in human sleep.” Simultaneous EEG and accelerated fMRI in sleeping humans showed neural slow waves during NREM sleep were followed by hemodynamic oscillations coupled to macroscopic CSF flow waves. [Link](https://doi.org/10.1126/science.aax5440)
-7. Xue et al. 2006, NeuroImage. “Direct MRI detection of neuronal magnetic fields in the brain: Theoretical modeling.” Modeled MRI magnitude and phase changes from the magnetic fields of synchronously active dendrites and axons. [Link](https://doi.org/10.1016/j.neuroimage.2005.12.041)
-8. He et al. 2008, Proceedings of the National Academy of Sciences. “Electrophysiological correlates of the brain's intrinsic large-scale functional architecture.” Slow cortical potentials recorded on the human brain had a correlation structure similar to that of spontaneous fMRI fluctuations across wakefulness, slow-wave sleep, and REM sleep. [Link](https://doi.org/10.1073/pnas.0807010105)
-9. Logothetis et al. 2001, Nature. “Neurophysiological investigation of the basis of the fMRI signal.” In monkey visual cortex, local field potentials gave a better estimate of the blood-oxygen MRI response than did multiunit spiking. [Link](https://doi.org/10.1038/35084005)
-10. Massimini et al. 2004, Journal of Neuroscience. “The Sleep Slow Oscillation as a Traveling Wave.” In high-density EEG of sleeping humans, slow oscillations originated more frequently in prefrontal–orbitofrontal regions and traveled over the scalp from front to back. [Link](https://doi.org/10.1523/jneurosci.1318-04.2004)
-11. Murphy et al. 2009, Proceedings of the National Academy of Sciences. “Source modeling sleep slow waves.” Source modeling of high-density EEG found that individual slow waves had distinct cortical origins, which together formed diffuse hot spots centered on the lateral sulci. [Link](https://doi.org/10.1073/pnas.0807933106)
-12. Sundaram et al. 2016, NeuroImage. “Direct neural current imaging in an intact cerebellum with magnetic resonance imaging.” In stimulated, isolated turtle cerebellum, MRI phase shifts matched the time course of local field potentials, and the distribution of neuronal current was estimated from an averaged phase map. [Link](https://doi.org/10.1016/j.neuroimage.2016.01.059)
+1. <a id="ref-1"></a>Roth 2023, Sensors. “Can MRI Be Used as a Sensor to Record Neural Activity?” This review judged the isolated turtle cerebellum study possibly the best evidence yet for direct neuronal current detection. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC9918955/)
+2. <a id="ref-2"></a>Chow et al. 2021, IEEE Access. “Investigating the Axonal Magnetic Fields Corresponding to Delta and Theta Waves in the Human Brain Using Direct Detection MRI.” In 3-tesla echo-planar scans of 15 volunteers with closed eyes, the authors reported the magnetic fields of delta and theta waves. [Link](https://doi.org/10.1109/access.2021.3120711)
+3. <a id="ref-3"></a>Sundaram et al. 2010, Magnetic Resonance in Medicine. “Fast human brain magnetic resonance responses associated with epileptiform spikes.” Reported MRI phase and magnitude changes concurrent with EEG spikes in epilepsy. [Link](https://doi.org/10.1002/mrm.22561)
+4. <a id="ref-4"></a>Konn et al. 2004, Magnetic Resonance Imaging. “Initial attempts at directly detecting alpha wave activity in the brain using MRI.” The study made initial attempts to detect alpha wave activity in the human brain directly with MRI, and its data were consistent with detection in three of four people. [Link](https://doi.org/10.1016/j.mri.2004.10.012)
+5. <a id="ref-5"></a>Mandelkow et al. 2007, NeuroImage. “Heart beats brain: The problem of detecting alpha waves by neuronal current imaging in joint EEG–MRI experiments.” Simultaneous EEG and MRI showed no sign of alpha waves, and heartbeat artifacts affected both signals. [Link](https://doi.org/10.1016/j.neuroimage.2007.04.034)
+6. <a id="ref-6"></a>Fultz et al. 2019, Science. “Coupled electrophysiological, hemodynamic, and cerebrospinal fluid oscillations in human sleep.” Simultaneous EEG and accelerated fMRI in sleeping humans showed neural slow waves during NREM sleep were followed by hemodynamic oscillations coupled to macroscopic CSF flow waves. [Link](https://doi.org/10.1126/science.aax5440)
+7. <a id="ref-7"></a>Xue et al. 2006, NeuroImage. “Direct MRI detection of neuronal magnetic fields in the brain: Theoretical modeling.” Modeled MRI magnitude and phase changes from the magnetic fields of synchronously active dendrites and axons. [Link](https://doi.org/10.1016/j.neuroimage.2005.12.041)
+8. <a id="ref-8"></a>He et al. 2008, Proceedings of the National Academy of Sciences. “Electrophysiological correlates of the brain's intrinsic large-scale functional architecture.” Slow cortical potentials recorded on the human brain had a correlation structure similar to that of spontaneous fMRI fluctuations across wakefulness, slow-wave sleep, and REM sleep. [Link](https://doi.org/10.1073/pnas.0807010105)
+9. <a id="ref-9"></a>Logothetis et al. 2001, Nature. “Neurophysiological investigation of the basis of the fMRI signal.” In monkey visual cortex, local field potentials gave a better estimate of the blood-oxygen MRI response than did multiunit spiking. [Link](https://doi.org/10.1038/35084005)
+10. <a id="ref-10"></a>Massimini et al. 2004, Journal of Neuroscience. “The Sleep Slow Oscillation as a Traveling Wave.” In high-density EEG of sleeping humans, slow oscillations originated more frequently in prefrontal–orbitofrontal regions and traveled over the scalp from front to back. [Link](https://doi.org/10.1523/jneurosci.1318-04.2004)
+11. <a id="ref-11"></a>Murphy et al. 2009, Proceedings of the National Academy of Sciences. “Source modeling sleep slow waves.” Source modeling of high-density EEG found that individual slow waves had distinct cortical origins, which together formed diffuse hot spots centered on the lateral sulci. [Link](https://doi.org/10.1073/pnas.0807933106)
+12. <a id="ref-12"></a>Sundaram et al. 2016, NeuroImage. “Direct neural current imaging in an intact cerebellum with magnetic resonance imaging.” In stimulated, isolated turtle cerebellum, MRI phase shifts matched the time course of local field potentials, and the distribution of neuronal current was estimated from an averaged phase map. [Link](https://doi.org/10.1016/j.neuroimage.2016.01.059)
 
 ## Data Sources & Public Accessions
 
@@ -122,19 +144,19 @@ Sleepers' own networks predicted MRI phase shifts better than average networks (
 
 Overnight 3-tesla fMRI runs with phase images from sleeping healthy adults
 
-- [ds005127](https://openneuro.org/datasets/ds005127)
+**Accessions:** [`ds005127`](https://openneuro.org/datasets/ds005127)
 
 ### Simultaneous sleep EEG
 
 61-channel EEG recorded during the same overnight scans, with sleep staging
 
-- [ds005127](https://openneuro.org/datasets/ds005127)
+**Accessions:** [`ds005127`](https://openneuro.org/datasets/ds005127)
 
 ### Waking visual fMRI
 
 Waking fMRI during a letter task without EEG; 61 people held out
 
-- [ds008792](https://openneuro.org/datasets/ds008792)
+**Accessions:** [`ds008792`](https://openneuro.org/datasets/ds008792)
 
 ### Acknowledgment
 
@@ -146,12 +168,15 @@ Overnight sleep fMRI: Picchioni, Duyn, and de Zwart (CC BY 4.0), doi:10.18112/op
 
 ## Related Conjectures
 
-- [#273 — Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals](../../08-animals-and-humans/c273/README.md) *(Chapter VIII: Animal and human biology)*
-- [#22 — Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family](../../08-animals-and-humans/c022/README.md) *(Chapter VIII: Animal and human biology)*
-- [#281 — A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin](../../08-animals-and-humans/c281/README.md) *(Chapter VIII: Animal and human biology)*
-- [#237 — Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*](../../05-genome-rearrangement/c237/README.md) *(Chapter V: Genome rearrangement and chromosome biology)*
+- [#273 — Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals](../../08-animals-and-humans/c273/README.md) ([中文版](../../08-animals-and-humans/c273/README.zh.md)) *(Chapter VIII: Animal and human biology)*
+- [#22 — Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family](../../08-animals-and-humans/c022/README.md) ([中文版](../../08-animals-and-humans/c022/README.zh.md)) *(Chapter VIII: Animal and human biology)*
+- [#281 — A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin](../../08-animals-and-humans/c281/README.md) ([中文版](../../08-animals-and-humans/c281/README.zh.md)) *(Chapter VIII: Animal and human biology)*
+- [#237 — Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*](../../05-genome-rearrangement/c237/README.md) ([中文版](../../05-genome-rearrangement/c237/README.zh.md)) *(Chapter V: Genome rearrangement and chromosome biology)*
 
 ## Local Assets (SHA-256 Verified)
+
+<details>
+<summary><strong>View all 6 verified figure/asset files</strong></summary>
 
 | File | Kind | Size | SHA-256 |
 |---|---|---:|---|
@@ -161,6 +186,8 @@ Overnight sleep fMRI: Picchioni, Duyn, and de Zwart (CC BY 4.0), doi:10.18112/op
 | [`figures/ev-replication-chart.svg`](./figures/ev-replication-chart.svg) | `evidence_figure` | 21.2 KB | `4e025463cac6085c…` |
 | [`figures/ev-specificity-chart.svg`](./figures/ev-specificity-chart.svg) | `evidence_figure` | 23.1 KB | `f804e77b6c7d99bb…` |
 | [`share.png`](./share.png) | `share_card` | 49.2 KB | `35fd1a04cac4a752…` |
+
+</details>
 
 ## Citation
 

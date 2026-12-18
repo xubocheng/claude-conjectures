@@ -1,22 +1,24 @@
-[← Claude Conjectures](../../../README.md) · [Chapter VIII: Animal and human biology](../README.md) · [Official Page ↗](https://conjectures.claude.com/genome-gazing/220)
+[← Home](../../../README.md) · [Chapter VIII: Animal and human biology](../README.md) · **[中文精译版](./README.zh.md)** / English · [Official Page ↗](https://conjectures.claude.com/genome-gazing/220)
 
 # Conjecture #220: The translated ORF cXnorep39 may be an extra retroviral gene retained by monkeys and possibly apes
 
 > **Candidate retroviral microprotein** — An 89-codon reading frame in an X-linked provirus remains open in 158 of 160 monkey and ape species and is translated by human ribosomes.
 
+**Quick Jump:** [Significance](#significance-if-true) · [Summary](#summary) · [Figure](#overview-figure) · [Evidence](#computational-evidence) · [Follow-ups](#potential-follow-ups) · [Data Sources](#data-sources--public-accessions) · [References](#references)
+
 | Field | Value |
 |---|---|
-| **ID** | `#220` (`c220`) |
-| **Status** | Conjecture |
-| **Catalog & Chapter** | Catalog I: *Genome Gazing* — Chapter VIII: Animal and human biology |
-| **Version & Release** | `v3` (first released `2026-12-16`, page updated `2026-12-17`) |
+| **ID / Status** | `#220` (`c220`) · Conjecture |
+| **Chapter** | Catalog I: *Genome Gazing* — Chapter VIII: Animal and human biology |
+| **Version** | `v3` (first released `2026-12-16`, updated `2026-12-17`) |
 | **Organisms** | Vertebrates, Humans, Eukaryotic viruses |
 | **Topics** | Mobile elements, Horizontal transfer, Gene evolution |
 | **Data Modalities** | Animals, Genes and RNA, Evolution, Proteins, DNA reads, Genomes |
 | **Tools** | — |
-| **Keywords** | Mobile genetic elements, Horizontal gene transfer, Gene gain and loss, Domesticated genes, Microproteins, Retroelements, Mammals, Genome evolution, Virology, Endogenous retroviruses, Primates, Apes and monkeys; rodents; endogenous retroviruses |
-| **Evidence / Figures / Data Sources** | 4 evidence blocks · 3 figures · 7 data sources (346 accessions) · 16 references |
-| **Canonical Files** | [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+| **Contents** | 4 evidence blocks · 3 figures · 7 data sources (346 accessions) · 16 references |
+| **Files** | [`README.zh.md`](./README.zh.md) · [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+
+<sub>**Keywords:** Mobile genetic elements · Horizontal gene transfer · Gene gain and loss · Domesticated genes · Microproteins · Retroelements · Mammals · Genome evolution · Virology · Endogenous retroviruses · Primates · Apes and monkeys; rodents; endogenous retroviruses</sub>
 
 ## Significance if true
 
@@ -24,7 +26,7 @@ Mammals have co-opted several retroviral genes, including the syncytins that hel
 
 ## Summary
 
-Most retroviral open reading frames (ORFs) in the human genome are short and presumed nonfunctional [1], although monkeys and apes have conserved some [2], including an extra ORF upstream of *gag* [3]. The 89-codon ORF cXnorep39, detected sporadically by ribosome profiling [4][5][6], has likewise been reported as intact and constrained in these primates [7]. Genome sequences now place it in an X-linked provirus, in a frame separate from those of *pol* and *env* (Fig. 1a), and reveal relatives in other endogenous retroviruses. Across 160 monkey and ape species not used to identify it, cXnorep39 has acquired a single fixed frame-breaking mutation, compared with 15.8 expected without selection. It has also accumulated nonsynonymous substitutions at only about half the neutral rate, and pooled ribosome footprints show that human cells translate the ORF (Fig. 1b, c). Thus, cXnorep39 may be an extra retroviral gene encoding a microprotein that monkeys, and possibly apes, have retained for about 40 million years.
+Most retroviral open reading frames (ORFs) in the human genome are short and presumed nonfunctional <sup>[[1]](#ref-1)</sup>, although monkeys and apes have conserved some <sup>[[2]](#ref-2)</sup>, including an extra ORF upstream of *gag* <sup>[[3]](#ref-3)</sup>. The 89-codon ORF cXnorep39, detected sporadically by ribosome profiling <sup>[[4]](#ref-4),[[5]](#ref-5),[[6]](#ref-6)</sup>, has likewise been reported as intact and constrained in these primates <sup>[[7]](#ref-7)</sup>. Genome sequences now place it in an X-linked provirus, in a frame separate from those of *pol* and *env* (Fig. 1a), and reveal relatives in other endogenous retroviruses. Across 160 monkey and ape species not used to identify it, cXnorep39 has acquired a single fixed frame-breaking mutation, compared with 15.8 expected without selection. It has also accumulated nonsynonymous substitutions at only about half the neutral rate, and pooled ribosome footprints show that human cells translate the ORF (Fig. 1b, c). Thus, cXnorep39 may be an extra retroviral gene encoding a microprotein that monkeys, and possibly apes, have retained for about 40 million years.
 
 ## Overview Figure
 
@@ -36,81 +38,101 @@ The open reading frame (ORF) cXnorep39 may be an extra retroviral gene retained 
 
 ### Evidence 1: Whole-genome sequences show that cXnorep39 has remained open in nearly all monkeys and apes tested, acquiring far fewer frame-breaking mutations than chance predicts.
 
-Comparison with annotated human proviruses [8] placed cXnorep39, previously classed as young and transposon-derived [9], in the X-linked provirus LTR46_Xq11.1. There, the 89-codon ORF lies at the *pol*–*env* junction (Fig. 1a), within an exon of the long noncoding RNA *LINC01278*. Without selection, the ORF should have accumulated premature stops, frameshifts, and other frame-breaking mutations at the rate predicted from neighboring DNA. Because the conservation of cXnorep39 was originally identified in 17 species, these mutations were counted only in other monkey and ape lineages, using contigs assembled from public sequencing reads. The ORF was open in 158 of the 160 species scored, and the two exceptions, *Colobus guereza* and *C. angolensis*, carry the same LINE-1 insertion (Fig. 2a). Thus, only one frame-breaking mutation had become fixed where 15.8 were expected (*P* = 2 × 10⁻⁶, or 0.008 allowing for overdispersion; Fig. 2b). By contrast, flanking windows of equal length had each acquired 5–29 such mutations (Fig. 2b). Selection may therefore have kept the frame open, at least in monkeys.
+Comparison with annotated human proviruses <sup>[[8]](#ref-8)</sup> placed cXnorep39, previously classed as young and transposon-derived <sup>[[9]](#ref-9)</sup>, in the X-linked provirus LTR46_Xq11.1. There, the 89-codon ORF lies at the *pol*–*env* junction (Fig. 1a), within an exon of the long noncoding RNA *LINC01278*. Without selection, the ORF should have accumulated premature stops, frameshifts, and other frame-breaking mutations at the rate predicted from neighboring DNA. Because the conservation of cXnorep39 was originally identified in 17 species, these mutations were counted only in other monkey and ape lineages, using contigs assembled from public sequencing reads. The ORF was open in 158 of the 160 species scored, and the two exceptions, *Colobus guereza* and *C. angolensis*, carry the same LINE-1 insertion (Fig. 2a). Thus, only one frame-breaking mutation had become fixed where 15.8 were expected (*P* = 2 × 10⁻⁶, or 0.008 allowing for overdispersion; Fig. 2b). By contrast, flanking windows of equal length had each acquired 5–29 such mutations (Fig. 2b). Selection may therefore have kept the frame open, at least in monkeys.
 
 ![A macaque and a gorilla stand over an unbroken cXnorep39 (158 species) and a Colobus monkey over a copy split by LINE-1 (2 species), beside three bars in which the ORF's single fixed frame break falls far short of the expected 15.8 and below every flanking window (5–29).](figures/ev-openness-chart.svg)
 
 The cXnorep39 reading frame has rarely broken, so selection may have kept it open, at least in monkeys. (a) The frame is open in 158 of 160 monkey and ape species not used to identify it. Two *Colobus* species share one LINE-1 insertion. (b) Bars count fixed frame-breaking mutations, such as premature stops and frameshifts, across the 160 species. Ten control windows of flanking DNA, each as long as cXnorep39, acquired a mean of 13.6 (range 5–29). Flanking mutation rates predict 15.8 fixed frame-breaking mutations in cXnorep39 without selection, whereas only one, the LINE-1 insertion, was seen.
 
-**Limitations.** An open frame does not establish function, particularly in apes, where low divergence alone could explain it. Control ORFs open in the original 17 species averaged about 9 breaks, not the predicted 15.8, making cXnorep39’s single break only modestly significant.
+> **Limitations:** An open frame does not establish function, particularly in apes, where low divergence alone could explain it. Control ORFs open in the original 17 species averaged about 9 breaks, not the predicted 15.8, making cXnorep39’s single break only modestly significant.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Human reference genome; Logan contigs; NCBI primate assemblies
 - **Inputs** The human ORF was taken from the minus strand of GRCh38 (GCA_000001405.15, chrX:63,428,651-63,428,920), and gene annotations came from GENCODE v44. Logan v1.2 contigs covered a main set of 191 monkey and ape species and a second set of 150. The largest contributing study was PRJEB59576, and the *Colobus* runs included SRR17596212, SRR1687489, and SRR1687498. NCBI assemblies covered 187 species, among them *C. angolensis* (GCF_000951035.1), *Brachyteles arachnoides* (GCA_047496055.1, GCA_047496115.1, GCA_047496095.1, GCA_047496155.1) and *Ateles fusciceps* (GCA_036589455.2).
 - **Method** In the main contig set, the ORF was recovered from 181 species, of which 160 remained after removing the 17 used to identify it and four others examined previously. An IQ-TREE phylogeny was built from 2.98 kb of flanking DNA, and mutations were assigned to its branches by ancestral reconstruction. Expected counts came from flanking indel and substitution rates, and negative binomial overdispersion was estimated from the flanking windows. The preset cutoff allowed at most one loss. The ORF was also scored as open or broken in the second contig set and in the assemblies.
 - **Outputs** The analysis gave the status of the ORF in each species and the observed and expected numbers of premature stops, frameshifts, and lost start or stop codons. Frame-breaking mutations were also tallied for each flanking window.
 
+</details>
+
 ### Evidence 2: Codon alignments of monkeys and apes show that cXnorep39 also has a deficit of amino acid changes, with dN/dS about half the neutral value.
 
-Because cXnorep39 was originally chosen for its excess of synonymous substitutions in 17 species, it was retested in lineages that do not lead to those species. Its dN/dS in these lineages was 0.49–0.54 across three overlapping datasets (*P* = 0.002–0.039). In the set built from genome assemblies, the ORF had acquired only 45 nonsynonymous substitutions, compared with 94.2 expected without selection (Fig. 3a). By contrast, synonymous substitutions had accumulated normally (46 observed, 47.9 expected), which argues against a mutational cold spot and perhaps also against constraint at the RNA level. Flanking DNA did not share the deficit of nonsynonymous substitutions (Fig. 3b), and only 4 of 2,180 control ORFs from outside annotated exons had a deficit as strong as that of cXnorep39. In the genome assemblies, the deficit lay chiefly in codons 2–40, which do not overlap *env* (dN/dS 0.31, vs. 0.65 in the overlapping codons 41–89). In contigs from 198 species, the deficit recurred in codons 2–40 but was not detected in the last 20 codons of the ORF. When those 20 codons were excluded, the contigs showed constraint in both New World and Old World monkeys. The assemblies also showed constraint in New World monkeys (dN/dS 0.40, *P* = 0.0023). Selection in monkeys may thus preserve part of the amino acid sequence, a constraint that young human small ORFs generally lack [9].
+Because cXnorep39 was originally chosen for its excess of synonymous substitutions in 17 species, it was retested in lineages that do not lead to those species. Its dN/dS in these lineages was 0.49–0.54 across three overlapping datasets (*P* = 0.002–0.039). In the set built from genome assemblies, the ORF had acquired only 45 nonsynonymous substitutions, compared with 94.2 expected without selection (Fig. 3a). By contrast, synonymous substitutions had accumulated normally (46 observed, 47.9 expected), which argues against a mutational cold spot and perhaps also against constraint at the RNA level. Flanking DNA did not share the deficit of nonsynonymous substitutions (Fig. 3b), and only 4 of 2,180 control ORFs from outside annotated exons had a deficit as strong as that of cXnorep39. In the genome assemblies, the deficit lay chiefly in codons 2–40, which do not overlap *env* (dN/dS 0.31, vs. 0.65 in the overlapping codons 41–89). In contigs from 198 species, the deficit recurred in codons 2–40 but was not detected in the last 20 codons of the ORF. When those 20 codons were excluded, the contigs showed constraint in both New World and Old World monkeys. The assemblies also showed constraint in New World monkeys (dN/dS 0.40, *P* = 0.0023). Selection in monkeys may thus preserve part of the amino acid sequence, a constraint that young human small ORFs generally lack <sup>[[9]](#ref-9)</sup>.
 
 ![In bars for 187 species of monkeys and apes, silent changes in cXnorep39 nearly reach their expected number while amino acid changes reach about half of theirs, and its dN/dS stops halfway to the neutral line that flanking DNA almost touches.](figures/ev-codons-chart.svg)
 
 The open reading frame cXnorep39 has a deficit of amino acid changes in lineages not used to identify it. (a) In genome assemblies of 187 monkey and ape species, it acquired 45 nonsynonymous substitutions, against 94.2 expected from mutation rates without selection. Synonymous substitutions, the control, accumulated normally (46 seen, 47.9 expected). (b) The ratio of nonsynonymous to synonymous substitution rates (dN/dS) is 0.50 in cXnorep39, compared with 0.98 in the flanking DNA control (2 kb on each side) and a neutral value of 1. Apes had diverged too little to test separately.
 
-**Limitations.** The deficit of amino acid changes could instead reflect constraint on the surrounding DNA or noncoding RNA. Correcting for how the ORF was selected, the whole-ORF deficit was not significant (*P* = 0.056).
+> **Limitations:** The deficit of amino acid changes could instead reflect constraint on the surrounding DNA or noncoding RNA. Correcting for how the ORF was selected, the whole-ORF deficit was not significant (*P* = 0.056).
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Logan contigs; 239-primate alignment; NCBI primate assemblies; GENCODE annotation; gnomAD human variants
-- **Inputs** The three overlapping datasets were NCBI assemblies of 187 monkey and ape species and two sets of Logan contigs (191 and 150 species). A further contig set covered 198 species and excluded *Colobus*. The published alignment of 239 primates [10] supplied 144 sequences (PRJEB67744). Control ORFs were 80–100 codons long and lay outside GENCODE exons, in unique DNA on the X chromosome.
+- **Inputs** The three overlapping datasets were NCBI assemblies of 187 monkey and ape species and two sets of Logan contigs (191 and 150 species). A further contig set covered 198 species and excluded *Colobus*. The published alignment of 239 primates <sup>[[10]](#ref-10)</sup> supplied 144 sequences (PRJEB67744). Control ORFs were 80–100 codons long and lay outside GENCODE exons, in unique DNA on the X chromosome.
 - **Method** In the assemblies, substitutions were counted by parsimony on a neutral tree and compared with the counts expected from context-dependent mutation rates. Estimates for each clade were exploratory, with one-sided *P* values. Codon models (two-ratio GY94, F3x4, with ancestral CpG sites masked) were fitted in PAML codeml and in a custom program. Values for the 150-species set are those obtained with free branch lengths. Preset dN/dS cutoffs for that set were 0.6 for the whole ORF and 0.5 for codons 2–40, each at *P* < 0.01, with *P* > 0.05 in these codons counting against protein-level constraint. The preset test against RNA or regional constraint used 163 species (human included) for the ORF and 90–189 for control windows, a dN/dS cutoff of 0.50 and, as its positive control, 100 single-exon genes. Exclusion of the last 20 codons and of a multi-copy control frame was exploratory.
 - **Outputs** Each ORF segment, clade, flank, and control ORF yielded observed and expected substitution counts, a dN/dS estimate, and a test statistic.
 
+</details>
+
 ### Evidence 3: Ribosome profiling shows that cXnorep39 is also translated, with human ribosomes reading it in frame as far as its stop codon.
 
-Footprints from 3,364 public human ribosome-profiling runs were counted on codons 3–40, where cXnorep39 does not overlap any other cataloged ORF. One-third of footprints would fall in frame by chance, but 64% did so (1,351 of 2,125; Fig. 1c). This share was similar to the median for known small proteins (62%) and higher than that for ORFs on other long noncoding RNAs (51%). It was still 61% in cells lysed without translation inhibitors, and it exceeded one-third in 60 of the 63 studies scored individually. Farther downstream, cXnorep39 overlaps a remnant of *env* that is read in a different frame. Footprints in the cXnorep39 frame persisted through this overlap at about 80 per codon but fell to 2 per codon after the ORF’s stop codon, whereas footprints in the *env* frame continued to that frame’s stop. The overlap may explain the low in-frame share reported for the whole ORF (46–50%), one reason that a catalog of translated ORFs omitted cXnorep39 from its primary set [5]. In the rhesus macaque, as in humans, most footprints on codons 3–40 were in frame (30 of 41, mainly from one study), so at least part of the ORF is also translated in a monkey.
+Footprints from 3,364 public human ribosome-profiling runs were counted on codons 3–40, where cXnorep39 does not overlap any other cataloged ORF. One-third of footprints would fall in frame by chance, but 64% did so (1,351 of 2,125; Fig. 1c). This share was similar to the median for known small proteins (62%) and higher than that for ORFs on other long noncoding RNAs (51%). It was still 61% in cells lysed without translation inhibitors, and it exceeded one-third in 60 of the 63 studies scored individually. Farther downstream, cXnorep39 overlaps a remnant of *env* that is read in a different frame. Footprints in the cXnorep39 frame persisted through this overlap at about 80 per codon but fell to 2 per codon after the ORF’s stop codon, whereas footprints in the *env* frame continued to that frame’s stop. The overlap may explain the low in-frame share reported for the whole ORF (46–50%), one reason that a catalog of translated ORFs omitted cXnorep39 from its primary set <sup>[[5]](#ref-5)</sup>. In the rhesus macaque, as in humans, most footprints on codons 3–40 were in frame (30 of 41, mainly from one study), so at least part of the ORF is also translated in a monkey.
 
-**Limitations.** Translation alone does not establish function, because the unconstrained *env* remnant is translated about as much. In a smaller, overlapping dataset, the in-frame share was lower than predicted, just below 50% without the three most-covered positions.
+> **Limitations:** Translation alone does not establish function, because the unconstrained *env* remnant is translated about as much. In a smaller, overlapping dataset, the in-frame share was lower than predicted, just below 50% without the three most-covered positions.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Public ribosome-profiling runs (SRA); Human and rhesus reference genomes; IEDB; PeptideAtlas
 - **Inputs** Footprints came from 3,364 human runs (released through 2025, excluding those labeled HeLa) and from 21 rhesus macaque runs (ERP111066, ERP150947, SRP062129). The smaller set comprised 152 human libraries, 102 of them among the 3,364 runs, and stem-cell data included series SRP233222. The human reference was GRCh38 with GENCODE v46, and controls included known small proteins and ATG-initiated ORFs on other long noncoding RNAs. HLA-ligand and proteome data came from IEDB and PeptideAtlas.
 - **Method** Reads had to match exactly over at least 24 nucleotides, a length at which codons 3–40 are unique in GRCh38. Housekeeping coding regions were used to set P-site offsets for each run and read length and to select the lengths with clear periodicity. Footprints with the same start position and length were counted once per run. Studies were scored individually if they had at least ten footprints (63 of 429 studies). Footprints per codon on either side of the stop codon were corrected for the phase of each library.
 - **Outputs** Footprints were tallied by reading frame for each ORF segment, study and control.
 
+</details>
+
 ### Evidence 4: Mammalian genomes reveal relatives of cXnorep39 in other endogenous retroviruses, some conserved by their hosts and some with signs of selection during viral replication.
 
-A 25-amino-acid core of cXnorep39 is shared with a known ORF near the *pol*–*env* junction of HERV-H [11], one of several primate retroviruses with extra ORFs [3][12]. Searches with this core found related ORFs in endogenous retroviruses from at least eight orders of placental mammals. Hosts have conserved some of these relatives, including one in gophers and kangaroo rats, a possible homolog (*Gm33576*) in mouse-like rodents, and a second X-linked ORF in monkeys and apes. If such ORFs were coding in the viruses themselves, they should have been intact and under selection. Of the 20 retroviral families recovered, 15 had an intact consensus ORF (an ATG and at least 60 codons), compared with 2.3 expected by chance. Selection was assessed from the mutations that proviruses share, because these arose during viral replication. A screen found a deficit of nonsynonymous mutations in 9 of 33 viral lineages (about 0.3 expected). After these lineages were grouped and checked, four remained, in which such mutations had accumulated at about half the neutral rate or less. For cXnorep39 itself, dN/dS was estimated on the two branches of a viral phylogeny that separate it from copies lacking its start codon. There, the ratio was as low in the ORF (0.16) as in integrase (0.17). Thus, cXnorep39 may already have been coding in its virus.
+A 25-amino-acid core of cXnorep39 is shared with a known ORF near the *pol*–*env* junction of HERV-H <sup>[[11]](#ref-11)</sup>, one of several primate retroviruses with extra ORFs <sup>[[3]](#ref-3),[[12]](#ref-12)</sup>. Searches with this core found related ORFs in endogenous retroviruses from at least eight orders of placental mammals. Hosts have conserved some of these relatives, including one in gophers and kangaroo rats, a possible homolog (*Gm33576*) in mouse-like rodents, and a second X-linked ORF in monkeys and apes. If such ORFs were coding in the viruses themselves, they should have been intact and under selection. Of the 20 retroviral families recovered, 15 had an intact consensus ORF (an ATG and at least 60 codons), compared with 2.3 expected by chance. Selection was assessed from the mutations that proviruses share, because these arose during viral replication. A screen found a deficit of nonsynonymous mutations in 9 of 33 viral lineages (about 0.3 expected). After these lineages were grouped and checked, four remained, in which such mutations had accumulated at about half the neutral rate or less. For cXnorep39 itself, dN/dS was estimated on the two branches of a viral phylogeny that separate it from copies lacking its start codon. There, the ratio was as low in the ORF (0.16) as in integrase (0.17). Thus, cXnorep39 may already have been coding in its virus.
 
-**Limitations.** cXnorep39 may once have been the start of *env*, because some related viral copies join the two. It also narrowly failed to qualify as retained in a human LTR census that recovered 13 known host genes.
+> **Limitations:** cXnorep39 may once have been the start of *env*, because some related viral copies join the two. It also narrowly failed to qualify as retained in a human LTR census that recovered 13 known host genes.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Mammal RefSeq assemblies; Mouse gene Gm33576; NCBI primate assemblies
 - **Inputs** Mammalian assemblies came from NCBI RefSeq and included those of the marmoset (GCF_049354715.1), the Arctic ground squirrel (GCF_045843805.1), and the Sunda pangolin (GCF_040802235.1). Beavers, marmosets, Old World monkeys, and other mammals supplied the proviruses. The locus of mouse *Gm33576* (66 codons; ENSMUSG00000120192 in GRCm39) was examined in 19 mouse-like rodents, and the second X-linked ORF (also 66 codons) was examined in 178 monkey and ape species.
-- **Method** The core shared with HERV-H ORF2 [11] served as the query, and HERV-H itself was not counted as support. Lineages that passed the screen were grouped and checked, leaving two from beavers, one from marmosets, and one from Old World monkeys. Their distinct shared mutations were counted once, without a tree, and compared with neutral simulations. Branch dN/dS was estimated without CpG sites on phylogenies of 17 related loci and two outgroup families, based on *pol* and the sequence preceding the start codon. Rodent orthologs were located by their flanking DNA and aligned with MAFFT L-INS-i. The census applied a preset criterion for retained genes to 149,442 ORFs. The branch dN/dS estimate for cXnorep39 was exploratory.
+- **Method** The core shared with HERV-H ORF2 <sup>[[11]](#ref-11)</sup> served as the query, and HERV-H itself was not counted as support. Lineages that passed the screen were grouped and checked, leaving two from beavers, one from marmosets, and one from Old World monkeys. Their distinct shared mutations were counted once, without a tree, and compared with neutral simulations. Branch dN/dS was estimated without CpG sites on phylogenies of 17 related loci and two outgroup families, based on *pol* and the sequence preceding the start codon. Rodent orthologs were located by their flanking DNA and aligned with MAFFT L-INS-i. The census applied a preset criterion for retained genes to 149,442 ORFs. The branch dN/dS estimate for cXnorep39 was exploratory.
 - **Outputs** Each related ORF was assigned a host order and a position in its provirus. Nonsynonymous and synonymous mutations were tallied for each viral lineage, and the status of each host copy was recorded by species.
 
-## Potential follow-ups
+</details>
+
+## Potential Follow-ups
 
 *If cXnorep39 is an extra retroviral gene retained by monkeys and possibly apes…*
 
-1. **Does the cXnorep39 microprotein, like HIV-1 Vpu, remove a cell-surface protein such as a viral receptor?** Viruses often use extra genes to manipulate cells, so hosts that keep these genes may gain ready-made regulators. cXnorep39 starts before *env* and overlaps it in another frame, like HIV-1 *vpu*, whose product downregulates CD4 [13], that virus’s receptor. Removing a receptor may also serve hosts: a retroviral envelope protein preserved in hominids can deplete its receptor [14], a metabolite transporter, blocking that entry route. A similar target could explain why monkeys kept cXnorep39, whether for antiviral defense or metabolic control.
-2. **Do the mRNAs of syncytins or other captured envelope genes also encode a viral microprotein?** Infections that gave mammals their placental syncytins may have supplied other useful genes on the same mRNAs. cXnorep39, with retroviral relatives in at least eight mammalian orders, starts just before *env*, and the similarly placed HIV-1 gene *vpu* shares the envelope mRNA [15]. Hosts could thus capture two genes whose products might interact, much as some human microproteins bind the main protein encoded on their mRNA [16]. A conserved reading frame upstream of a syncytin could reveal a regulator of placental cell fusion.
+1. **Does the cXnorep39 microprotein, like HIV-1 Vpu, remove a cell-surface protein such as a viral receptor?** Viruses often use extra genes to manipulate cells, so hosts that keep these genes may gain ready-made regulators. cXnorep39 starts before *env* and overlaps it in another frame, like HIV-1 *vpu*, whose product downregulates CD4 <sup>[[13]](#ref-13)</sup>, that virus’s receptor. Removing a receptor may also serve hosts: a retroviral envelope protein preserved in hominids can deplete its receptor <sup>[[14]](#ref-14)</sup>, a metabolite transporter, blocking that entry route. A similar target could explain why monkeys kept cXnorep39, whether for antiviral defense or metabolic control.
+2. **Do the mRNAs of syncytins or other captured envelope genes also encode a viral microprotein?** Infections that gave mammals their placental syncytins may have supplied other useful genes on the same mRNAs. cXnorep39, with retroviral relatives in at least eight mammalian orders, starts just before *env*, and the similarly placed HIV-1 gene *vpu* shares the envelope mRNA <sup>[[15]](#ref-15)</sup>. Hosts could thus capture two genes whose products might interact, much as some human microproteins bind the main protein encoded on their mRNA <sup>[[16]](#ref-16)</sup>. A conserved reading frame upstream of a syncytin could reveal a regulator of placental cell fusion.
 
 ## References
 
-1. Villesen et al. 2004, Retrovirology. “Identification of endogenous retroviral reading frames in the human genome.” A genome-wide survey annotated about 38000 retroviral ORFs in 7836 human HERV regions; most were short and presumed nonfunctional, with only 42 regions retaining near-full-length ORFs. [Link](https://doi.org/10.1186/1742-4690-1-32)
-2. Matsuzawa et al. 2021, International Journal of Molecular Sciences. “HERV-Derived Ervpb1 Is Conserved in Simiiformes, Exhibiting Expression in Hematopoietic Cell Lineages Including Macrophages.” Env-derived *ERVPb1* retained an intact ORF across Simiiformes but not tarsier or lemur, was translated in iPSC-derived hematopoietic cells including macrophages, and rose with LPS. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC8123466/)
-3. Boso et al. 2021, Molecular Biology and Evolution. “The Oldest Co-opted gag Gene of a Human Endogenous Retrovirus Shows Placenta-Specific Expression and Is Upregulated in Diffuse Large B-Cell Lymphomas.” Identified pre-gagV1, an open reading frame in an HERV gag leader encoding a novel protein, conserved across simian primates and expressed only in placenta. [Link](https://doi.org/10.1093/molbev/msab245)
-4. Mudge et al. 2022, Nature Biotechnology. “Standardized annotation of translated open reading frames.” Outlined the initial stages of a community-led effort with GENCODE/Ensembl, HGNC, and UniProt to build a consolidated catalog of human Ribo-seq translated ORFs. [Link](https://doi.org/10.1038/s41587-022-01369-0)
-5. Chothani et al. 2026, Nucleic Acids Research. “An expanded reference catalog of translated open reading frames for biomedical research.” Presented an expanded reference catalog of translated ORFs from ribosome profiling (28,359 in its comprehensive set). [Link](https://doi.org/10.1093/nar/gkag234)
-6. Li et al. 2026, Molecular & Cellular Proteomics. “A Proteogenomic Approach to Discover Novel lncRNA-Derived Microproteins and Their Potential Clinical Utility in Hepatocellular Carcinoma.” Used public ribosome profiling of liver in a proteogenomic search for lncRNA-derived microproteins in hepatocellular carcinoma. [Link](https://doi.org/10.1016/j.mcpro.2026.101584)
-7. Deutsch et al. 2026, Nature. “Expanding the human proteome with microproteins and peptideins.” Assessed the 7,264 ORFs of the GENCODE Ribo-seq catalog for peptide evidence; 5,457 had ribosome footprints only, and a supplementary table flags cXnorep39 as constrained. [Link](https://doi.org/10.1038/s41586-026-10459-x)
-8. Bendall et al. 2019, PLoS Computational Biology. “Telescope: Characterization of the retrotranscriptome by accurate estimation of transposable element expression.” Combined RepeatMasker annotations into 14,968 curated HERV proviral loci from 60 families in hg38 and quantified their expression at single-locus resolution. [Link](https://doi.org/10.1371/journal.pcbi.1006453)
-9. Sandmann et al. 2023, Molecular Cell. “Evolutionary origins and interactomes of human, young microproteins and small peptides translated from short open reading frames.” Most human sORFs were young and lacked protein-level constraint (PhyloCSF like untranslated controls); 63% of young sORFs arose de novo, and only 1.3% from ERV/*Alu* insertions. A table classes cXnorep39 as young and transposon-derived, without naming the element. [Link](https://doi.org/10.1016/j.molcel.2023.01.023)
-10. Kuderna et al. 2023, Nature. “Identification of constrained sequence elements across 239 primate genomes.” Assembled 187 new primate genomes and combined them with 52 references into a 239-species whole-genome alignment covering all 16 primate families. [Link](https://doi.org/10.1038/s41586-023-06798-8)
-11. Lindeskog & Blomberg 1997, Journal of General Virology. “Spliced human endogenous retroviral HERV-H env transcripts in T-cell leukaemia cell lines and normal leukocytes: alternative splicing pattern of HERV-H transcripts.” Spliced HERV-H env transcripts in leukemic and normal lymphocytes used a leader splice donor and a novel acceptor within the integrase-encoding pol region. [Link](https://doi.org/10.1099/0022-1317-78-10-2575)
-12. Zhang et al. 2023, Bioinformatics Advances. “An immune-suppressing protein in human endogenous retroviruses.” Some primate ERVs carried an open reading frame upstream of *gag* homologous to the NF-κB-targeting poxvirus protein MC132, intact in one human chromosome 4 copy. [Link](https://doi.org/10.1093/bioadv/vbad013)
-13. Upadhyay et al. 2022, Viruses. “Dual Role of HIV-1 Envelope Signal Peptide in Immune Evasion.” In HIV-1, swapping the region where the end of *vpu* overlaps the start of *env* altered the ability of Vpu to downregulate CD4 and tetherin. [Link](https://doi.org/10.3390/v14040808)
-14. Blanco-Melo et al. 2017, eLife. “Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors.” An envelope protein that hominids preserved from the retrovirus HERV-T depleted the receptor, monocarboxylate transporter 1, from cell surfaces, blocking infection mediated by the reconstructed ancestral envelope. [Link](https://doi.org/10.7554/elife.22519)
-15. Schwartz et al. 1990, Journal of Virology. “Env and Vpu proteins of human immunodeficiency virus type 1 are produced from multiple bicistronic mRNAs.” HIV-1 produced Vpu and Env from the same mRNAs, an arrangement proposed to reflect a need for their coordinated expression. [Link](https://doi.org/10.1128/jvi.64.11.5448-5456.1990)
-16. Chen et al. 2020, Science. “Pervasive functional translation of noncanonical human open reading frames.” In human cells, multiple microproteins encoded by upstream open reading frames formed stable complexes with the main protein encoded on the same mRNA. [Link](https://doi.org/10.1126/science.aay0262)
+1. <a id="ref-1"></a>Villesen et al. 2004, Retrovirology. “Identification of endogenous retroviral reading frames in the human genome.” A genome-wide survey annotated about 38000 retroviral ORFs in 7836 human HERV regions; most were short and presumed nonfunctional, with only 42 regions retaining near-full-length ORFs. [Link](https://doi.org/10.1186/1742-4690-1-32)
+2. <a id="ref-2"></a>Matsuzawa et al. 2021, International Journal of Molecular Sciences. “HERV-Derived Ervpb1 Is Conserved in Simiiformes, Exhibiting Expression in Hematopoietic Cell Lineages Including Macrophages.” Env-derived *ERVPb1* retained an intact ORF across Simiiformes but not tarsier or lemur, was translated in iPSC-derived hematopoietic cells including macrophages, and rose with LPS. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC8123466/)
+3. <a id="ref-3"></a>Boso et al. 2021, Molecular Biology and Evolution. “The Oldest Co-opted gag Gene of a Human Endogenous Retrovirus Shows Placenta-Specific Expression and Is Upregulated in Diffuse Large B-Cell Lymphomas.” Identified pre-gagV1, an open reading frame in an HERV gag leader encoding a novel protein, conserved across simian primates and expressed only in placenta. [Link](https://doi.org/10.1093/molbev/msab245)
+4. <a id="ref-4"></a>Mudge et al. 2022, Nature Biotechnology. “Standardized annotation of translated open reading frames.” Outlined the initial stages of a community-led effort with GENCODE/Ensembl, HGNC, and UniProt to build a consolidated catalog of human Ribo-seq translated ORFs. [Link](https://doi.org/10.1038/s41587-022-01369-0)
+5. <a id="ref-5"></a>Chothani et al. 2026, Nucleic Acids Research. “An expanded reference catalog of translated open reading frames for biomedical research.” Presented an expanded reference catalog of translated ORFs from ribosome profiling (28,359 in its comprehensive set). [Link](https://doi.org/10.1093/nar/gkag234)
+6. <a id="ref-6"></a>Li et al. 2026, Molecular & Cellular Proteomics. “A Proteogenomic Approach to Discover Novel lncRNA-Derived Microproteins and Their Potential Clinical Utility in Hepatocellular Carcinoma.” Used public ribosome profiling of liver in a proteogenomic search for lncRNA-derived microproteins in hepatocellular carcinoma. [Link](https://doi.org/10.1016/j.mcpro.2026.101584)
+7. <a id="ref-7"></a>Deutsch et al. 2026, Nature. “Expanding the human proteome with microproteins and peptideins.” Assessed the 7,264 ORFs of the GENCODE Ribo-seq catalog for peptide evidence; 5,457 had ribosome footprints only, and a supplementary table flags cXnorep39 as constrained. [Link](https://doi.org/10.1038/s41586-026-10459-x)
+8. <a id="ref-8"></a>Bendall et al. 2019, PLoS Computational Biology. “Telescope: Characterization of the retrotranscriptome by accurate estimation of transposable element expression.” Combined RepeatMasker annotations into 14,968 curated HERV proviral loci from 60 families in hg38 and quantified their expression at single-locus resolution. [Link](https://doi.org/10.1371/journal.pcbi.1006453)
+9. <a id="ref-9"></a>Sandmann et al. 2023, Molecular Cell. “Evolutionary origins and interactomes of human, young microproteins and small peptides translated from short open reading frames.” Most human sORFs were young and lacked protein-level constraint (PhyloCSF like untranslated controls); 63% of young sORFs arose de novo, and only 1.3% from ERV/*Alu* insertions. A table classes cXnorep39 as young and transposon-derived, without naming the element. [Link](https://doi.org/10.1016/j.molcel.2023.01.023)
+10. <a id="ref-10"></a>Kuderna et al. 2023, Nature. “Identification of constrained sequence elements across 239 primate genomes.” Assembled 187 new primate genomes and combined them with 52 references into a 239-species whole-genome alignment covering all 16 primate families. [Link](https://doi.org/10.1038/s41586-023-06798-8)
+11. <a id="ref-11"></a>Lindeskog & Blomberg 1997, Journal of General Virology. “Spliced human endogenous retroviral HERV-H env transcripts in T-cell leukaemia cell lines and normal leukocytes: alternative splicing pattern of HERV-H transcripts.” Spliced HERV-H env transcripts in leukemic and normal lymphocytes used a leader splice donor and a novel acceptor within the integrase-encoding pol region. [Link](https://doi.org/10.1099/0022-1317-78-10-2575)
+12. <a id="ref-12"></a>Zhang et al. 2023, Bioinformatics Advances. “An immune-suppressing protein in human endogenous retroviruses.” Some primate ERVs carried an open reading frame upstream of *gag* homologous to the NF-κB-targeting poxvirus protein MC132, intact in one human chromosome 4 copy. [Link](https://doi.org/10.1093/bioadv/vbad013)
+13. <a id="ref-13"></a>Upadhyay et al. 2022, Viruses. “Dual Role of HIV-1 Envelope Signal Peptide in Immune Evasion.” In HIV-1, swapping the region where the end of *vpu* overlaps the start of *env* altered the ability of Vpu to downregulate CD4 and tetherin. [Link](https://doi.org/10.3390/v14040808)
+14. <a id="ref-14"></a>Blanco-Melo et al. 2017, eLife. “Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors.” An envelope protein that hominids preserved from the retrovirus HERV-T depleted the receptor, monocarboxylate transporter 1, from cell surfaces, blocking infection mediated by the reconstructed ancestral envelope. [Link](https://doi.org/10.7554/elife.22519)
+15. <a id="ref-15"></a>Schwartz et al. 1990, Journal of Virology. “Env and Vpu proteins of human immunodeficiency virus type 1 are produced from multiple bicistronic mRNAs.” HIV-1 produced Vpu and Env from the same mRNAs, an arrangement proposed to reflect a need for their coordinated expression. [Link](https://doi.org/10.1128/jvi.64.11.5448-5456.1990)
+16. <a id="ref-16"></a>Chen et al. 2020, Science. “Pervasive functional translation of noncanonical human open reading frames.” In human cells, multiple microproteins encoded by upstream open reading frames formed stable complexes with the main protein encoded on the same mRNA. [Link](https://doi.org/10.1126/science.aay0262)
 
 ## Data Sources & Public Accessions
 
@@ -118,50 +140,42 @@ A 25-amino-acid core of cXnorep39 is shared with a known ORF near the *pol*–*e
 
 Assembled contigs of public whole-genome sequencing runs of ape and monkey species
 
-- [ERP144627](https://www.ncbi.nlm.nih.gov/sra/?term=ERP144627)
-- [PRJEB59576](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB59576)
-- [SRR17596212](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17596212)
-- [SRR1687489](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1687489)
-- [SRR1687498](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1687498)
+**Accessions:** [`ERP144627`](https://www.ncbi.nlm.nih.gov/sra/?term=ERP144627) · [`PRJEB59576`](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB59576) · [`SRR17596212`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR17596212) · [`SRR1687489`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1687489) · [`SRR1687498`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1687498)
 
 ### Human reference genome
 
 GRCh38 and GENCODE v44; ORF at chrX:63,428,651-63,428,920, minus strand, in *LINC01278*
 
-- [GCA_000001405.15](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000001405.15/)
+**Accessions:** [`GCA_000001405.15`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000001405.15/)
 
 ### NCBI primate assemblies
 
 Genome assemblies of ape and monkey species, including the broken *Colobus* and *Brachyteles* copies
 
-- [GCF_000951035.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000951035.1/)
-- [CM058096.1](https://www.ncbi.nlm.nih.gov/nuccore/CM058096.1)
-- [GCA_047496055.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047496055.1/)
-- [GCA_047496115.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047496115.1/)
-- [GCA_047496095.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047496095.1/)
-- [GCA_036589455.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036589455.2/)
+**Accessions:** [`GCF_000951035.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000951035.1/) · [`CM058096.1`](https://www.ncbi.nlm.nih.gov/nuccore/CM058096.1) · [`GCA_047496055.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047496055.1/) · [`GCA_047496115.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047496115.1/) · [`GCA_047496095.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047496095.1/) · [`GCA_036589455.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036589455.2/)
 
 ### 239-primate alignment
 
 Alignment of 239 primate genomes, source of further primate sequences of the ORF
 
-- [PRJEB67744](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB67744)
+**Accessions:** [`PRJEB67744`](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB67744)
 
 ### Mammal RefSeq assemblies
 
 Genomes with retroviruses carrying family members: marmoset, Arctic ground squirrel, Sunda pangolin
 
-- [GCF_049354715.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049354715.1/)
-- [GCF_045843805.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_045843805.1/)
-- [GCF_040802235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040802235.1/)
+**Accessions:** [`GCF_049354715.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049354715.1/) · [`GCF_045843805.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_045843805.1/) · [`GCF_040802235.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040802235.1/)
 
 ### Mouse gene Gm33576
 
 Rodent family member on mouse chromosome 6, GRCm39, Ensembl
 
-- [ENSMUSG00000120192](https://www.ensembl.org/id/ENSMUSG00000120192)
+**Accessions:** [`ENSMUSG00000120192`](https://www.ensembl.org/id/ENSMUSG00000120192)
 
 ### Genomes and sequencing runs behind the counts
+
+<details>
+<summary><strong>Show full accession table (338 rows)</strong></summary>
 
 | Data | Species | Accessions |
 |---|---|---|
@@ -504,14 +518,19 @@ Rodent family member on mouse chromosome 6, GRCm39, Ensembl
 | Mouse reference genome location of the rodent member | | GRCm39 chr6:3,807,182-3,807,382, plus |
 | Human reference genome: census of 149,442 ORFs on 28,923 LTR elements | | GRCh38 GCF_000001405.40 |
 
+</details>
+
 ## Related Conjectures
 
-- [#25 — The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates](../../08-animals-and-humans/c025/README.md) *(Chapter VIII: Animal and human biology)*
-- [#189 — CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein](../../02-gene-editors/c189/README.md) *(Chapter II: Nature's gene editors)*
-- [#74 — Ribosomes of Symbiodiniaceae algae may translate some retrotransposons by stepping back one base at stop codons](../../01-genetic-codes/c074/README.md) *(Chapter I: New nucleotides and genetic codes)*
-- [#26 — Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L](../../04-central-dogma/c026/README.md) *(Chapter IV: Extensions of the central dogma)*
+- [#25 — The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates](../../08-animals-and-humans/c025/README.md) ([中文版](../../08-animals-and-humans/c025/README.zh.md)) *(Chapter VIII: Animal and human biology)*
+- [#189 — CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein](../../02-gene-editors/c189/README.md) ([中文版](../../02-gene-editors/c189/README.zh.md)) *(Chapter II: Nature's gene editors)*
+- [#74 — Ribosomes of Symbiodiniaceae algae may translate some retrotransposons by stepping back one base at stop codons](../../01-genetic-codes/c074/README.md) ([中文版](../../01-genetic-codes/c074/README.zh.md)) *(Chapter I: New nucleotides and genetic codes)*
+- [#26 — Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L](../../04-central-dogma/c026/README.md) ([中文版](../../04-central-dogma/c026/README.zh.md)) *(Chapter IV: Extensions of the central dogma)*
 
 ## Local Assets (SHA-256 Verified)
+
+<details>
+<summary><strong>View all 4 verified figure/asset files</strong></summary>
 
 | File | Kind | Size | SHA-256 |
 |---|---|---:|---|
@@ -519,6 +538,8 @@ Rodent family member on mouse chromosome 6, GRCm39, Ensembl
 | [`figures/ev-codons-chart.svg`](./figures/ev-codons-chart.svg) | `evidence_figure` | 23.6 KB | `a425dc55a859b2b4…` |
 | [`figures/ev-openness-chart.svg`](./figures/ev-openness-chart.svg) | `evidence_figure` | 43.3 KB | `8eae241a1f2d5a5a…` |
 | [`share.png`](./share.png) | `share_card` | 35.2 KB | `b94a5ef0e062086e…` |
+
+</details>
 
 ## Citation
 

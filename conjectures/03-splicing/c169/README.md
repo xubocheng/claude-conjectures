@@ -1,22 +1,24 @@
-[← Claude Conjectures](../../../README.md) · [Chapter III: Novelties and oddities in splicing](../README.md) · [Official Page ↗](https://conjectures.claude.com/genome-gazing/169)
+[← Home](../../../README.md) · [Chapter III: Novelties and oddities in splicing](../README.md) · **[中文精译版](./README.zh.md)** / English · [Official Page ↗](https://conjectures.claude.com/genome-gazing/169)
 
 # Conjecture #169: A herpesvirus of bichir fish may donate one exon to hundreds of host mRNAs by trans-splicing
 
 > **Possible virus-to-host trans-splicing** — RNA-seq links one exon to about 1,100 host splice acceptors across 18 chromosomes, and its donor RNA co-occurs with putative alloherpesvirus transcripts in fin nuclei.
 
+**Quick Jump:** [Significance](#significance-if-true) · [Summary](#summary) · [Figure](#overview-figure) · [Evidence](#computational-evidence) · [Follow-ups](#potential-follow-ups) · [Data Sources](#data-sources--public-accessions) · [References](#references)
+
 | Field | Value |
 |---|---|
-| **ID** | `#169` (`c169`) |
-| **Status** | Conjecture |
-| **Catalog & Chapter** | Catalog I: *Genome Gazing* — Chapter III: Novelties and oddities in splicing |
-| **Version & Release** | `v2` (first released `2026-12-17`, page updated `2026-12-17`) |
+| **ID / Status** | `#169` (`c169`) · Conjecture |
+| **Chapter** | Catalog I: *Genome Gazing* — Chapter III: Novelties and oddities in splicing |
+| **Version** | `v2` (first released `2026-12-17`, updated `2026-12-17`) |
 | **Organisms** | Eukaryotic viruses, Vertebrates |
 | **Topics** | RNA processing, Horizontal transfer |
 | **Data Modalities** | Animals, Microbes, Genes and RNA, RNA reads, Single-cell data, DNA reads, Genomes |
 | **Tools** | — |
-| **Keywords** | Splicing and RNA processing, Horizontal gene transfer, Trans-splicing, DNA viruses, Fishes, Virology, RNA biology, trans-splicing, alloherpesvirus, bichir, Bichir (Polypterus senegalus) and a new alloherpesvirus |
-| **Evidence / Figures / Data Sources** | 4 evidence blocks · 4 figures · 6 data sources (23 accessions) · 10 references |
-| **Canonical Files** | [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+| **Contents** | 4 evidence blocks · 4 figures · 6 data sources (23 accessions) · 10 references |
+| **Files** | [`README.zh.md`](./README.zh.md) · [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+
+<sub>**Keywords:** Splicing and RNA processing · Horizontal gene transfer · Trans-splicing · DNA viruses · Fishes · Virology · RNA biology · trans-splicing · alloherpesvirus · bichir · Bichir (Polypterus senegalus) and a new alloherpesvirus</sub>
 
 ## Significance if true
 
@@ -24,7 +26,7 @@ In some infections, viral exons are found spliced to the mRNAs of many host gene
 
 ## Summary
 
-Although diverse eukaryotes trans-splice a short exon, the spliced leader, onto many different mRNAs, vertebrates are thought to lack such leaders [1]. In monkey cells, HIV RNA can be trans-spliced to a few host transcripts [2], but these events have been attributed to chance [3]. Public bulk RNA-seq data from the bichir *Polypterus senegalus* now reveal one exon joined to about 1,100 host splice acceptors. In single-nucleus RNA-seq of fin, this exon is joined to transcripts from many chromosomes even within one nucleus, a spread that favors trans-splicing over cis-splicing from integrated copies of the exon. The RNA that donates the exon was not found in bichir genome assemblies. Instead, it co-occurs in fin nuclei with RNAs assigned to a new herpesvirus, and DNA reads from one fish place the gene for this donor RNA beside a putative viral gene. The exon may thus be encoded by the herpesvirus and trans-spliced onto host mRNAs (Fig. 1a).
+Although diverse eukaryotes trans-splice a short exon, the spliced leader, onto many different mRNAs, vertebrates are thought to lack such leaders <sup>[[1]](#ref-1)</sup>. In monkey cells, HIV RNA can be trans-spliced to a few host transcripts <sup>[[2]](#ref-2)</sup>, but these events have been attributed to chance <sup>[[3]](#ref-3)</sup>. Public bulk RNA-seq data from the bichir *Polypterus senegalus* now reveal one exon joined to about 1,100 host splice acceptors. In single-nucleus RNA-seq of fin, this exon is joined to transcripts from many chromosomes even within one nucleus, a spread that favors trans-splicing over cis-splicing from integrated copies of the exon. The RNA that donates the exon was not found in bichir genome assemblies. Instead, it co-occurs in fin nuclei with RNAs assigned to a new herpesvirus, and DNA reads from one fish place the gene for this donor RNA beside a putative viral gene. The exon may thus be encoded by the herpesvirus and trans-spliced onto host mRNAs (Fig. 1a).
 
 ## Overview Figure
 
@@ -42,12 +44,17 @@ The donor exon lies at the 5′ end of a 2-kb, nonpolyadenylated RNA (the donor 
 
 One donor exon, from a putatively viral RNA, is joined to 1,079 host splice acceptors in bichir spleen, kidney, and gut. (a) Arrows mark junctions to acceptors (3′ splice sites), which mostly lie at internal exons and nearly all follow an AG dinucleotide. (b) In one bulk RNA-seq run, 1,153 reads joined the donor exon to distant acceptors (beyond 1 Mb or on other chromosomes), compared with 8 for 18 abundant host first exons. These host exons, a control for chimeras formed during library preparation, continued into nearby sequence (within 1 Mb) in 263,191 reads.
 
-**Limitations.** Junctions alone do not establish trans-splicing, because integrated viruses also form virus–host hybrid RNAs [4][5]. The junctions represented only 0.1% of bulk reads at their acceptors and could be chance by-products of an abundant RNA.
+> **Limitations:** Junctions alone do not establish trans-splicing, because integrated viruses also form virus–host hybrid RNAs <sup>[[4]](#ref-4),[[5]](#ref-5)</sup>. The junctions represented only 0.1% of bulk reads at their acceptors and could be chance by-products of an abundant RNA.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** SRA bulk RNA-seq; RefSeq genome assembly
 - **Inputs** Eleven public RNA-seq projects from bichir. One covers spleen, kidney, and gut (PRJNA950356, with runs SRR24016910 and SRR24016909), and the others cover fin (PRJNA1502413, PRJNA299881), fin nuclei, blastema (PRJNA480698), full-length cDNA (PRJNA1217591), and further samples (PRJNA693671, PRJDB13172, PRJNA599026, PRJDB17685, PRJDB12173). Three genome assemblies of bichir and reedfish, including the reference GCF_016835505.1. For comparison, two external-gill single-cell libraries with a third donor RNA (PRJNA1369642, runs SRR36197515 and SRR36197516) and public RNA-seq reads of other viruses (including DRR569258 and SRR40013344).
 - **Method** Custom programs collected reads containing the last 20 nucleotides of the donor exon and mapped the next 20–24 nucleotides to the genome by exact match. The genomic dinucleotide preceding each site was recorded before any filtering. The same search was applied to the host first exons, whose reads were counted as nearby if they continued, spliced or unspliced, within 1 Mb. The introns upstream of joined acceptors were compared in length with those upstream of other acceptors in the same genes, and the overlap of acceptor sets was measured within and between viral lineages. These analyses were exploratory, whereas the test for a difference in cell type was specified in advance.
 - **Outputs** Numbers of junction reads and acceptors in each project. For each acceptor, its annotation, exon rank, and preceding dinucleotide. Counts of distant junction reads from the donor exon and the host first exons. Acceptor use by length of the upstream intron, observed and expected.
+
+</details>
 
 ### Evidence 2: Single-nucleus RNA-seq of fin favors trans-splicing, because the donor exon is joined to transcripts from many chromosomes within one nucleus.
 
@@ -57,12 +64,17 @@ In regenerating bichir fin, a small minority of nuclei (carrier nuclei) were ric
 
 Splice junctions in bichir fin favor trans-splicing of the putatively viral donor exon. (a) Cis splicing from an integrated copy would cluster junctions nearby, but in one nucleus they mapped to 32 sites on 14 chromosomes (diagram; arrows not to count). (b) The exon was joined to its own RNA’s consensus acceptor in only 1 of 30,610 reads spanning that acceptor (eight single-nucleus RNA-seq libraries combined). By contrast, the exon was joined to other RNAs in 34% and 35% of reads spanning its end (two of these libraries, one bar each).
 
-**Limitations.** Scattered junctions do not exclude an integrated copy supplying the donor RNA in trans. One host noncoding RNA joined distant acceptors at the same rate as the donor exon, so widespread joining could occur by chance.
+> **Limitations:** Scattered junctions do not exclude an integrated copy supplying the donor RNA in trans. One host noncoding RNA joined distant acceptors at the same rate as the donor exon, so widespread joining could occur by chance.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** SRA single-nucleus RNA-seq; SRA bulk RNA-seq; RefSeq genome assembly
 - **Inputs** Eight public single-nucleus RNA-seq libraries (PRJNA1400634, SRR36763268–SRR36763275; split-pool barcoding) from regenerating *P. senegalus* fin. Junction sites were mapped in one library, and shares were measured in another (8,494 nuclei with at least 5,000 reads and a read matching a search sequence; 8,654 in the marker count, which adds 160 named by viral sequence alone; a separate count of the whole library found 13,897 nuclei with at least 5,000 reads). The 30 acceptors were chosen in two libraries that were not used to measure shares, and a second set of 50 was chosen in bulk RNA from another laboratory. The reference assembly GCF_016835505.1 and marker genes for the cell types of fin.
 - **Method** To map junction sites and measure the share at the 30 acceptors, custom programs assigned reads to nuclei by their full barcode and counted molecules by unique molecular identifier. Each site had to match 24 nucleotides of the genome exactly and uniquely, and clustering was scored as pairs of sites within 1 Mb of each other. Carrier nuclei were defined independently of junctions. For the set of 50 acceptors, nuclei were identified by two barcode rounds instead of the full barcode. Reads rather than molecules were counted at random junctions, the end of the exon, and the acceptor in the donor RNA. Among basal keratinocytes, normal splicing per million reads was compared between carrier nuclei and nuclei of matching depth. Rates of distant joining were calculated per unspliced read, and acceptor reuse was scored wherever a gene was joined in two libraries.
 - **Outputs** For each nucleus, the numbers of junction sites, molecules, and chromosomes. Reads spanning the acceptor in the donor RNA. Share of the donor exon at each set of acceptors in carrier and other nuclei. Normal splicing in carrier nuclei relative to matched nuclei.
+
+</details>
 
 ### Evidence 3: The same single-nucleus RNA-seq data suggest a viral source, as the donor RNA co-occurs with RNAs assigned to a new herpesvirus.
 
@@ -72,43 +84,53 @@ Because host genome assemblies did not reveal a source for the donor RNA, bichir
 
 In bichir fin, the exon-donating RNA (donor RNA) co-occurs with putative herpesvirus RNAs, suggesting a viral source. The drawing shows a nucleus containing both. Bars show, for one single-nucleus RNA-seq library, the percentage of nuclei containing either putative herpesvirus marker (an acidic-repeat or GC-rich repeat RNA). Nuclei are grouped by their count of lineage 1 donor RNA and accompanying small RNAs. Lineage 1 carrier nuclei have at least five such molecules. Seven carriers of lineage 2 fall in the first column with the controls. From left, markers occurred in 7 of 8,262, 4 of 193, 15 of 75 (20%), 46 of 97 (47%), and 18 of 27 (67%) nuclei.
 
-**Limitations.** Co-occurrence does not show that the virus encodes the donor RNA, which could come from another agent or a co-induced host element. Six bulk RNA-seq runs rich in donor RNA had little other viral RNA.
+> **Limitations:** Co-occurrence does not show that the virus encodes the donor RNA, which could come from another agent or a co-induced host element. Six bulk RNA-seq runs rich in donor RNA had little other viral RNA.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** SRA single-nucleus RNA-seq; Pfam 39; Logan contigs
 - **Inputs** The eight single-nucleus fin libraries (technical sublibraries of one pool) and nonhost contigs built from their carrier and lytic nuclei. Profiles of 205 Pfam 39 families from herpesviruses, other large DNA viruses, phages, transposases, and reverse transcriptases. Predicted proteins from the Logan contigs of public SRA runs. Bulk RNA-seq runs with either donor exon.
 - **Method** In carrier nuclei, reads that did not match the bichir genome were extended into contigs. Their reading frames were searched against the Logan proteins and, with HMMER (pyhmmer 0.12.3), against the Pfam profiles, including DNA_pack_N for the terminase. The acidic-repeat gene was counted as viral because a neighboring gene matches a protein of koi herpesvirus (E = 4 × 10⁻⁷). Viral RNAs in each nucleus were counted with a custom program, using exact matches specific to each lineage. In the first library, the cutoff for carrier nuclei was five molecules, and the association was also tested within barcode wells and among basal keratinocytes. In the other seven, the cutoff was three molecules, and 60% of the reads were used.
 - **Outputs** Counts of viral molecules in each nucleus, by lineage. Marker frequency in carrier and other nuclei and at each level of donor RNA. Viral genes expressed by each lytic nucleus. Matches to protein families.
 
+</details>
+
 ### Evidence 4: DNA mate pairs from one fish physically link the gene for the donor RNA to a putative exon of the viral terminase gene.
 
 RNAs in the same nucleus need not come from the same genome, so linkage between the virus and the gene for the donor RNA (the donor gene) was sought in DNA reads. Two bichirs yielded viral DNA, including a polymerase gene that identifies the virus as a distant relative of two sturgeon herpesviruses. One of the bichirs also yielded the donor gene, whose read depth tracked that of the virus rather than that of the host. Linkage in this fish was tested with mate pairs, which are reads from the two ends of one DNA molecule of about 2 kb. Three reads, each from a different library, mapped to a region interpreted as exon 3 of the gene for terminase, the viral DNA-packaging enzyme. All three had their mates in the donor gene, placing it 1–2 kb away, and a fourth such pair was also found. The region was assigned to the terminase because two fragments of the region have 33% and 44% amino acid identity to a sturgeon virus terminase. In addition, two RNA reads show terminase exon 2 spliced onto the region. Provided that this region is a terminase exon, the mate pairs suggest that the donor gene lies within viral DNA.
 
-**Limitations.** The donor gene and putative terminase exon could lie on a companion genome rather than the virus’s own. The linkage rests on trace DNA from one fish, and the putative exon lacks a confirming Pfam match.
+> **Limitations:** The donor gene and putative terminase exon could lie on a companion genome rather than the virus’s own. The linkage rests on trace DNA from one fish, and the putative exon lacks a confirming Pfam match.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** SRA DNA reads; SRA bulk RNA-seq; RefSeq genome assembly
 - **Inputs** The bichir genome project (PRJNA599026; 469 DNA runs, 1,140 Gb), which includes the mate-pair runs SRR11149413, SRR11149425, and SRR11149454 and the short-insert run SRR11149438 (BioSample SAMN13737659). From the other fish, HiFi long reads (SRR33453549) and short reads (SRR33453548). Contigs of the sturgeon virus acipenserid herpesvirus 3 (SRR18184256), identified by four published primers, and the genome of lake sturgeon herpesvirus (GCA_027930485.1). RNA reads, including those of SRR24016910 and one single-nucleus library. The reference assembly GCF_016835505.1.
 - **Method** Whole runs were searched with a custom program for exact matches to the two donor RNAs, viral genes, and single-copy host controls, and the resulting read depths were compared. After duplicates were removed, mates were mapped to the host genome and to viral contigs, and their separation was estimated from the insert sizes of host pairs (medians 2.0–2.5 kb where measured). In a further search, 32 DNA runs from the fish with the donor gene were queried with viral sequences assembled from RNA and DNA reads. The linked region was compared with the terminase of acipenserid herpesvirus 3 in a search of 25 contigs. This region and the long reads were also compared with RNA reads and with Pfam 39. A tree of 46 polymerases was inferred with IQ-TREE (LG+F+G4, 1,450 columns).
 - **Outputs** Numbers of DNA molecules with the donor gene or viral genes in each library. Mate pairs between the donor gene and the putative terminase exon. Gene and repeat content of the two long viral reads. Polymerase tree with support values.
 
-## Potential follow-ups
+</details>
+
+## Potential Follow-ups
 
 *If a bichir herpesvirus donates one exon to hundreds of host mRNAs by trans-splicing…*
 
-1. **Does the virus also use the exon as a spliced leader for its own mRNAs?** A leader exon shared by many mRNAs would let a virus control scattered genes together. The donor exon, which lacks an AUG and is present in lytic cells, might act like the noncoding adenovirus leader that enhances translation late in infection [6]. Even intronless viral genes could receive the donor exon, since in *Caenorhabditis elegans* an insert carrying a lone splice acceptor made a gene trans-spliced [7]. Finding the exon on viral mRNAs could reveal a virus’s own spliced leader system, with host mRNAs as bystanders.
-2. **Does the donor RNA give away its exon because it is not polyadenylated?** Vertebrate splicing almost always stays within one transcript, and an exception could reveal why. The donor RNA loses its first intron yet skips a splice acceptor near its 3′ end, leaving the exon available to other RNAs. The missing poly(A) tail may be responsible: in humans, polyadenylation promotes removal of some introns [8], and in *Drosophila*, the trans-spliced gene [9] *mod(mdg4)* also makes a nonpolyadenylated RNA [10]. An answer could identify polyadenylation as a safeguard against trans-splicing and point to exon donors among host RNAs.
+1. **Does the virus also use the exon as a spliced leader for its own mRNAs?** A leader exon shared by many mRNAs would let a virus control scattered genes together. The donor exon, which lacks an AUG and is present in lytic cells, might act like the noncoding adenovirus leader that enhances translation late in infection <sup>[[6]](#ref-6)</sup>. Even intronless viral genes could receive the donor exon, since in *Caenorhabditis elegans* an insert carrying a lone splice acceptor made a gene trans-spliced <sup>[[7]](#ref-7)</sup>. Finding the exon on viral mRNAs could reveal a virus’s own spliced leader system, with host mRNAs as bystanders.
+2. **Does the donor RNA give away its exon because it is not polyadenylated?** Vertebrate splicing almost always stays within one transcript, and an exception could reveal why. The donor RNA loses its first intron yet skips a splice acceptor near its 3′ end, leaving the exon available to other RNAs. The missing poly(A) tail may be responsible: in humans, polyadenylation promotes removal of some introns <sup>[[8]](#ref-8)</sup>, and in *Drosophila*, the trans-spliced gene <sup>[[9]](#ref-9)</sup> *mod(mdg4)* also makes a nonpolyadenylated RNA <sup>[[10]](#ref-10)</sup>. An answer could identify polyadenylation as a safeguard against trans-splicing and point to exon donors among host RNAs.
 
 ## References
 
-1. Wenzel et al. 2021, BMC Bioinformatics. “SLIDR and SLOPPR: flexible identification of spliced leader trans-splicing and prediction of eukaryotic operons from RNA-Seq data.” Presented RNA-Seq pipelines detecting spliced leaders and operons and, citing earlier work, described spliced leader trans-splicing as widespread among eukaryotes but absent from vertebrates. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC7986045/)
-2. Caudevilla et al. 2001, FEBS Letters. “Heterologous HIV‐nef mRNA trans‐splicing: a new principle how mammalian cells generate hybrid mRNA and protein molecules.” Cryptic 5′ splice sites in HIV *nef* RNA were trans-spliced to SV40 T-antigen and cellular transcripts, yielding eight distinct *nef*/cellular hybrid mRNAs in monkey cells. [Link](https://doi.org/10.1016/s0014-5793%2801%2902957-x)
-3. Poddar et al. 2014, Computational and Structural Biotechnology Journal. “Homologous SV40 RNA trans-splicing: Special case or prime example of viral RNA trans-splicing?” Computational and experimental analysis of viral RNA trans-splicing concluded that heterologous events involving HIV-1 and adenovirus type 5 were chance events, unlike homologous SV40 trans-splicing. [Link](https://doi.org/10.1016/j.csbj.2014.07.001)
-4. Rosewick et al. 2017, Nature Communications. “Cis-perturbation of cancer drivers by the HTLV-1/BLV proviruses is an early determinant of leukemogenesis.” In asymptomatic sheep, bovine leukemia virus antisense RNA formed chimeric transcripts with 723 host genes, significantly overlapping proviral integration hotspots, interpreted as cis-perturbation. [Link](https://doi.org/10.1038/ncomms15264)
-5. Haas et al. 2025, bioRxiv. “Pathogenic Viruses, Genome Integrations, and Viral::Human Chimeric Transcripts Detected by VirusIntegrationFinder Across >30k Human Tumor and Normal Samples.” Surveyed viral genome insertions across over 30,000 tumor and normal samples, cataloging virus-human junctions and potentially oncogenic human/virus fusion transcripts at insertion loci. [Link](https://doi.org/10.1101/2025.03.10.642430)
-6. Logan and Shenk 1984, Proceedings of the National Academy of Sciences. “Adenovirus tripartite leader sequence enhances translation of mRNAs late after infection.” The 200-nucleotide noncoding leader carried by most late mRNAs of adenovirus type 5 enhanced translation of test mRNAs fivefold late in infection, but had no effect early. [Link](https://doi.org/10.1073/pnas.81.12.3655)
-7. Conrad et al. 1991, Molecular and Cellular Biology. “Insertion of part of an intron into the 5′ untranslated region of a Caenorhabditis elegans gene converts it into a trans-spliced gene.” In *Caenorhabditis elegans*, inserting an intron fragment with a splice acceptor but no 5′ splice site into a transgene’s 5′ untranslated region made most of its transcripts trans-spliced. [Link](https://doi.org/10.1128/mcb.11.4.1921)
-8. Muniz et al. 2015, Molecular and Cellular Biology. “Poly(A) Polymerase and the Nuclear Poly(A) Binding Protein, PABPN1, Coordinate the Splicing and Degradation of a Subset of Human Pre-mRNAs.” In human pre-mRNAs, a terminal poly(A) tail was important for removing a subset of introns, whose splicing was promoted by poly(A) polymerase and the poly(A)-binding protein PABPN1. [Link](https://doi.org/10.1128/mcb.00123-15)
-9. Dorn et al. 2001, Proceedings of the National Academy of Sciences. “Transgene analysis proves mRNA trans-splicing at the complex mod(mdg4) locus in Drosophila.” *Drosophila* produced *mod(mdg4)* mRNAs by trans-splicing of pre-mRNAs made from transgenes inserted at distant chromosomal positions. [Link](https://doi.org/10.1073/pnas.151268698)
-10. Soldatova et al. 2024, Biology. “A Novel Mechanism for Transcription Termination in the mod(mdg4) Locus of Drosophila melanogaster.” A noncanonical terminator in the *mod(mdg4)* gene of *Drosophila melanogaster* produced RNA that lacked a poly(A) tail and was impeded in export to the cytoplasm. [Link](https://doi.org/10.3390/biology13120994)
+1. <a id="ref-1"></a>Wenzel et al. 2021, BMC Bioinformatics. “SLIDR and SLOPPR: flexible identification of spliced leader trans-splicing and prediction of eukaryotic operons from RNA-Seq data.” Presented RNA-Seq pipelines detecting spliced leaders and operons and, citing earlier work, described spliced leader trans-splicing as widespread among eukaryotes but absent from vertebrates. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC7986045/)
+2. <a id="ref-2"></a>Caudevilla et al. 2001, FEBS Letters. “Heterologous HIV‐nef mRNA trans‐splicing: a new principle how mammalian cells generate hybrid mRNA and protein molecules.” Cryptic 5′ splice sites in HIV *nef* RNA were trans-spliced to SV40 T-antigen and cellular transcripts, yielding eight distinct *nef*/cellular hybrid mRNAs in monkey cells. [Link](https://doi.org/10.1016/s0014-5793%2801%2902957-x)
+3. <a id="ref-3"></a>Poddar et al. 2014, Computational and Structural Biotechnology Journal. “Homologous SV40 RNA trans-splicing: Special case or prime example of viral RNA trans-splicing?” Computational and experimental analysis of viral RNA trans-splicing concluded that heterologous events involving HIV-1 and adenovirus type 5 were chance events, unlike homologous SV40 trans-splicing. [Link](https://doi.org/10.1016/j.csbj.2014.07.001)
+4. <a id="ref-4"></a>Rosewick et al. 2017, Nature Communications. “Cis-perturbation of cancer drivers by the HTLV-1/BLV proviruses is an early determinant of leukemogenesis.” In asymptomatic sheep, bovine leukemia virus antisense RNA formed chimeric transcripts with 723 host genes, significantly overlapping proviral integration hotspots, interpreted as cis-perturbation. [Link](https://doi.org/10.1038/ncomms15264)
+5. <a id="ref-5"></a>Haas et al. 2025, bioRxiv. “Pathogenic Viruses, Genome Integrations, and Viral::Human Chimeric Transcripts Detected by VirusIntegrationFinder Across >30k Human Tumor and Normal Samples.” Surveyed viral genome insertions across over 30,000 tumor and normal samples, cataloging virus-human junctions and potentially oncogenic human/virus fusion transcripts at insertion loci. [Link](https://doi.org/10.1101/2025.03.10.642430)
+6. <a id="ref-6"></a>Logan and Shenk 1984, Proceedings of the National Academy of Sciences. “Adenovirus tripartite leader sequence enhances translation of mRNAs late after infection.” The 200-nucleotide noncoding leader carried by most late mRNAs of adenovirus type 5 enhanced translation of test mRNAs fivefold late in infection, but had no effect early. [Link](https://doi.org/10.1073/pnas.81.12.3655)
+7. <a id="ref-7"></a>Conrad et al. 1991, Molecular and Cellular Biology. “Insertion of part of an intron into the 5′ untranslated region of a Caenorhabditis elegans gene converts it into a trans-spliced gene.” In *Caenorhabditis elegans*, inserting an intron fragment with a splice acceptor but no 5′ splice site into a transgene’s 5′ untranslated region made most of its transcripts trans-spliced. [Link](https://doi.org/10.1128/mcb.11.4.1921)
+8. <a id="ref-8"></a>Muniz et al. 2015, Molecular and Cellular Biology. “Poly(A) Polymerase and the Nuclear Poly(A) Binding Protein, PABPN1, Coordinate the Splicing and Degradation of a Subset of Human Pre-mRNAs.” In human pre-mRNAs, a terminal poly(A) tail was important for removing a subset of introns, whose splicing was promoted by poly(A) polymerase and the poly(A)-binding protein PABPN1. [Link](https://doi.org/10.1128/mcb.00123-15)
+9. <a id="ref-9"></a>Dorn et al. 2001, Proceedings of the National Academy of Sciences. “Transgene analysis proves mRNA trans-splicing at the complex mod(mdg4) locus in Drosophila.” *Drosophila* produced *mod(mdg4)* mRNAs by trans-splicing of pre-mRNAs made from transgenes inserted at distant chromosomal positions. [Link](https://doi.org/10.1073/pnas.151268698)
+10. <a id="ref-10"></a>Soldatova et al. 2024, Biology. “A Novel Mechanism for Transcription Termination in the mod(mdg4) Locus of Drosophila melanogaster.” A noncanonical terminator in the *mod(mdg4)* gene of *Drosophila melanogaster* produced RNA that lacked a poly(A) tail and was impeded in export to the cytoplasm. [Link](https://doi.org/10.3390/biology13120994)
 
 ## Data Sources & Public Accessions
 
@@ -116,16 +138,14 @@ RNAs in the same nucleus need not come from the same genome, so linkage between 
 
 Bichir RNA projects searched for the donor exon, including spleen, kidney, gut, fin, blastema, and full-length cDNA
 
-- [PRJNA950356](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950356)
-- [PRJNA1502413](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1502413)
-- [PRJNA299881](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA299881)
-- [PRJNA480698](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA480698)
-- [PRJNA1217591](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1217591)
-- [PRJNA693671](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA693671)
-- [PRJDB13172](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB13172)
-- [PRJNA599026](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA599026)
-- [PRJDB12173](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB12173)
-- [PRJDB17685](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB17685)
+**Accessions (10 total):** [`PRJNA950356`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950356) · [`PRJNA1502413`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1502413) · [`PRJNA299881`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA299881) · [`PRJNA480698`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA480698) · [`PRJNA1217591`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1217591) · [`PRJNA693671`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA693671) …
+
+<details>
+<summary>Show all 10 accessions</summary>
+
+[`PRJNA950356`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950356) · [`PRJNA1502413`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1502413) · [`PRJNA299881`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA299881) · [`PRJNA480698`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA480698) · [`PRJNA1217591`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1217591) · [`PRJNA693671`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA693671) · [`PRJDB13172`](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB13172) · [`PRJNA599026`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA599026) · [`PRJDB12173`](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB12173) · [`PRJDB17685`](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB17685)
+
+</details>
 
 ### SRA single-nucleus RNA-seq
 
@@ -135,40 +155,37 @@ Eight libraries of nuclei from regenerating *Polypterus senegalus* fin (PRJNA140
 
 *Polypterus senegalus* genome project reads, including mate pairs, and HiFi and short reads from a second fish
 
-- [PRJNA599026](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA599026)
-- [SRR11149413](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149413)
-- [SRR11149425](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149425)
-- [SRR11149454](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149454)
-- [SRR11149438](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149438)
-- [SRR33453549](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33453549)
-- [SRR33453548](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33453548)
+**Accessions:** [`PRJNA599026`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA599026) · [`SRR11149413`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149413) · [`SRR11149425`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149425) · [`SRR11149454`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149454) · [`SRR11149438`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11149438) · [`SRR33453549`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33453549) · [`SRR33453548`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33453548)
 
 ### RefSeq genome assembly
 
 Annotated reference genome of *Polypterus senegalus*
 
-- [GCF_016835505.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016835505.1/)
+**Accessions:** [`GCF_016835505.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016835505.1/)
 
 ### Logan contigs
 
 Contigs of public sequencing runs, including a run that contains acipenserid herpesvirus 3, a sturgeon virus
 
-- [SRR18184256](https://www.ncbi.nlm.nih.gov/sra/?term=SRR18184256)
+**Accessions:** [`SRR18184256`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR18184256)
 
 ### Pfam 39
 
 Protein family profiles used to identify viral terminase, polymerase, and dUTPase sequences
 
-- [PF02500](https://www.ebi.ac.uk/interpro/entry/pfam/PF02500/)
+**Accessions:** [`PF02500`](https://www.ebi.ac.uk/interpro/entry/pfam/PF02500/)
 
 ## Related Conjectures
 
-- [#85 — RNA of some toti-like viruses may enter the nucleus and acquire host exons by trans-splicing](../../03-splicing/c085/README.md) *(Chapter III: Novelties and oddities in splicing)*
-- [#144 — Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes](../../03-splicing/c144/README.md) *(Chapter III: Novelties and oddities in splicing)*
-- [#88 — A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males](../../03-splicing/c088/README.md) *(Chapter III: Novelties and oddities in splicing)*
-- [#213 — Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs](../../03-splicing/c213/README.md) *(Chapter III: Novelties and oddities in splicing)*
+- [#85 — RNA of some toti-like viruses may enter the nucleus and acquire host exons by trans-splicing](../../03-splicing/c085/README.md) ([中文版](../../03-splicing/c085/README.zh.md)) *(Chapter III: Novelties and oddities in splicing)*
+- [#144 — Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes](../../03-splicing/c144/README.md) ([中文版](../../03-splicing/c144/README.zh.md)) *(Chapter III: Novelties and oddities in splicing)*
+- [#88 — A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males](../../03-splicing/c088/README.md) ([中文版](../../03-splicing/c088/README.zh.md)) *(Chapter III: Novelties and oddities in splicing)*
+- [#213 — Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs](../../03-splicing/c213/README.md) ([中文版](../../03-splicing/c213/README.zh.md)) *(Chapter III: Novelties and oddities in splicing)*
 
 ## Local Assets (SHA-256 Verified)
+
+<details>
+<summary><strong>View all 5 verified figure/asset files</strong></summary>
 
 | File | Kind | Size | SHA-256 |
 |---|---|---:|---|
@@ -177,6 +194,8 @@ Protein family profiles used to identify viral terminase, polymerase, and dUTPas
 | [`figures/ev-nuclei-chart.svg`](./figures/ev-nuclei-chart.svg) | `evidence_figure` | 30.1 KB | `3dc8e50714c45d38…` |
 | [`figures/ev-virus-chart.svg`](./figures/ev-virus-chart.svg) | `evidence_figure` | 29.7 KB | `8de75acde70ce72b…` |
 | [`share.png`](./share.png) | `share_card` | 34.5 KB | `3c3d91e99ee9d565…` |
+
+</details>
 
 ## Citation
 

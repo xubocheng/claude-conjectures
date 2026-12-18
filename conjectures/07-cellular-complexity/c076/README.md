@@ -1,22 +1,24 @@
-[← Claude Conjectures](../../../README.md) · [Chapter VII: Origins of cellular complexity](../README.md) · [Official Page ↗](https://conjectures.claude.com/genome-gazing/76)
+[← Home](../../../README.md) · [Chapter VII: Origins of cellular complexity](../README.md) · **[中文精译版](./README.zh.md)** / English · [Official Page ↗](https://conjectures.claude.com/genome-gazing/76)
 
 # Conjecture #76: Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them
 
 > **Residue-by-residue peptide recognition** — Across 5,055 pairs of adjacent receptor and peptide genes, small sets of receptor residues predict much of the peptide’s five-residue core.
 
+**Quick Jump:** [Significance](#significance-if-true) · [Summary](#summary) · [Figure](#overview-figure) · [Evidence](#computational-evidence) · [Follow-ups](#potential-follow-ups) · [Data Sources](#data-sources--public-accessions) · [References](#references)
+
 | Field | Value |
 |---|---|
-| **ID** | `#76` (`c076`) |
-| **Status** | Conjecture |
-| **Catalog & Chapter** | Catalog I: *Genome Gazing* — Chapter VII: Origins of cellular complexity |
-| **Version & Release** | `v3` (first released `2026-12-16`, page updated `2026-12-17`) |
+| **ID / Status** | `#76` (`c076`) · Conjecture |
+| **Chapter** | Catalog I: *Genome Gazing* — Chapter VII: Origins of cellular complexity |
+| **Version** | `v3` (first released `2026-12-16`, updated `2026-12-17`) |
 | **Organisms** | Bacteria |
 | **Topics** | DNA/RNA binding, Signaling and physiology, Protein structure |
 | **Data Modalities** | Microbes, Proteins, Evolution, Genomes, Structures, Protein databases |
 | **Tools** | — |
-| **Keywords** | Soil, DNA-binding and RNA-binding proteins, Repeat proteins, Microproteins, Signaling, Microbial genomics, Structural biology, Tetratricopeptide repeats, Peptide recognition, Receptor-peptide coevolution, Soil Acidobacteriota (Pyrinomonadales); Bacteroidota repeats |
-| **Evidence / Figures / Data Sources** | 4 evidence blocks · 5 figures · 5 data sources (27 accessions) · 15 references |
-| **Canonical Files** | [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+| **Contents** | 4 evidence blocks · 5 figures · 5 data sources (27 accessions) · 15 references |
+| **Files** | [`README.zh.md`](./README.zh.md) · [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+
+<sub>**Keywords:** Soil · DNA-binding and RNA-binding proteins · Repeat proteins · Microproteins · Signaling · Microbial genomics · Structural biology · Tetratricopeptide repeats · Peptide recognition · Receptor-peptide coevolution · Soil Acidobacteriota (Pyrinomonadales); Bacteroidota repeats</sub>
 
 ## Significance if true
 
@@ -24,7 +26,7 @@ Some bacteria sense short peptides through receptors built from tetratricopeptid
 
 ## Summary
 
-Repeat proteins can be designed for modular peptide recognition [1][2][3], and tetratricopeptide repeats (TPRs) have been engineered to bind chosen peptides [4][5][6][7]. In some natural TPR receptors, too, particular residues contact individual peptide positions [8][9][10]. A search of genome assemblies yielded 5,055 receptors of one soil-bacterial TPR family, each encoded beside its inferred peptide ligand. Each of the five positions in the peptide’s variable core covaried with a small set of receptor residues, termed a pocket (Fig. 1a). Four of these pockets consistently predicted their core residue better than the receptor’s nearest relative did. With each receptor’s close relatives withheld, 70% of core residues were correctly predicted from other receptors with similar pockets, compared with 50% from the nearest remaining relative (Fig. 1b). Accuracy was as high for 142 related receptors not used to define the pockets. Moreover, structure predictions of selected receptors usually placed the peptide in these pockets. This receptor family may thus recognize four of the five core residues individually, each through a pocket that coevolves with that residue.
+Repeat proteins can be designed for modular peptide recognition <sup>[[1]](#ref-1),[[2]](#ref-2),[[3]](#ref-3)</sup>, and tetratricopeptide repeats (TPRs) have been engineered to bind chosen peptides <sup>[[4]](#ref-4),[[5]](#ref-5),[[6]](#ref-6),[[7]](#ref-7)</sup>. In some natural TPR receptors, too, particular residues contact individual peptide positions <sup>[[8]](#ref-8),[[9]](#ref-9),[[10]](#ref-10)</sup>. A search of genome assemblies yielded 5,055 receptors of one soil-bacterial TPR family, each encoded beside its inferred peptide ligand. Each of the five positions in the peptide’s variable core covaried with a small set of receptor residues, termed a pocket (Fig. 1a). Four of these pockets consistently predicted their core residue better than the receptor’s nearest relative did. With each receptor’s close relatives withheld, 70% of core residues were correctly predicted from other receptors with similar pockets, compared with 50% from the nearest remaining relative (Fig. 1b). Accuracy was as high for 142 related receptors not used to define the pockets. Moreover, structure predictions of selected receptors usually placed the peptide in these pockets. This receptor family may thus recognize four of the five core residues individually, each through a pocket that coevolves with that residue.
 
 ## Overview Figure
 
@@ -42,12 +44,17 @@ Covariation between receptors and their inferred peptide ligands was measured ac
 
 Pockets, the receptor residues that covary with a peptide core position, often predict that position’s residue. (a) With close relatives withheld, receptors vote for their own peptide’s residue (small shapes), with votes weighted by pocket similarity, whereas a control copies the nearest remaining relative’s peptide residue. (b) Pockets outperform this control overall (70% vs. 50%) and, less consistently, at the fifth position (74% vs. 63%). Using only distant relatives, pockets score 42–48% vs. 30–36% for guessing the commonest residue. On 344 new, distant receptor–peptide gene pairs (not shown), pockets did no better than a vote by chemical similarity.
 
-**Limitations.** Shared ancestry or coinheritance could still inflate the receptor–peptide covariation. Pockets predicted peptide residues no better than a chemical-similarity vote on 344 distant pairs, so recognition may be limited to broad chemistry.
+> **Limitations:** Shared ancestry or coinheritance could still inflate the receptor–peptide covariation. Pockets predicted peptide residues no better than a chemical-similarity vote on 344 distant pairs, so recognition may be limited to broad chemistry.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Genome assemblies
 - **Inputs** A main set of 5,055 gene pairs (1,344 distinct cores) from GTDB release 232, Logan, ENA, NCBI, and JGI IMG assemblies (example receptor, *Pyrinomonas methylaliphatogenes* A0A0B6X159). New pairs, including 142 from assemblies released in 2026, 344 distant pairs from older assemblies, about 220 that the main peptide annotation had missed, and 41 from soil, rhizosphere, and rock metagenomes. A separately annotated GTDB dataset for withholding genera (1,069 pairs, 1,016 after realignment). For expression, 131 public RNA libraries, 20 of them strand-specific (16 from one project).
 - **Method** A custom program multiplied each receptor’s vote by 30 for every pocket residue that it shared with the receptor being tested (main weighting). A weaker weighting was used for the set of about 220 pairs. Close relatives had the same peptide or at least 70% identity, whereas distant pairs had new cores and at most 70% identity to any main-set receptor. Accuracy was averaged over all five positions, with distinct cores weighted equally. On the distant pairs, pockets were compared with a vote by chemical similarity (charge, volume, and hydropathy), a random forest, and the receptor whose pockets were most similar overall. With genera withheld, pockets were chosen anew within training folds, and cores were realigned post hoc on the conserved residue that precedes them. RNA reads were matched to loci by 31-nucleotide k-mers and counted by strand. Thresholds for the genus-withheld, new-pair, and RNA tests were specified in advance, although the thresholds and weighting for the 142 pairs were chosen when one score from the same genomes was already known.
 - **Outputs** A map of covarying receptor and peptide positions, and the percentage of core residues predicted by pockets and by each control.
+
+</details>
 
 ### Evidence 2: Structure predictions for selected receptors of this family usually place the peptide in the pockets that covariation identified.
 
@@ -57,12 +64,17 @@ Because residues can covary without touching, 62 *Pyrinomonadales* receptors wer
 
 Structure predictions for selected *Pyrinomonadales* receptors usually place the peptide in covarying pockets, receptor residues that covary with individual peptide positions. (a) At least four of five core peptide residues occupy their assigned pockets (arrows) in 56 of 62 ESMFold2 and all 62 OpenDDE models. Controls assign pockets in shifted or mirrored order. (b) For 12 receptors, model confidence (for OpenDDE, peptide pLDDT) favors each receptor’s own (adjacently encoded) peptide over the others, with an area under the ROC curve (AUROC) of 0.96 in ESMFold2 and 0.88 in OpenDDE (chance 0.50). This ranking fell short on eight other receptors, and binding remains unmeasured.
 
-**Limitations.** Structure predictions do not establish that the peptides contact these pockets without binding measurements. Shuffled or mismatched control pockets switched a receptor’s predicted peptide preference outright nearly as often as the intended replacement pockets did.
+> **Limitations:** Structure predictions do not establish that the peptides contact these pockets without binding measurements. Shuffled or mismatched control pockets switched a receptor’s predicted peptide preference outright nearly as often as the intended replacement pockets did.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Genome assemblies; Proteins and families; Solved TPR complexes
 - **Inputs** Receptor domains and paired peptides of 62 *Pyrinomonadales* receptors, with Rap receptors of *Bacillus subtilis* for comparison (GTDB release 232, UniProt, and PDB). Forty-four replacements of a single pocket, with control pockets that were shuffled, displaced by one repeat, or mismatched (the pocket for a third residue).
 - **Method** ESMFold2 used sequence alone, whereas OpenDDE used receptor alignments, with pocket columns masked after a replacement. A residue counted as placed if its side-chain center was within 7 Å of its assigned pocket and nearer to that pocket than to any other. AUROC was computed after removing row and column means. The tests of placement, of ranking by interface confidence (ipTM), and of pocket replacement (the shift in score from the old to the new peptide, compared with each control) were specified in advance. The reported OpenDDE score (peptide pLDDT, used because ipTM saturated) and the ESMFold2 measure for replacements were chosen post hoc.
 - **Outputs** Peptide placement in each predicted complex, a score for every receptor–peptide combination, and the rise or fall in score after each replacement.
+
+</details>
 
 ### Evidence 3: Structure predictions suggest that 16 selected pockets, nearly all from other TPR families, can be combined to favor designated peptides on a minority of the scaffolds tested.
 
@@ -72,12 +84,17 @@ To test whether pockets can act as modules, 16 natural pockets from bacterial TP
 
 Structure predictions suggest that combined pockets (residue-binding sites) favor designated peptides on a minority of scaffolds. (a) Pockets on a consensus tetratricopeptide-repeat (TPR) scaffold are ordered to match the residues (shapes) of one random, designated peptide. This peptide outranks others with an area under the ROC curve (AUROC) of 0.91–1.00 for natural pockets, compared with 0.56–0.70 for control pockets (internally shuffled or chosen by chemistry). (b) Of 49 scaffolds, 15 (including 7 consensus or variant repeats) reach the cutoff in both ESMFold2 and OpenDDE, whereas 34 do not. Rankings could simply reflect complementary charge and size.
 
-**Limitations.** The predicted preferences could simply reflect complementary charge and size. Pocket preferences transferred poorly between peptide positions in natural gene pairs, including those of Bacteroidota, where chemistry outperformed the selected pockets.
+> **Limitations:** The predicted preferences could simply reflect complementary charge and size. Pocket preferences transferred poorly between peptide positions in natural gene pairs, including those of Bacteroidota, where chemistry outperformed the selected pockets.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Genome assemblies; Proteins and families
 - **Inputs** A 40-residue consensus derived from 3,894 asparagine-ladder repeats of Bacteroidota. The 16 natural pockets, further sets of natural and fitted pockets, and random peptides 6–14 residues long. Forty-nine scaffolds (repeats and hybrids), among them a repeat from *Fulvivirga kasyanovii* (GCF_039523515.1). Bacteroidota gene pairs for testing the 16 pockets and their near copies at other positions.
 - **Method** The 16 pockets were selected by a neural network trained on gene pairs. A custom program placed them on n + 2 repeats for a peptide of 2n residues, which was capped with glycines and ran antiparallel to the array. Complexes were modeled from sequence alone and scored by interface confidence (ipTM) in ESMFold2 or peptide confidence (pLDDT) in OpenDDE, with row and column means removed before computing AUROC. Thresholds, including the cutoff of 0.85, were specified in advance.
 - **Outputs** A score for every array–peptide combination, AUROC for each scaffold, and the winner of each pairwise peptide comparison.
+
+</details>
 
 ### Evidence 4: Solved complexes of other TPR proteins share part of the predicted geometry, but a table of natural pockets identifies the bound residues barely better than chance.
 
@@ -87,37 +104,42 @@ Because the repeat arrays exist only as models, their pockets were compared with
 
 Solved peptide complexes of other tetratricopeptide-repeat (TPR) proteins share part of the geometry predicted for soil-bacterial TPR receptors. (a) In one example, an OpenDDE model of a natural *Pyrinomonas methylaliphatogenes* receptor (orange, UniProt A0A0B6X159, residues 15–409, mean pLDDT 96) with its inferred peptide (yellow) is superposed on solved RapJ–PhrC (gray, PDB 4GYO). Unaligned parts are pale. The TM-score is 0.69 normalized by the predicted receptor’s length and 0.75 by RapJ’s. Such repeat arrays superpose readily, and a reversed chain scores 0.63. (b) Short peptides run antiparallel to the repeats in 26 of 35 sequence clusters and parallel in 2 (7 are not shown). (c) In a different set of 36 clusters, each pocket (the site holding one peptide residue) was compared with a table of 40 natural pockets, and amino acids (shapes) were ranked from worst (0) to best (1) pocket match. Across 266 residue–pocket pairs, the bound residue ranks at 0.54 (95% interval 0.50–0.59), barely above chance (0.50).
 
-**Limitations.** The full two-pocket pattern rests on structure predictions, which are uncertain guides to binding. Two known substitutions, in the receptors RapF [8] and AimR [11], broaden specificity rather than switching it, arguing against strictly selective pockets.
+> **Limitations:** The full two-pocket pattern rests on structure predictions, which are uncertain guides to binding. Two known substitutions, in the receptors RapF <sup>[[8]](#ref-8)</sup> and AimR <sup>[[11]](#ref-11)</sup>, broaden specificity rather than switching it, arguing against strictly selective pockets.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Solved TPR complexes; Published binding data
 - **Inputs** TPR–peptide complexes from the PDB, clustered at 40% identity (for example, 3RO2, 3ZFW, 7T7T, 4I9C, 4GYO, and 5Y24), with 35 clusters scored for orientation and a different set of 36 (266 residue–pocket pairs) scored for rank. Four published binding matrices for designed repeat proteins, and binding or activation matrices for natural receptors, including Rap, ComR, and Rgg. Thirteen peptide-variant scans and two further sets of 762 and 56 experimentally tested designs.
 - **Method** A custom program measured the similarity (BLOSUM62, summed over five positions) between each pocket of a solved complex and the tabulated pocket for every amino acid. Intervals for the scaled rank came from a cluster bootstrap. Agreement between predictor scores (ESMFold2 and OpenDDE) and published data was measured by area under the ROC curve (AUROC) for the matrices and by Spearman correlation for the peptide-variant scans. Thresholds were specified in advance.
 - **Outputs** Peptide orientation in each cluster, the scaled rank for each pocket, AUROC for each matrix, and the correlation with measured binding in each scan.
 
-## Potential follow-ups
+</details>
+
+## Potential Follow-ups
 
 *If one receptor family in soil bacteria recognizes individual peptide residues through coevolving pockets…*
 
-1. **When a new signal evolves, which changes first, the receptor pocket or its peptide residue?** A signal and its receptor must evolve together, yet changing one alone risks breaking communication. Either could move first: receptor mutants gain by cheating [12] in a mathematical model of bacterial cooperation, whereas *Bacillus* signal genes can duplicate and diverge [13], bridging old and new specificities. In the soil receptor family, gene pairs caught halfway might combine a new pocket with the old peptide, or the old pocket with two peptide variants. Such intermediates could show whether new signals arise through cheating or without communication ever lapsing.
-2. **Do some soil bacteria eavesdrop through receptors whose pockets match another species’ peptide?** Detecting other species’ signals could let a bacterium anticipate what its neighbors will do. In Firmicutes bacteria, many peptide-sensing systems lack a signal gene and may be eavesdroppers [14]. If the soil receptor family has such unpaired members, their pockets could suggest which peptides they detect, much as an amino acid code predicts the RNA targets [15] of some plant repeat proteins. An excess of matches to peptides from the same soil might show whether these bacteria monitor relatives, competitors, or phages.
+1. **When a new signal evolves, which changes first, the receptor pocket or its peptide residue?** A signal and its receptor must evolve together, yet changing one alone risks breaking communication. Either could move first: receptor mutants gain by cheating <sup>[[12]](#ref-12)</sup> in a mathematical model of bacterial cooperation, whereas *Bacillus* signal genes can duplicate and diverge <sup>[[13]](#ref-13)</sup>, bridging old and new specificities. In the soil receptor family, gene pairs caught halfway might combine a new pocket with the old peptide, or the old pocket with two peptide variants. Such intermediates could show whether new signals arise through cheating or without communication ever lapsing.
+2. **Do some soil bacteria eavesdrop through receptors whose pockets match another species’ peptide?** Detecting other species’ signals could let a bacterium anticipate what its neighbors will do. In Firmicutes bacteria, many peptide-sensing systems lack a signal gene and may be eavesdroppers <sup>[[14]](#ref-14)</sup>. If the soil receptor family has such unpaired members, their pockets could suggest which peptides they detect, much as an amino acid code predicts the RNA targets <sup>[[15]](#ref-15)</sup> of some plant repeat proteins. An excess of matches to peptides from the same soil might show whether these bacteria monitor relatives, competitors, or phages.
 
 ## References
 
-1. Reichen et al. 2016, Journal of Molecular Biology. “Computationally Designed Armadillo Repeat Proteins for Modular Peptide Recognition.” Armadillo repeat proteins were computationally designed for modular peptide recognition. [Link](https://doi.org/10.1016/j.jmb.2016.09.012)
-2. Wu et al. 2025, Science. “Design of intrinsically disordered region binding proteins.” Repeat binders with one pocket per dipeptide unit bound LK, RT, and GA repeats at picomolar–nanomolar affinity, and 18×18 and 20×20 all-by-all matrices showed largely orthogonal binding. [Link](https://doi.org/10.1126/science.adr8063)
-3. Wu et al. 2023, Nature. “De novo design of modular peptide-binding proteins by superhelical matching.” Designed repeat proteins bound tripeptide-repeat peptides in polyproline II conformation with nanomolar to picomolar affinity, and crystal structures showed the designed hydrogen-bond ladders. [Link](https://doi.org/10.1038/s41586-023-05909-9)
-4. Speltz et al. 2015, ACS Chemical Biology. “Design of Protein–Peptide Interaction Modules for Assembling Supramolecular Structures in Vivo and in Vitro.” Three designed tetratricopeptide-repeat affinity proteins each bound a cognate peptide with low cross-reactivity, worked in many cellular contexts, and had systematically tunable affinity. [Link](https://doi.org/10.1021/acschembio.5b00415)
-5. Cortajarena & Regan 2006, Protein Science. “Ligand binding by TPR domains.” This comparison of natural and designed TPR domains reports that binding activity, introduced by Cortajarena et al. (2004) onto a designed consensus TPR protein, yielded a series whose affinities for the peptide run from 200 µM to below 1 µM. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2242500/)
-6. Jackrel et al. 2009, Protein Science. “Redesign of a protein–peptide interaction: Characterization and applications.” In the TPR2A domain of HOP, three positions of the pocket for the last residue of the peptide MEEVD were varied among hydrophobic residues, on a scaffold that also carries D110K; one variant binds MEEVF at 1.2 µM (about 3 µM as a free peptide) and a hydrophobic variant binds MEEVD at 240 µM, whereas TPR2A binds MEEVD at about 17 µM and MEEVF at 110 µM (peptides fused to GST unless noted). [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2762588/)
-7. Grove et al. 2010, Journal of the American Chemical Society. “Stimuli-Responsive Smart Gels Realized via Modular Protein Design.” TPR arrays that incorporate peptide-binding and spacer three-repeat modules were cross-linked by multivalent peptide ligands into hydrogels. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3282109/)
-8. Gallego del Sol & Marina 2013, PLoS Biology. “Structural Basis of Rap Phosphatase Inhibition by Phr Peptides.” The RapF–PhrF structure separated conserved anchor residues from less conserved specificity residues, which contact every peptide side chain (Gly3 has none); E303K let RapF bind PhrC as well as PhrF, relaxing selectivity. [Link](https://doi.org/10.1371/journal.pbio.1001511)
-9. Gallego del Sol et al. 2019, Molecular Cell. “Deciphering the Molecular Mechanism Underpinning Phage Arbitrium Communication Systems.” In the structure of SPbeta AimR with its peptide AimP, the AimR residues that contact the peptide are aligned, for one representative of each of six major AimR families, with the peptide residues that they face (Figure 5B). [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC6458997/)
-10. Gallego-del-Sol et al. 2026, Cell (doi 10.1016/j.cell.2026.03.004; preprint bioRxiv 10.1101/2025.10.13.681337). “Phages communicate across species to shape microbial ecosystems.” Some arbitrium phages sense other phages’ peptides; in clade 2, conservation suggests that peptide positions 2 and 3 mainly set specificity, structures show AimR residue 363 beside position 2, and small changes in recognition residues give different degrees of promiscuity. [Link](https://doi.org/10.1016/j.cell.2026.03.004)
-11. Gallego del Sol et al. 2022, Nature Communications. “Insights into the mechanism of action of the arbitrium communication system in SPbeta phages.” A single N273A substitution let Katmira AimR bind and respond to the SPβ peptide while still responding to its own (bound more weakly than by the wild type) but not phi3T’s. [Link](https://doi.org/10.1038/s41467-022-31144-3)
-12. Eldar 2011, Proceedings of the National Academy of Sciences. “Social conflict drives the evolutionary divergence of quorum sensing.” In a mathematical model of quorum sensing that controlled public goods, signal and receptor coevolved through alternating cheating receptor mutations and signal mutations that gave immunity to cheating. [Link](https://doi.org/10.1073/pnas.1102923108)
-13. Even-Tov et al. 2016, PLoS Biology. “Transient Duplication-Dependent Divergence and Horizontal Transfer Underlie the Evolutionary Dynamics of Bacterial Cell–Cell Signaling.” In *Bacillus* Rap-Phr systems, duplication and divergence of the signal gene within a locus created the promiscuous intermediate required for specificity to diverge. [Link](https://doi.org/10.1371/journal.pbio.2000330)
-14. Felipe-Ruiz et al. 2022, mBio. “Structural and Genomic Evolution of RRNPPA Systems and Their Pheromone Signaling.” In the RRNPPA family of peptide quorum-sensing systems in Firmicutes, many systems lacked pheromone genes and were proposed as possible eavesdroppers, some on phage activity. [Link](https://doi.org/10.1128/mbio.02514-22)
-15. Takenaka et al. 2013, PLoS ONE. “Improved Computational Target Site Prediction for Pentatricopeptide Repeat RNA Editing Factors.” RNA editing target sites in plant organelles were predicted from the repeat motifs of pentatricopeptide-repeat proteins and then verified experimentally. [Link](https://doi.org/10.1371/journal.pone.0065343)
+1. <a id="ref-1"></a>Reichen et al. 2016, Journal of Molecular Biology. “Computationally Designed Armadillo Repeat Proteins for Modular Peptide Recognition.” Armadillo repeat proteins were computationally designed for modular peptide recognition. [Link](https://doi.org/10.1016/j.jmb.2016.09.012)
+2. <a id="ref-2"></a>Wu et al. 2025, Science. “Design of intrinsically disordered region binding proteins.” Repeat binders with one pocket per dipeptide unit bound LK, RT, and GA repeats at picomolar–nanomolar affinity, and 18×18 and 20×20 all-by-all matrices showed largely orthogonal binding. [Link](https://doi.org/10.1126/science.adr8063)
+3. <a id="ref-3"></a>Wu et al. 2023, Nature. “De novo design of modular peptide-binding proteins by superhelical matching.” Designed repeat proteins bound tripeptide-repeat peptides in polyproline II conformation with nanomolar to picomolar affinity, and crystal structures showed the designed hydrogen-bond ladders. [Link](https://doi.org/10.1038/s41586-023-05909-9)
+4. <a id="ref-4"></a>Speltz et al. 2015, ACS Chemical Biology. “Design of Protein–Peptide Interaction Modules for Assembling Supramolecular Structures in Vivo and in Vitro.” Three designed tetratricopeptide-repeat affinity proteins each bound a cognate peptide with low cross-reactivity, worked in many cellular contexts, and had systematically tunable affinity. [Link](https://doi.org/10.1021/acschembio.5b00415)
+5. <a id="ref-5"></a>Cortajarena & Regan 2006, Protein Science. “Ligand binding by TPR domains.” This comparison of natural and designed TPR domains reports that binding activity, introduced by Cortajarena et al. (2004) onto a designed consensus TPR protein, yielded a series whose affinities for the peptide run from 200 µM to below 1 µM. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2242500/)
+6. <a id="ref-6"></a>Jackrel et al. 2009, Protein Science. “Redesign of a protein–peptide interaction: Characterization and applications.” In the TPR2A domain of HOP, three positions of the pocket for the last residue of the peptide MEEVD were varied among hydrophobic residues, on a scaffold that also carries D110K; one variant binds MEEVF at 1.2 µM (about 3 µM as a free peptide) and a hydrophobic variant binds MEEVD at 240 µM, whereas TPR2A binds MEEVD at about 17 µM and MEEVF at 110 µM (peptides fused to GST unless noted). [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2762588/)
+7. <a id="ref-7"></a>Grove et al. 2010, Journal of the American Chemical Society. “Stimuli-Responsive Smart Gels Realized via Modular Protein Design.” TPR arrays that incorporate peptide-binding and spacer three-repeat modules were cross-linked by multivalent peptide ligands into hydrogels. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3282109/)
+8. <a id="ref-8"></a>Gallego del Sol & Marina 2013, PLoS Biology. “Structural Basis of Rap Phosphatase Inhibition by Phr Peptides.” The RapF–PhrF structure separated conserved anchor residues from less conserved specificity residues, which contact every peptide side chain (Gly3 has none); E303K let RapF bind PhrC as well as PhrF, relaxing selectivity. [Link](https://doi.org/10.1371/journal.pbio.1001511)
+9. <a id="ref-9"></a>Gallego del Sol et al. 2019, Molecular Cell. “Deciphering the Molecular Mechanism Underpinning Phage Arbitrium Communication Systems.” In the structure of SPbeta AimR with its peptide AimP, the AimR residues that contact the peptide are aligned, for one representative of each of six major AimR families, with the peptide residues that they face (Figure 5B). [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC6458997/)
+10. <a id="ref-10"></a>Gallego-del-Sol et al. 2026, Cell (doi 10.1016/j.cell.2026.03.004; preprint bioRxiv 10.1101/2025.10.13.681337). “Phages communicate across species to shape microbial ecosystems.” Some arbitrium phages sense other phages’ peptides; in clade 2, conservation suggests that peptide positions 2 and 3 mainly set specificity, structures show AimR residue 363 beside position 2, and small changes in recognition residues give different degrees of promiscuity. [Link](https://doi.org/10.1016/j.cell.2026.03.004)
+11. <a id="ref-11"></a>Gallego del Sol et al. 2022, Nature Communications. “Insights into the mechanism of action of the arbitrium communication system in SPbeta phages.” A single N273A substitution let Katmira AimR bind and respond to the SPβ peptide while still responding to its own (bound more weakly than by the wild type) but not phi3T’s. [Link](https://doi.org/10.1038/s41467-022-31144-3)
+12. <a id="ref-12"></a>Eldar 2011, Proceedings of the National Academy of Sciences. “Social conflict drives the evolutionary divergence of quorum sensing.” In a mathematical model of quorum sensing that controlled public goods, signal and receptor coevolved through alternating cheating receptor mutations and signal mutations that gave immunity to cheating. [Link](https://doi.org/10.1073/pnas.1102923108)
+13. <a id="ref-13"></a>Even-Tov et al. 2016, PLoS Biology. “Transient Duplication-Dependent Divergence and Horizontal Transfer Underlie the Evolutionary Dynamics of Bacterial Cell–Cell Signaling.” In *Bacillus* Rap-Phr systems, duplication and divergence of the signal gene within a locus created the promiscuous intermediate required for specificity to diverge. [Link](https://doi.org/10.1371/journal.pbio.2000330)
+14. <a id="ref-14"></a>Felipe-Ruiz et al. 2022, mBio. “Structural and Genomic Evolution of RRNPPA Systems and Their Pheromone Signaling.” In the RRNPPA family of peptide quorum-sensing systems in Firmicutes, many systems lacked pheromone genes and were proposed as possible eavesdroppers, some on phage activity. [Link](https://doi.org/10.1128/mbio.02514-22)
+15. <a id="ref-15"></a>Takenaka et al. 2013, PLoS ONE. “Improved Computational Target Site Prediction for Pentatricopeptide Repeat RNA Editing Factors.” RNA editing target sites in plant organelles were predicted from the repeat motifs of pentatricopeptide-repeat proteins and then verified experimentally. [Link](https://doi.org/10.1371/journal.pone.0065343)
 
 ## Data Sources & Public Accessions
 
@@ -125,48 +147,32 @@ Solved peptide complexes of other tetratricopeptide-repeat (TPR) proteins share 
 
 GTDB release 232, Logan, ENA, NCBI, and JGI IMG assemblies; listed *Fulvivirga kasyanovii* and *Flavobacterium johnsoniae* UW101
 
-- [GCF_039523515.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_039523515.1/)
-- [GCF_000016645.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000016645.1/)
-- [NC_009441.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_009441.1)
+**Accessions:** [`GCF_039523515.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_039523515.1/) · [`GCF_000016645.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000016645.1/) · [`NC_009441.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_009441.1)
 
 ### Proteins and families
 
 *Pyrinomonas methylaliphatogenes* K22 receptor, UW101 TPR sensor kinase, and a Pfam TPR family
 
-- [A0A0B6X159](https://www.uniprot.org/uniprotkb/A0A0B6X159)
-- [A5FI60](https://www.uniprot.org/uniprotkb/A5FI60)
-- [PF13424](https://www.ebi.ac.uk/interpro/entry/pfam/PF13424/)
+**Accessions:** [`A0A0B6X159`](https://www.uniprot.org/uniprotkb/A0A0B6X159) · [`A5FI60`](https://www.uniprot.org/uniprotkb/A5FI60) · [`PF13424`](https://www.ebi.ac.uk/interpro/entry/pfam/PF13424/)
 
 ### Solved TPR complexes
 
 Examples of PDB TPR-peptide complexes used to score the pocket table
 
-- [3RO2](https://www.rcsb.org/structure/3RO2)
-- [3ZFW](https://www.rcsb.org/structure/3ZFW)
-- [7T7T](https://www.rcsb.org/structure/7T7T)
-- [4I9C](https://www.rcsb.org/structure/4I9C)
-- [4GYO](https://www.rcsb.org/structure/4GYO)
-- [5Y24](https://www.rcsb.org/structure/5Y24)
+**Accessions:** [`3RO2`](https://www.rcsb.org/structure/3RO2) · [`3ZFW`](https://www.rcsb.org/structure/3ZFW) · [`7T7T`](https://www.rcsb.org/structure/7T7T) · [`4I9C`](https://www.rcsb.org/structure/4I9C) · [`4GYO`](https://www.rcsb.org/structure/4GYO) · [`5Y24`](https://www.rcsb.org/structure/5Y24)
 
 ### Published binding data
 
 Measured matrices, peptide-variant scans, and design outcomes from published articles
 
-- [PMC12949689](https://pmc.ncbi.nlm.nih.gov/articles/PMC12949689/)
-- [PMC10115654](https://pmc.ncbi.nlm.nih.gov/articles/PMC10115654/)
-- [PMC5199041](https://pmc.ncbi.nlm.nih.gov/articles/PMC5199041/)
-- [PMC5131902](https://pmc.ncbi.nlm.nih.gov/articles/PMC5131902/)
-- [PMC3679016](https://pmc.ncbi.nlm.nih.gov/articles/PMC3679016/)
-- [PMC13654480](https://pmc.ncbi.nlm.nih.gov/articles/PMC13654480/)
-- [PMC8913300](https://pmc.ncbi.nlm.nih.gov/articles/PMC8913300/)
-- [PMC11053023](https://pmc.ncbi.nlm.nih.gov/articles/PMC11053023/)
-- [PMC5476825](https://pmc.ncbi.nlm.nih.gov/articles/PMC5476825/)
-- [PMC3877065](https://pmc.ncbi.nlm.nih.gov/articles/PMC3877065/)
-- [PMC9741652](https://pmc.ncbi.nlm.nih.gov/articles/PMC9741652/)
-- [PMC8605241](https://pmc.ncbi.nlm.nih.gov/articles/PMC8605241/)
-- [PMC11267282](https://pmc.ncbi.nlm.nih.gov/articles/PMC11267282/)
-- [PMC6565748](https://pmc.ncbi.nlm.nih.gov/articles/PMC6565748/)
-- [PMC12432402](https://pmc.ncbi.nlm.nih.gov/articles/PMC12432402/)
+**Accessions (15 total):** [`PMC12949689`](https://pmc.ncbi.nlm.nih.gov/articles/PMC12949689/) · [`PMC10115654`](https://pmc.ncbi.nlm.nih.gov/articles/PMC10115654/) · [`PMC5199041`](https://pmc.ncbi.nlm.nih.gov/articles/PMC5199041/) · [`PMC5131902`](https://pmc.ncbi.nlm.nih.gov/articles/PMC5131902/) · [`PMC3679016`](https://pmc.ncbi.nlm.nih.gov/articles/PMC3679016/) · [`PMC13654480`](https://pmc.ncbi.nlm.nih.gov/articles/PMC13654480/) …
+
+<details>
+<summary>Show all 15 accessions</summary>
+
+[`PMC12949689`](https://pmc.ncbi.nlm.nih.gov/articles/PMC12949689/) · [`PMC10115654`](https://pmc.ncbi.nlm.nih.gov/articles/PMC10115654/) · [`PMC5199041`](https://pmc.ncbi.nlm.nih.gov/articles/PMC5199041/) · [`PMC5131902`](https://pmc.ncbi.nlm.nih.gov/articles/PMC5131902/) · [`PMC3679016`](https://pmc.ncbi.nlm.nih.gov/articles/PMC3679016/) · [`PMC13654480`](https://pmc.ncbi.nlm.nih.gov/articles/PMC13654480/) · [`PMC8913300`](https://pmc.ncbi.nlm.nih.gov/articles/PMC8913300/) · [`PMC11053023`](https://pmc.ncbi.nlm.nih.gov/articles/PMC11053023/) · [`PMC5476825`](https://pmc.ncbi.nlm.nih.gov/articles/PMC5476825/) · [`PMC3877065`](https://pmc.ncbi.nlm.nih.gov/articles/PMC3877065/) · [`PMC9741652`](https://pmc.ncbi.nlm.nih.gov/articles/PMC9741652/) · [`PMC8605241`](https://pmc.ncbi.nlm.nih.gov/articles/PMC8605241/) · [`PMC11267282`](https://pmc.ncbi.nlm.nih.gov/articles/PMC11267282/) · [`PMC6565748`](https://pmc.ncbi.nlm.nih.gov/articles/PMC6565748/) · [`PMC12432402`](https://pmc.ncbi.nlm.nih.gov/articles/PMC12432402/)
+
+</details>
 
 ### Structure predictors and databases
 
@@ -178,12 +184,15 @@ For the Joint Genome Institute data used here: these sequence data were produced
 
 ## Related Conjectures
 
-- [#137 — Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes](../../07-cellular-complexity/c137/README.md) *(Chapter VII: Origins of cellular complexity)*
-- [#21 — Treble-clef zinc fingers of some bacterial genomic islands may read insertion sites segment by segment](../../02-gene-editors/c021/README.md) *(Chapter II: Nature's gene editors)*
-- [#301 — Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes](../../02-gene-editors/c301/README.md) *(Chapter II: Nature's gene editors)*
-- [#145 — Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea](../../07-cellular-complexity/c145/README.md) *(Chapter VII: Origins of cellular complexity)*
+- [#137 — Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes](../../07-cellular-complexity/c137/README.md) ([中文版](../../07-cellular-complexity/c137/README.zh.md)) *(Chapter VII: Origins of cellular complexity)*
+- [#21 — Treble-clef zinc fingers of some bacterial genomic islands may read insertion sites segment by segment](../../02-gene-editors/c021/README.md) ([中文版](../../02-gene-editors/c021/README.zh.md)) *(Chapter II: Nature's gene editors)*
+- [#301 — Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes](../../02-gene-editors/c301/README.md) ([中文版](../../02-gene-editors/c301/README.zh.md)) *(Chapter II: Nature's gene editors)*
+- [#145 — Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea](../../07-cellular-complexity/c145/README.md) ([中文版](../../07-cellular-complexity/c145/README.zh.md)) *(Chapter VII: Origins of cellular complexity)*
 
 ## Local Assets (SHA-256 Verified)
+
+<details>
+<summary><strong>View all 6 verified figure/asset files</strong></summary>
 
 | File | Kind | Size | SHA-256 |
 |---|---|---:|---|
@@ -193,6 +202,8 @@ For the Joint Genome Institute data used here: these sequence data were produced
 | [`figures/ev-measured-chart.svg`](./figures/ev-measured-chart.svg) | `evidence_figure` | 574.2 KB | `0d71e09968ac38be…` |
 | [`figures/ev-natural-chart.svg`](./figures/ev-natural-chart.svg) | `evidence_figure` | 41.3 KB | `66a8285668c09950…` |
 | [`share.png`](./share.png) | `share_card` | 39.5 KB | `af7078148a8de8a8…` |
+
+</details>
 
 ## Citation
 

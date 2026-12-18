@@ -1,30 +1,32 @@
-[← Claude Conjectures](../../../README.md) · [Chapter II: Nature's gene editors](../README.md) · [Official Page ↗](https://conjectures.claude.com/genome-gazing/84)
+[← Home](../../../README.md) · [Chapter II: Nature's gene editors](../README.md) · **[中文精译版](./README.zh.md)** / English · [Official Page ↗](https://conjectures.claude.com/genome-gazing/84)
 
 # Conjecture #84: Hundreds of helical-repeat proteins may each specify one T-to-G change in a peat protist’s mitochondrial RNA
 
 > **Repeat proteins and RNA–DNA differences** — A peat protist’s mitochondrial RNA shows G at 636 sites where the DNA has T, and its nuclear genome encodes roughly as many helical-repeat proteins.
 
+**Quick Jump:** [Significance](#significance-if-true) · [Summary](#summary) · [Figure](#overview-figure) · [Evidence](#computational-evidence) · [Follow-ups](#potential-follow-ups) · [Data Sources](#data-sources--public-accessions) · [References](#references)
+
 | Field | Value |
 |---|---|
-| **ID** | `#84` (`c084`) |
-| **Status** | Conjecture |
-| **Catalog & Chapter** | Catalog I: *Genome Gazing* — Chapter II: Nature's gene editors |
-| **Version & Release** | `v3` (first released `2026-12-16`, page updated `2026-12-17`) |
+| **ID / Status** | `#84` (`c084`) · Conjecture |
+| **Chapter** | Catalog I: *Genome Gazing* — Chapter II: Nature's gene editors |
+| **Version** | `v3` (first released `2026-12-16`, updated `2026-12-17`) |
 | **Organisms** | Protists and algae |
 | **Topics** | RNA editing, DNA/RNA binding, Organelles and symbiosis |
 | **Data Modalities** | Microbes, Proteins, Genes and RNA, DNA reads, RNA reads, Structures |
 | **Tools** | — |
-| **Keywords** | Soil, RNA editing and modification, DNA-binding and RNA-binding proteins, Repeat proteins, Mitochondria, Protists, RNA biology, Protist genomics, helical-repeat proteins, mitochondrial RNA-DNA differences, protein-nucleic acid recognition code, one uncultured cercozoan peat protist (unnamed) |
-| **Evidence / Figures / Data Sources** | 4 evidence blocks · 4 figures · 6 data sources (33 accessions) · 14 references |
-| **Canonical Files** | [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+| **Contents** | 4 evidence blocks · 4 figures · 6 data sources (33 accessions) · 14 references |
+| **Files** | [`README.zh.md`](./README.zh.md) · [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+
+<sub>**Keywords:** Soil · RNA editing and modification · DNA-binding and RNA-binding proteins · Repeat proteins · Mitochondria · Protists · RNA biology · Protist genomics · helical-repeat proteins · mitochondrial RNA-DNA differences · protein-nucleic acid recognition code · one uncultured cercozoan peat protist (unnamed)</sub>
 
 ## Significance if true
 
-In plant mitochondria, RNA editing results in transcripts that differ from their genes at specific sites. These sites are selected by pentatricopeptide repeat (PPR) proteins, whose helical repeats recognize nearby nucleotides through an amino acid code. If the conjecture is correct, a protist from peat would use a different kind of helical repeat to select sites where T in mitochondrial DNA appears as G in RNA. This system would add to the few known codes by which proteins read nucleic acids. The hundreds of T-to-G differences would themselves be of an unusual kind, as known RNA editing only occasionally converts U to G [1][2][3].
+In plant mitochondria, RNA editing results in transcripts that differ from their genes at specific sites. These sites are selected by pentatricopeptide repeat (PPR) proteins, whose helical repeats recognize nearby nucleotides through an amino acid code. If the conjecture is correct, a protist from peat would use a different kind of helical repeat to select sites where T in mitochondrial DNA appears as G in RNA. This system would add to the few known codes by which proteins read nucleic acids. The hundreds of T-to-G differences would themselves be of an unusual kind, as known RNA editing only occasionally converts U to G <sup>[[1]](#ref-1),[[2]](#ref-2),[[3]](#ref-3)</sup>.
 
 ## Summary
 
-PPR editing factors recognize a sequence at a fixed distance from the edited base [4], and some serve only one or two sites [5] (Fig. 1a). Helical-repeat proteins have also been proposed to select editing sites in the protist *Diplonema* [6]. In an uncultured cercozoan protist from peat, sequencing reads now reveal 636 mitochondrial sites where the DNA has T but the RNA shows G, and the nuclear genome appears to encode roughly as many helical-repeat proteins. Under a fitted code linking amino acids to nucleotides, many of these proteins loosely matched sequences at a fixed distance from the sites. Even protein families held out from the fitting matched 193 distinct sites, compared with at most 35 sites when other Ts served as decoys (Fig. 1b). Natural selection also appears to preserve the matched sequences in three close relatives. Hundreds of the proteins may thus each direct one T-to-G change by recognizing the adjacent sequence, much as PPR factors direct editing (Fig. 1a).
+PPR editing factors recognize a sequence at a fixed distance from the edited base <sup>[[4]](#ref-4)</sup>, and some serve only one or two sites <sup>[[5]](#ref-5)</sup> (Fig. 1a). Helical-repeat proteins have also been proposed to select editing sites in the protist *Diplonema* <sup>[[6]](#ref-6)</sup>. In an uncultured cercozoan protist from peat, sequencing reads now reveal 636 mitochondrial sites where the DNA has T but the RNA shows G, and the nuclear genome appears to encode roughly as many helical-repeat proteins. Under a fitted code linking amino acids to nucleotides, many of these proteins loosely matched sequences at a fixed distance from the sites. Even protein families held out from the fitting matched 193 distinct sites, compared with at most 35 sites when other Ts served as decoys (Fig. 1b). Natural selection also appears to preserve the matched sequences in three close relatives. Hundreds of the proteins may thus each direct one T-to-G change by recognizing the adjacent sequence, much as PPR factors direct editing (Fig. 1a).
 
 ## Overview Figure
 
@@ -36,14 +38,19 @@ Hundreds of helical-repeat proteins may each specify one T-to-G site, where a pe
 
 ### Evidence 1: Peat metagenomes and metatranscriptomes reveal an uncultured protist whose mitochondrial RNA shows G at hundreds of sites where the DNA has T.
 
-Comparison of RNA reads with the mitochondrial genome identified 636 such T-to-G sites but only one site with the reverse change. A related lineage showed the same bias, with T-to-G changes making up 386 of its 387 RNA–DNA differences. To test whether a second form of the protist’s genome encodes the Gs, fragments of DNA and RNA spanning several sites were checked for G at three neighboring sites. This pattern occurred in almost all RNA fragments (22,246 of 22,399) but in none of the 11,492 DNA fragments that closely matched the genome, a contrast that argues against a second DNA form with neighboring Gs. The G in the RNA could instead arise from RNA editing, which occurs in other protists [7][8] and occasionally converts U to G [1][2][3], or from transcription of a damaged or modified A on the template strand. Nanopore DNA sequencing is sensitive to such bases, and it miscalled the sites far more often on this strand (73 of 170 base calls, from ten molecules) than on the coding strand (2 of 436 base calls). This asymmetry recurred in a second run and is consistent with a DNA modification.
+Comparison of RNA reads with the mitochondrial genome identified 636 such T-to-G sites but only one site with the reverse change. A related lineage showed the same bias, with T-to-G changes making up 386 of its 387 RNA–DNA differences. To test whether a second form of the protist’s genome encodes the Gs, fragments of DNA and RNA spanning several sites were checked for G at three neighboring sites. This pattern occurred in almost all RNA fragments (22,246 of 22,399) but in none of the 11,492 DNA fragments that closely matched the genome, a contrast that argues against a second DNA form with neighboring Gs. The G in the RNA could instead arise from RNA editing, which occurs in other protists <sup>[[7]](#ref-7),[[8]](#ref-8)</sup> and occasionally converts U to G <sup>[[1]](#ref-1),[[2]](#ref-2),[[3]](#ref-3)</sup>, or from transcription of a damaged or modified A on the template strand. Nanopore DNA sequencing is sensitive to such bases, and it miscalled the sites far more often on this strand (73 of 170 base calls, from ten molecules) than on the coding strand (2 of 436 base calls). This asymmetry recurred in a second run and is consistent with a DNA modification.
 
-**Limitations.** The RNA–DNA differences could reflect technical errors, nuclear copies of mitochondrial DNA, or co-occurring strains. Rare Gs elsewhere in the RNA did not follow the proteins’ recognition code, suggesting another factor, perhaps RNA-guided, makes the T-to-G changes.
+> **Limitations:** The RNA–DNA differences could reflect technical errors, nuclear copies of mitochondrial DNA, or co-occurring strains. Rare Gs elsewhere in the RNA did not follow the proteins’ recognition code, suggesting another factor, perhaps RNA-guided, makes the T-to-G changes.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Sequence Read Archive; Peat metatranscriptome runs; Nanopore long reads
 - **Inputs** Sequence Read Archive data, mainly from peat, soil, and moss, comprising 34 peat DNA runs and 49 RNA runs (58 for the fragment test). Nanopore reads from other samples.
 - **Method** The 25,586-nucleotide mitochondrial genome was assembled from the DNA runs, and a custom program called differences in the RNA runs, with the reverse change as a control. DNA and RNA fragments were tested if they spanned at least three sites and each mapped read was at least 97% identical to the genome, with G for T scored as identical. This cutoff removed divergent reads, mainly of conserved rRNA genes. Nanopore miscalls on the template strand were compared with those on the coding strand and with a 1.4% background. The T7 polymerase test and the test of rare Gs were specified in advance, whereas the 97% cutoff was exploratory.
 - **Outputs** Base counts per site in DNA and RNA, nanopore miscalls per strand, and agreement between rare Gs and the code.
+
+</details>
 
 ### Evidence 2: Metagenome assemblies show that the protist encodes hundreds of helical-repeat proteins, and a fitted code loosely matches many of them to target sequences beside T-to-G sites.
 
@@ -53,12 +60,17 @@ An estimated 600 nuclear genes encode a predicted enzyme domain attached to heli
 
 Helical-repeat proteins of a peat protist loosely match mitochondrial T-to-G sites, where DNA has T but RNA shows G. (a) A fitted code predicts target nucleotides from each protein’s amino acids. A protein matches when its best-scoring target in the mitochondrial genome begins five nucleotides (nt) downstream of a site. (b) In an exploratory test, 27 of 121 proteins held out from fitting matched a site, compared with 8.9 for the same proteins with their inner helices reordered (shuffled helices) and 3.8 expected by chance. However, fitting alone can also produce matches.
 
-**Limitations.** Fitting alone can produce matches by crowding proteins onto the same sites. The decoy test addressing this problem failed its positive control, the recovery of artificially planted codes, though these were weaker than intended.
+> **Limitations:** Fitting alone can produce matches by crowding proteins onto the same sites. The decoy test addressing this problem failed its positive control, the recovery of artificially planted codes, though these were weaker than intended.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Peat metagenome sequencing runs; Nanopore long reads; Sequence Read Archive
 - **Inputs** The mitochondrial genome, its 636 T-to-G sites, and 549 genes with complete repeat regions. The genes were assembled mainly from long reads and peat DNA runs (including BioProject PRJNA1301652) and were attributed to the protist by co-abundance.
 - **Method** Custom programs scored each protein across the mitochondrial genome, and real and shuffled proteins were compared by binomial and Fisher tests. The 121 held-out proteins were also tested on a largely overlapping list of 622 sites, and 67 newly assembled proteins were scored with a separately refitted code. That refit was made with knowledge of the conjecture, tuned with the first code in view, and fixed before the 67 proteins were scored. The test on real and decoy lists used the same genome, its 636 sites, and 526 of the genes (352 held-out family representatives) but fitted every code from scratch. Its rule for choosing among fits was set with knowledge of the scores for one decoy list and part of one planted code, but before any result on real sites. Each decoy lay at least 60 nucleotides from the site that it replaced and had similar downstream composition. To count shared sites, the first code was refitted and genes were assigned to sites independently, with support of at least 4 to 1. Criteria for merging genes included at least 90% protein or DNA identity. Thresholds for the decisive tests, the planted codes, and the strict rule were specified in advance, whereas code fitting and the 121-protein test were exploratory.
 - **Outputs** Matched proteins and distinct sites for each test set and control, the site assigned to each gene, and the number of gene pairs sharing a site.
+
+</details>
 
 ### Evidence 3: Synonymous substitutions in the mitochondrial genomes of three close relatives suggest that selection preserves the predicted target sequences.
 
@@ -68,51 +80,61 @@ The protist’s mitochondrial genome was compared with those of three relatives,
 
 Selection appears to preserve the predicted targets of the peat protist’s helical-repeat proteins. Bars count synonymous substitutions in the mitochondrial genomes of three close relatives. A fitted code linking amino acids to nucleotides ranked the possible substitutions into thirds by their effect on a protein’s match to its target, as illustrated below the bars. Chance alone would give similar counts in each third (dashed line). Instead, counts fall from 119 substitutions that would favor the match to 83 in between and 49 that would weaken it (z = 5.5).
 
-**Limitations.** Group-level matches do not show that individual proteins pair with specific sites. The RNA–DNA difference persisted at all eight sites with substantially weakened matches and in all four cases where the matched gene appeared absent.
+> **Limitations:** Group-level matches do not show that individual proteins pair with specific sites. The RNA–DNA difference persisted at all eight sites with substantially weakened matches and in all four cases where the matched gene appeared absent.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Sequence Read Archive; Relative species genomes
 - **Inputs** About 400 sequencing runs, used to assemble the mitochondrial genomes of three close relatives. Helical-repeat genes from the Alaskan relative (52% mitochondrial protein identity to the protist), a relative of that species, a sister lineage, a forest species, three Danish species, and one other related species.
 - **Method** Custom programs ranked synonymous changes by code preference and scored the proteins of other species. Each species’ z score compared the advantage of real over shuffled proteins at the sites with the same advantage at 2,000 shifted distances, a null that was chosen post hoc. The 339-protein, covariation and gene-loss tests were specified in advance.
 - **Outputs** Synonymous substitutions in each third of code preference, residue changes per changed nucleotide, and a z score for each species.
 
+</details>
+
 ### Evidence 4: DNA-binding simulations on ESMFold2 structure models also recover more T-to-G sites with real proteins than with shuffled ones.
 
-In the ESMFold2 models, the proteins’ helical repeat resembles a DNA-binding helix of the ColE2-P9 plasmid replication protein, which recognizes a specific sequence [9][10]. When superimposed, the two helices deviate by 0.8–1.6 Å, compared with at least 2.2 Å for five other structures that bind the minor groove of DNA. If the protist’s repeats also bind DNA, their binding energies should indicate which nucleotides they prefer. Binding to random stretches of the protist’s mitochondrial DNA was therefore simulated for fragments of 76 proteins that the fitted code had already matched. The resulting energies were then used in place of the code to predict a target for each of 504 proteins, assuming one nucleotide per helical turn. A T-to-G site was counted as recovered if a predicted target lay beside it. Under a basic scoring rule, real proteins recovered 35 sites, compared with an average of 20 and at most 30 in 200 sets of shuffled proteins (Fig. 4). A broader rule widened this margin (78 sites compared with 22). The simulated energies thus recover some sites without having been fitted to them.
+In the ESMFold2 models, the proteins’ helical repeat resembles a DNA-binding helix of the ColE2-P9 plasmid replication protein, which recognizes a specific sequence <sup>[[9]](#ref-9),[[10]](#ref-10)</sup>. When superimposed, the two helices deviate by 0.8–1.6 Å, compared with at least 2.2 Å for five other structures that bind the minor groove of DNA. If the protist’s repeats also bind DNA, their binding energies should indicate which nucleotides they prefer. Binding to random stretches of the protist’s mitochondrial DNA was therefore simulated for fragments of 76 proteins that the fitted code had already matched. The resulting energies were then used in place of the code to predict a target for each of 504 proteins, assuming one nucleotide per helical turn. A T-to-G site was counted as recovered if a predicted target lay beside it. Under a basic scoring rule, real proteins recovered 35 sites, compared with an average of 20 and at most 30 in 200 sets of shuffled proteins (Fig. 4). A broader rule widened this margin (78 sites compared with 22). The simulated energies thus recover some sites without having been fitted to them.
 
 ![Bars show real proteins recovering 35 T-to-G sites against a shuffled mean of 20 (highest of 200 sets, 30) under the basic rule, and 78 against 22 under the exploratory broader rule.](figures/ev-physics-chart.svg)
 
 Simulated DNA binding recovers more T-to-G sites (T in mitochondrial DNA, G in RNA) with a peat protist’s real helical-repeat proteins than with shuffled proteins. Binding energies from ESMFold2 models of fragments of 76 proteins predict targets for 504 proteins, and a site beside a predicted target counts as recovered. Under the basic scoring rule, real proteins recover 35 sites, compared with a mean of 20 and at most 30 in 200 control sets of shuffled proteins. Under the broader, exploratory rule, real proteins recover 78 sites, compared with 22. Models from other structure predictors did not reproduce this result.
 
-**Limitations.** Simulations alone do not show whether the proteins bind DNA, RNA or a hybrid. Five similar approaches failed to recover sites, simulations underperformed in the Alaskan relative, and the broader rule was chosen knowing the code.
+> **Limitations:** Simulations alone do not show whether the proteins bind DNA, RNA or a hybrid. Five similar approaches failed to recover sites, simulations underperformed in the Alaskan relative, and the broader rule was chosen knowing the code.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Protein Data Bank; Predicted protist protein sequences
-- **Inputs** Sequences of 504 helical-repeat proteins from the protist, and fragments of 76 that the code had matched. The crystal structure of the ColE2-P9 replication protein (PDB 3VW4 [9]) and five other minor-groove crystal structures.
+- **Inputs** Sequences of 504 helical-repeat proteins from the protist, and fragments of 76 that the code had matched. The crystal structure of the ColE2-P9 replication protein (PDB 3VW4 <sup>[[9]](#ref-9)</sup>) and five other minor-groove crystal structures.
 - **Method** Structures were predicted with ESMFold2 and compared with OpenFold3, Protenix, Boltz-2, and AlphaFold2 models. All-atom molecular dynamics of each fragment on random stretches of the protist’s mitochondrial DNA ran for 2 ns (five proteins’ repeats on their own predicted targets ran for 30 ns). Binding energies were estimated by in silico base substitution (a published method; Gapsys and de Groot 2017). The basic scoring rule and the threshold for other predictors were specified in advance, whereas the broader rule was exploratory.
 - **Outputs** Structural deviation from each crystal structure, the predicted target of each protein, and sites recovered for each scoring rule and control.
 
-## Potential follow-ups
+</details>
+
+## Potential Follow-ups
 
 *If hundreds of helical-repeat proteins each specify one T-to-G site in a protist’s mitochondria…*
 
-1. **Do the proteins also bind beside ordinary Gs, ready to mask future G-to-T mutations?** Nuclear genes might predetermine where a mitochondrial genome is free to mutate. An *Arabidopsis* helical-repeat protein edited 33 off-target RNA sites when expressed in tobacco [11]; rare stray Gs in the protist’s RNA did not follow its proteins’ recognition code, but secondary targets beside DNA-encoded Gs would go unseen. Binding beside a G should be harmless and would keep the RNA unchanged if that G mutated to T, fitting the theory that editing machinery precedes the need for it [12]. An answer could explain how hundreds of sites arose, each borrowing an existing protein before gaining its own.
-2. **Do the proteins mark some mitochondrial DNA copies for expression and leave others unmarked for inheritance?** A single organelle could have its own germline and soma. T-to-G sites show signs of a modified template adenine, which might put G into DNA as well as RNA, since some human DNA polymerases can insert G opposite 8-oxoadenine [13]. Yet the protist’s DNA keeps its Ts, perhaps because only working copies are marked, much as the ciliate *Oxytricha* expresses a rearranged copy of its germline genome [14]. Learning whether replication avoids or ignores such marks could explain how they recode genes without becoming mutations.
+1. **Do the proteins also bind beside ordinary Gs, ready to mask future G-to-T mutations?** Nuclear genes might predetermine where a mitochondrial genome is free to mutate. An *Arabidopsis* helical-repeat protein edited 33 off-target RNA sites when expressed in tobacco <sup>[[11]](#ref-11)</sup>; rare stray Gs in the protist’s RNA did not follow its proteins’ recognition code, but secondary targets beside DNA-encoded Gs would go unseen. Binding beside a G should be harmless and would keep the RNA unchanged if that G mutated to T, fitting the theory that editing machinery precedes the need for it <sup>[[12]](#ref-12)</sup>. An answer could explain how hundreds of sites arose, each borrowing an existing protein before gaining its own.
+2. **Do the proteins mark some mitochondrial DNA copies for expression and leave others unmarked for inheritance?** A single organelle could have its own germline and soma. T-to-G sites show signs of a modified template adenine, which might put G into DNA as well as RNA, since some human DNA polymerases can insert G opposite 8-oxoadenine <sup>[[13]](#ref-13)</sup>. Yet the protist’s DNA keeps its Ts, perhaps because only working copies are marked, much as the ciliate *Oxytricha* expresses a rearranged copy of its germline genome <sup>[[14]](#ref-14)</sup>. Learning whether replication avoids or ignores such marks could explain how they recode genes without becoming mutations.
 
 ## References
 
-1. Mungpakdee et al. 2014, Genome Biology and Evolution. “Massive Gene Transfer and Extensive RNA Editing of a Symbiotic Dinoflagellate Plastid Genome.” *Symbiodinium minutum* plastid minicircle transcripts carried nine RNA editing types, including rare U-to-G transversions and a novel G-to-U type, among 471 edits. [Link](https://doi.org/10.1093/gbe/evu109)
-2. Liew et al. 2017, PLoS Genetics. “Condition-specific RNA editing in the coral symbiont *Symbiodinium microadriaticum*.” All twelve base-substitution edit types, including rare T-to-G (U-to-G) edits, occurred among 3,304 edited sites in the *Symbiodinium microadriaticum* nuclear genome. [Link](https://doi.org/10.1371/journal.pgen.1006619)
-3. Lonergan and Gray 1993, Science. “Editing of Transfer RNAs in *Acanthamoeba castellanii* Mitochondria.” In *Acanthamoeba castellanii* mitochondria, certain tRNAs differed from their genes by U-to-A, U-to-G, and A-to-G changes in the acceptor stem. [Link](https://doi.org/10.1126/science.8430334)
-4. Barkan et al. 2012, PLoS Genetics. “A Combinatorial Amino Acid Code for RNA Recognition by Pentatricopeptide Repeat Proteins.” Plant PPR editing factors aligned upstream of edited cytidines at a fixed offset, with residues 6 and 1′ of P and S (not L) repeats specifying the bound nucleotide. [Link](https://doi.org/10.1371/journal.pgen.1002910)
-5. Oldenkott et al. 2019, Communications Biology. “Plant-type pentatricopeptide repeat proteins with a DYW domain drive C-to-U RNA editing in *Escherichia coli*.” All *Physcomitrella patens* editing sites were attributed to DYW-type PPR factors serving one or two sites, e.g. PPR65 (one) and PPR56 (two), which alone edited in *E. coli*. [Link](https://doi.org/10.1038/s42003-019-0328-3)
-6. Valach et al. 2026, bioRxiv. “A microeukaryotic PPR-DYW protein supports multisite C- and A-deamination RNA editing.” In *Diplonema papillatum*, the single PPR-DYW deaminase PPRD1 co-purified with potential RNA-binding helical-repeat proteins, which were proposed as sub-stoichiometric specificity factors for editing. [Link](https://doi.org/10.64898/2026.09.04.749523)
-7. Fu et al. 2014, Genome Biology and Evolution. “Missing Genes, Multiple ORFs, and C-to-U Type RNA Editing in *Acrasis kona* (Heterolobosea, Excavata) Mitochondrial DNA.” Noted that *Naegleria gruberi* has two verified mitochondrial C-to-U editing sites yet 11 nuclear DYW-type PPR proteins, paralleling *Acrasis kona* (two sites, 12 proteins). [Link](https://doi.org/10.1093/gbe/evu180)
-8. Yabuki et al. 2025, Microbes and Environments. “Massive RNA Editing in Ascetosporean Mitochondria.” Paradinid mitochondria carried hundreds of nonsynonymous A-to-I and C-to-U edits, with an ADAR-like protein lacking dsRBD, immunolocalized to mitochondria but not shown to mediate editing. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11946409/)
-9. Itou et al. 2015, Journal of Biological Chemistry. “Structural Basis for Replication Origin Unwinding by an Initiator Primase of Plasmid ColE2-P9.” The crystal structure of the ColE2-P9 Rep DNA-binding domain bound to origin DNA showed sequence-specific recognition and unwinding by three contiguous modules, including PriCT. [Link](https://doi.org/10.1074/jbc.m114.595645)
-10. Hiraga et al. 1994, Journal of Bacteriology. “Comparative analysis of the replicon regions of eleven ColE2-related plasmids.” Across ColE2-related plasmids, Rep–origin binding specificity might be set by nucleotide indels and substitutions at origin sites matched by apparently corresponding amino-acid indels and substitutions in Rep C-terminal regions. [Link](https://doi.org/10.1128/jb.176.23.7233-7243.1994)
-11. Loiacono et al. 2022, Molecular Biology and Evolution. “Emergence of Novel RNA-Editing Sites by Changes in the Binding Affinity of a Conserved PPR Protein.” The ancient PPR protein QED1 targeted a recently gained editing site in Brassicaceae, and *Arabidopsis* QED1 expressed in tobacco edited 33 off-target sites, causing mutant phenotypes. [Link](https://doi.org/10.1093/molbev/msac222)
-12. Gray 2012, Biochemistry. “Evolutionary Origin of RNA Editing.” A model based on constructive neutral evolution proposed that RNA editing machinery exists before it is needed and lets potentially harmful mutations persist. [Link](https://doi.org/10.1021/bi300419r)
-13. Koag et al. 2019, Journal of the American Chemical Society. “Mutagenic Replication of the Major Oxidative Adenine Lesion 7,8-Dihydro-8-oxoadenine by Human DNA Polymerases.” Human DNA polymerases η and β inserted G about 170-fold and 100-fold more efficiently, respectively, opposite the oxidized base 8-oxoadenine than opposite adenine. [Link](https://doi.org/10.1021/jacs.8b08551)
-14. Chen et al. 2015, Genome Biology and Evolution. “Combinatorial DNA rearrangement facilitates the origin of new genes in ciliates.” *Oxytricha trifallax* was described as producing its transcriptionally active somatic nucleus from a copy of its germline nucleus, through programmed rearrangements that build functional genes. [Link](https://doi.org/10.1093/gbe/evv172)
+1. <a id="ref-1"></a>Mungpakdee et al. 2014, Genome Biology and Evolution. “Massive Gene Transfer and Extensive RNA Editing of a Symbiotic Dinoflagellate Plastid Genome.” *Symbiodinium minutum* plastid minicircle transcripts carried nine RNA editing types, including rare U-to-G transversions and a novel G-to-U type, among 471 edits. [Link](https://doi.org/10.1093/gbe/evu109)
+2. <a id="ref-2"></a>Liew et al. 2017, PLoS Genetics. “Condition-specific RNA editing in the coral symbiont *Symbiodinium microadriaticum*.” All twelve base-substitution edit types, including rare T-to-G (U-to-G) edits, occurred among 3,304 edited sites in the *Symbiodinium microadriaticum* nuclear genome. [Link](https://doi.org/10.1371/journal.pgen.1006619)
+3. <a id="ref-3"></a>Lonergan and Gray 1993, Science. “Editing of Transfer RNAs in *Acanthamoeba castellanii* Mitochondria.” In *Acanthamoeba castellanii* mitochondria, certain tRNAs differed from their genes by U-to-A, U-to-G, and A-to-G changes in the acceptor stem. [Link](https://doi.org/10.1126/science.8430334)
+4. <a id="ref-4"></a>Barkan et al. 2012, PLoS Genetics. “A Combinatorial Amino Acid Code for RNA Recognition by Pentatricopeptide Repeat Proteins.” Plant PPR editing factors aligned upstream of edited cytidines at a fixed offset, with residues 6 and 1′ of P and S (not L) repeats specifying the bound nucleotide. [Link](https://doi.org/10.1371/journal.pgen.1002910)
+5. <a id="ref-5"></a>Oldenkott et al. 2019, Communications Biology. “Plant-type pentatricopeptide repeat proteins with a DYW domain drive C-to-U RNA editing in *Escherichia coli*.” All *Physcomitrella patens* editing sites were attributed to DYW-type PPR factors serving one or two sites, e.g. PPR65 (one) and PPR56 (two), which alone edited in *E. coli*. [Link](https://doi.org/10.1038/s42003-019-0328-3)
+6. <a id="ref-6"></a>Valach et al. 2026, bioRxiv. “A microeukaryotic PPR-DYW protein supports multisite C- and A-deamination RNA editing.” In *Diplonema papillatum*, the single PPR-DYW deaminase PPRD1 co-purified with potential RNA-binding helical-repeat proteins, which were proposed as sub-stoichiometric specificity factors for editing. [Link](https://doi.org/10.64898/2026.09.04.749523)
+7. <a id="ref-7"></a>Fu et al. 2014, Genome Biology and Evolution. “Missing Genes, Multiple ORFs, and C-to-U Type RNA Editing in *Acrasis kona* (Heterolobosea, Excavata) Mitochondrial DNA.” Noted that *Naegleria gruberi* has two verified mitochondrial C-to-U editing sites yet 11 nuclear DYW-type PPR proteins, paralleling *Acrasis kona* (two sites, 12 proteins). [Link](https://doi.org/10.1093/gbe/evu180)
+8. <a id="ref-8"></a>Yabuki et al. 2025, Microbes and Environments. “Massive RNA Editing in Ascetosporean Mitochondria.” Paradinid mitochondria carried hundreds of nonsynonymous A-to-I and C-to-U edits, with an ADAR-like protein lacking dsRBD, immunolocalized to mitochondria but not shown to mediate editing. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC11946409/)
+9. <a id="ref-9"></a>Itou et al. 2015, Journal of Biological Chemistry. “Structural Basis for Replication Origin Unwinding by an Initiator Primase of Plasmid ColE2-P9.” The crystal structure of the ColE2-P9 Rep DNA-binding domain bound to origin DNA showed sequence-specific recognition and unwinding by three contiguous modules, including PriCT. [Link](https://doi.org/10.1074/jbc.m114.595645)
+10. <a id="ref-10"></a>Hiraga et al. 1994, Journal of Bacteriology. “Comparative analysis of the replicon regions of eleven ColE2-related plasmids.” Across ColE2-related plasmids, Rep–origin binding specificity might be set by nucleotide indels and substitutions at origin sites matched by apparently corresponding amino-acid indels and substitutions in Rep C-terminal regions. [Link](https://doi.org/10.1128/jb.176.23.7233-7243.1994)
+11. <a id="ref-11"></a>Loiacono et al. 2022, Molecular Biology and Evolution. “Emergence of Novel RNA-Editing Sites by Changes in the Binding Affinity of a Conserved PPR Protein.” The ancient PPR protein QED1 targeted a recently gained editing site in Brassicaceae, and *Arabidopsis* QED1 expressed in tobacco edited 33 off-target sites, causing mutant phenotypes. [Link](https://doi.org/10.1093/molbev/msac222)
+12. <a id="ref-12"></a>Gray 2012, Biochemistry. “Evolutionary Origin of RNA Editing.” A model based on constructive neutral evolution proposed that RNA editing machinery exists before it is needed and lets potentially harmful mutations persist. [Link](https://doi.org/10.1021/bi300419r)
+13. <a id="ref-13"></a>Koag et al. 2019, Journal of the American Chemical Society. “Mutagenic Replication of the Major Oxidative Adenine Lesion 7,8-Dihydro-8-oxoadenine by Human DNA Polymerases.” Human DNA polymerases η and β inserted G about 170-fold and 100-fold more efficiently, respectively, opposite the oxidized base 8-oxoadenine than opposite adenine. [Link](https://doi.org/10.1021/jacs.8b08551)
+14. <a id="ref-14"></a>Chen et al. 2015, Genome Biology and Evolution. “Combinatorial DNA rearrangement facilitates the origin of new genes in ciliates.” *Oxytricha trifallax* was described as producing its transcriptionally active somatic nucleus from a copy of its germline nucleus, through programmed rearrangements that build functional genes. [Link](https://doi.org/10.1093/gbe/evv172)
 
 ## Data Sources & Public Accessions
 
@@ -120,64 +142,44 @@ Simulated DNA binding recovers more T-to-G sites (T in mitochondrial DNA, G in R
 
 Some of the peat sequencing runs used to assemble the protist’s mitochondrial genome or nuclear genes
 
-- [PRJNA1301652](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1301652)
-- [SRR8556103](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556103)
-- [SRR8556138](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556138)
-- [SRR8556099](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556099)
-- [SRR8554098](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554098)
-- [SRR8554091](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554091)
-- [SRR8554083](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554083)
-- [SRR8556101](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556101)
-- [SRR8556102](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556102)
-- [SRR9648364](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9648364)
+**Accessions (10 total):** [`PRJNA1301652`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1301652) · [`SRR8556103`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556103) · [`SRR8556138`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556138) · [`SRR8556099`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556099) · [`SRR8554098`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554098) · [`SRR8554091`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554091) …
+
+<details>
+<summary>Show all 10 accessions</summary>
+
+[`PRJNA1301652`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1301652) · [`SRR8556103`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556103) · [`SRR8556138`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556138) · [`SRR8556099`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556099) · [`SRR8554098`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554098) · [`SRR8554091`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554091) · [`SRR8554083`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8554083) · [`SRR8556101`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556101) · [`SRR8556102`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR8556102) · [`SRR9648364`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR9648364)
+
+</details>
 
 ### Other runs with protist
 
 Other soil and moss runs in which the protist is most abundant
 
-- [SRR7093796](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7093796)
-- [SRR7096238](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7096238)
-- [SRR34148723](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34148723)
-- [SRR18184159](https://www.ncbi.nlm.nih.gov/sra/?term=SRR18184159)
+**Accessions:** [`SRR7093796`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7093796) · [`SRR7096238`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR7096238) · [`SRR34148723`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR34148723) · [`SRR18184159`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR18184159)
 
 ### Nanopore long reads
 
 Danish long-read runs used to recover helical-repeat genes of the protist and its relatives
 
-- [ERR11630394](https://www.ebi.ac.uk/ena/browser/view/ERR11630394)
-- [ERR17627314](https://www.ebi.ac.uk/ena/browser/view/ERR17627314)
-- [ERR17627288](https://www.ebi.ac.uk/ena/browser/view/ERR17627288)
-- [ERR17627371](https://www.ebi.ac.uk/ena/browser/view/ERR17627371)
-- [ERR17627391](https://www.ebi.ac.uk/ena/browser/view/ERR17627391)
-- [ERR17627392](https://www.ebi.ac.uk/ena/browser/view/ERR17627392)
-- [ERR17627393](https://www.ebi.ac.uk/ena/browser/view/ERR17627393)
-- [ERR17627394](https://www.ebi.ac.uk/ena/browser/view/ERR17627394)
+**Accessions:** [`ERR11630394`](https://www.ebi.ac.uk/ena/browser/view/ERR11630394) · [`ERR17627314`](https://www.ebi.ac.uk/ena/browser/view/ERR17627314) · [`ERR17627288`](https://www.ebi.ac.uk/ena/browser/view/ERR17627288) · [`ERR17627371`](https://www.ebi.ac.uk/ena/browser/view/ERR17627371) · [`ERR17627391`](https://www.ebi.ac.uk/ena/browser/view/ERR17627391) · [`ERR17627392`](https://www.ebi.ac.uk/ena/browser/view/ERR17627392) · [`ERR17627393`](https://www.ebi.ac.uk/ena/browser/view/ERR17627393) · [`ERR17627394`](https://www.ebi.ac.uk/ena/browser/view/ERR17627394)
 
 ### Sister-lineage runs
 
 Runs in which a close bog relative outnumbers the protist
 
-- [SRR11570458](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11570458)
-- [SRR23247664](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23247664)
-- [SRR13557795](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13557795)
-- [SRR13557793](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13557793)
-- [SRR6490520](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6490520)
-- [SRR30280420](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30280420)
-- [SRR6943224](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6943224)
+**Accessions:** [`SRR11570458`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11570458) · [`SRR23247664`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23247664) · [`SRR13557795`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13557795) · [`SRR13557793`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR13557793) · [`SRR6490520`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6490520) · [`SRR30280420`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR30280420) · [`SRR6943224`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR6943224)
 
 ### Further sequencing projects
 
 Environmental sequencing projects drawn on for genes and relatives
 
-- [PRJEB58634](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB58634)
-- [PRJNA603240](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA603240)
-- [PRJNA633240](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA633240)
+**Accessions:** [`PRJEB58634`](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB58634) · [`PRJNA603240`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA603240) · [`PRJNA633240`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA633240)
 
 ### Plasmid replication protein crystal
 
 Crystal structure of a bacterial plasmid replication protein with the resembling DNA-binding helix
 
-- [3VW4](https://www.rcsb.org/structure/3VW4)
+**Accessions:** [`3VW4`](https://www.rcsb.org/structure/3VW4)
 
 ### Acknowledgment
 
@@ -185,12 +187,15 @@ For the Joint Genome Institute data used here: these sequence data were produced
 
 ## Related Conjectures
 
-- [#10 — Some soil protists may recode their mitochondrial RNA from U to G at hundreds of sites](../../03-splicing/c010/README.md) *(Chapter III: Novelties and oddities in splicing)*
-- [#93 — Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA](../../03-splicing/c093/README.md) *(Chapter III: Novelties and oddities in splicing)*
-- [#174 — Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae](../../02-gene-editors/c174/README.md) *(Chapter II: Nature's gene editors)*
-- [#142 — A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing](../../02-gene-editors/c142/README.md) *(Chapter II: Nature's gene editors)*
+- [#10 — Some soil protists may recode their mitochondrial RNA from U to G at hundreds of sites](../../03-splicing/c010/README.md) ([中文版](../../03-splicing/c010/README.zh.md)) *(Chapter III: Novelties and oddities in splicing)*
+- [#93 — Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA](../../03-splicing/c093/README.md) ([中文版](../../03-splicing/c093/README.zh.md)) *(Chapter III: Novelties and oddities in splicing)*
+- [#174 — Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae](../../02-gene-editors/c174/README.md) ([中文版](../../02-gene-editors/c174/README.zh.md)) *(Chapter II: Nature's gene editors)*
+- [#142 — A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing](../../02-gene-editors/c142/README.md) ([中文版](../../02-gene-editors/c142/README.zh.md)) *(Chapter II: Nature's gene editors)*
 
 ## Local Assets (SHA-256 Verified)
+
+<details>
+<summary><strong>View all 5 verified figure/asset files</strong></summary>
 
 | File | Kind | Size | SHA-256 |
 |---|---|---:|---|
@@ -199,6 +204,8 @@ For the Joint Genome Institute data used here: these sequence data were produced
 | [`figures/ev-match-chart.svg`](./figures/ev-match-chart.svg) | `evidence_figure` | 19.6 KB | `5e855d751bcbac13…` |
 | [`figures/ev-physics-chart.svg`](./figures/ev-physics-chart.svg) | `evidence_figure` | 12.4 KB | `e7c27b890378664d…` |
 | [`share.png`](./share.png) | `share_card` | 33.1 KB | `afe27da24adfbfb8…` |
+
+</details>
 
 ## Citation
 

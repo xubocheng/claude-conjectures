@@ -1,22 +1,24 @@
-[← Claude Conjectures](../../../README.md) · [Chapter I: New nucleotides and genetic codes](../README.md) · [Official Page ↗](https://conjectures.claude.com/genome-gazing/27)
+[← Home](../../../README.md) · [Chapter I: New nucleotides and genetic codes](../README.md) · **[中文精译版](./README.zh.md)** / English · [Official Page ↗](https://conjectures.claude.com/genome-gazing/27)
 
 # Conjecture #27: A wastewater phage may replace both adenine and thymine in its DNA with modified bases
 
 > **Doubly modified phage DNA** — Tn5 transposase cuts the phage’s DNA as though both modified bases were present, and a single operon encodes enzymes that could make them.
 
+**Quick Jump:** [Significance](#significance-if-true) · [Summary](#summary) · [Figure](#overview-figure) · [Evidence](#computational-evidence) · [Follow-ups](#potential-follow-ups) · [Data Sources](#data-sources--public-accessions) · [References](#references)
+
 | Field | Value |
 |---|---|
-| **ID** | `#27` (`c027`) |
-| **Status** | Conjecture |
-| **Catalog & Chapter** | Catalog I: *Genome Gazing* — Chapter I: New nucleotides and genetic codes |
-| **Version & Release** | `v1` (first released `2026-12-17`, page updated `2026-12-17`) |
+| **ID / Status** | `#27` (`c027`) · Conjecture |
+| **Chapter** | Catalog I: *Genome Gazing* — Chapter I: New nucleotides and genetic codes |
+| **Version** | `v1` (first released `2026-12-17`, updated `2026-12-17`) |
 | **Organisms** | Phages |
 | **Topics** | DNA modification, Enzymes and metabolism |
 | **Data Modalities** | Microbes, Genes and RNA, Metabolism, DNA reads, Genomes, Protein databases, Structures |
 | **Tools** | — |
-| **Keywords** | Phages and archaeal viruses, Modified bases, Enzymes, Phage biology, DNA chemistry, Modified DNA bases, 2-aminoadenine, 5-hydroxymethyluracil, An uncultured wastewater phage (host unknown) |
-| **Evidence / Figures / Data Sources** | 4 evidence blocks · 3 figures · 10 data sources (33 accessions) · 10 references |
-| **Canonical Files** | [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+| **Contents** | 4 evidence blocks · 3 figures · 10 data sources (33 accessions) · 10 references |
+| **Files** | [`README.zh.md`](./README.zh.md) · [`page.json`](./page.json) · [`figure.svg`](./figure.svg) · [`share.png`](./share.png) |
+
+<sub>**Keywords:** Phages and archaeal viruses · Modified bases · Enzymes · Phage biology · DNA chemistry · Modified DNA bases · 2-aminoadenine · 5-hydroxymethyluracil · An uncultured wastewater phage (host unknown)</sub>
 
 ## Significance if true
 
@@ -24,7 +26,7 @@ In the DNA of nearly all cells, adenine pairs with thymine. Some phages replace 
 
 ## Summary
 
-Cyanophage S-2L replaces adenine (A) with 2-aminoadenine (Z) [1], whereas *Bacillus* phage SP8 replaces thymine (T) with 5-hydroxymethyluracil (hmU) [2]. Neither replacement is visible in a genome sequence, because Z and hmU are read as A and T. However, each modified base changes where Tn5 transposase cuts DNA during library preparation, leaving a recognizable cut pattern. Wastewater sequencing libraries from three continents now show both patterns in a single uncultured phage (Fig. 1a). In Indian samples, the sum of the two explains 94% of the phage’s cut pattern, whereas either alone explains at most 59% (Fig. 1b). The complete genome, assembled from a New Zealand sample, shows both patterns along its entire length and encodes the Z synthesis enzyme PurZ and a likely hmU synthase in one operon. Given its cut pattern and its genes, the phage may replace both A and T in the same DNA, pairing Z with hmU or a closely related base (Fig. 1a).
+Cyanophage S-2L replaces adenine (A) with 2-aminoadenine (Z) <sup>[[1]](#ref-1)</sup>, whereas *Bacillus* phage SP8 replaces thymine (T) with 5-hydroxymethyluracil (hmU) <sup>[[2]](#ref-2)</sup>. Neither replacement is visible in a genome sequence, because Z and hmU are read as A and T. However, each modified base changes where Tn5 transposase cuts DNA during library preparation, leaving a recognizable cut pattern. Wastewater sequencing libraries from three continents now show both patterns in a single uncultured phage (Fig. 1a). In Indian samples, the sum of the two explains 94% of the phage’s cut pattern, whereas either alone explains at most 59% (Fig. 1b). The complete genome, assembled from a New Zealand sample, shows both patterns along its entire length and encodes the Z synthesis enzyme PurZ and a likely hmU synthase in one operon. Given its cut pattern and its genes, the phage may replace both A and T in the same DNA, pairing Z with hmU or a closely related base (Fig. 1a).
 
 ## Overview Figure
 
@@ -42,23 +44,33 @@ Because Tn5 cuts DNA before amplification erases modified bases, its cut sites w
 
 A wastewater phage’s cut pattern (nucleotides around Tn5 transposase cuts) fits summed patterns from reference phages thought to carry 2-aminoadenine (Z) or 5-hydroxymethyluracil (hmU). (a) In Indian samples, hmU explains 47% of the pattern, Z 59%, and their weighted sum 94%. Control sums replacing hmU with uracil or one of three hmU derivatives explain at most 74%. (b) From top to bottom, the phage’s hmU pattern strength (fitted weight, with the reference set to 1) is 0.84, 0.80, 0.86, 1.07, 1.00, and 0.92, compared with at most 0.14 in presumably unmodified control DNA.
 
-**Limitations.** The phage’s bases have not been measured chemically, so a single unknown base could mimic both cut patterns. In one analysis of a second Indian study, adding hmU to Z barely improved the fit.
+> **Limitations:** The phage’s bases have not been measured chemically, so a single unknown base could mimic both cut patterns. In one analysis of a second Indian study, adding hmU to Z barely improved the fit.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Wastewater and creek Tn5 sequencing libraries; Reference phage sequencing runs; Public metagenome contigs
 - **Inputs** The Tn5 libraries came from wastewater in India (12 samples with 28,853 phage cuts, PRJNA1415085, and a second study, PRJEB81436), Kampala (SRR28434172, SRR28434171), and New Zealand (ERR14847235, ERR14847233), and from a polluted Philippine creek (SRR26638712). The environmental references were three PurZ-encoding contigs for Z (assembled from the public reads of SRR37020607 with a custom program) and a soil relative of phage Adastra for hmU (SRR19546428). The cultured references were two relatives of a known Z phage (SRR32578187, SRR12622056) and the hmU phage SPO1 (PRJNA932315). The other substitutes for T were represented by environmental relatives of phage phiR1-37 (uracil) and of phages SP10, ViI, and M6 (hmU derivatives). The control library (ERR12949664, recorded as whole-genome amplified) and the Brazilian wastewater library (ERR16981134, PRJEB111150) had been made without Tn5. The Brazilian reference for modified T was a phage with a likely hypermodification gene, from two sister libraries (ERR16981118, ERR16981121). Further data came from a related phage species in sludge digesters (SRR11235434 and four other libraries) and from nanopore sequencing of Sri Lankan sewage (SRR31851543).
 - **Method** A custom program located cuts from read starts and compared the surrounding nucleotides with those in unmodified DNA, usually from the same study. The percentage of the cut pattern that a fit explains is its gain in log-likelihood relative to that of a freely fitted pattern. Corrected fits included a term for loss of Tn5’s usual preference. Among the uncorrected fits was a simpler fit of positions −3 to 4, whose references were 39 PurZ-encoding contigs for Z and phage Adastra for hmU (SRR28968994). The comparison of substitutes for T, the test of the Brazilian library and the expected weights (at most 0.25 for SP10 alongside hmU, and at least 0.5 for Z and hmU in uncorrected fits) were specified in advance.
 - **Outputs** Z and hmU weights for each library and contig, with a correlation or a percentage explained for each fit.
 
+</details>
+
 ### Evidence 2: Tn5 cut sites from one New Zealand sample show both patterns along the whole genome, favoring one phage with two modified bases over two phages with one each.
 
 The cut sites were tested for signs that the Z and hmU patterns come from separate phages, either joined in a chimeric assembly or mixed in the sample. A chimera would show each pattern in a different part of the genome, but all 15 windows along the genome showed both patterns, in the deepest New Zealand library and in pooled Indian samples. Each New Zealand window matched the cut pattern of the whole genome (r = 0.84–0.94), with excess cuts near AT dinucleotides, as expected for Z, and near TT, as expected for hmU. By contrast, a Z-only phage lacked the excess near TT, and three unmodified contigs lacked both excesses. A mixture would dilute each pattern by about half (Fig. 1c), but in New Zealand both patterns were close to reference strength (weights of 0.96 for Z and 1.07 for hmU). A mixture also fitted the Indian and New Zealand cuts worse than doubly modified DNA did. To test whether one molecule carries both bases, the cuts at the two ends of each fragment were analyzed together. In libraries from five laboratories, these paired cuts again favored doubly modified DNA, unlike those of simulated half-and-half mixtures. The two modifications therefore appear to occur in the same molecules.
 
-**Limitations.** Cut patterns cannot exclude two separate phages, partly because the assumption that these patterns are additive is untested. In the Philippine library, one of two fitting methods favored a mixture over doubly modified DNA.
+> **Limitations:** Cut patterns cannot exclude two separate phages, partly because the assumption that these patterns are additive is untested. In the Philippine library, one of two fitting methods favored a mixture over doubly modified DNA.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** New Zealand wastewater libraries; Phage chimera sequencing run
 - **Inputs** Two replicate libraries of one New Zealand sample (project PRJEB87631, deposited by the University of Auckland; sample coordinates at Wairoa) supplied 8,159 (ERR14847235) and 3,720 (ERR14847233) phage cuts. The controls were a Z-only phage and three unmodified contigs from these libraries, as well as a known chimera of a Z phage and a phage without the hmU pattern (SRR25891146). Libraries from India (PRJNA1415085, PRJEB81436) and the Philippines (SRR26638712) were also used. The dinoflagellate data (*Amphidinium carterae*, SRR14100002) came from the Tn5 libraries of an algal study (SRP228315).
 - **Method** The circular genome (225,747 bp) was divided into 15-kb windows, and a custom program correlated the cut pattern of each window with that of the whole genome. Excess cuts were measured for AT at position 0 and TT at position 4 from the read start. A mixture was compared with doubly modified DNA by two fitting methods, one with free and one with fixed weights. The paired cuts were compared with simulations of half-and-half mixtures (for four of the five laboratories) and of partial mixtures (for New Zealand and India). The correction for loss of Tn5’s usual preference was applied to the New Zealand weights and the Indian windows, but not to the New Zealand windows or the dinoflagellate. The window test was specified in advance, but the mixture fits were not.
 - **Outputs** A correlation and the excess of cuts near AT and TT for each window, and Z and hmU weights for each library.
+
+</details>
 
 ### Evidence 3: Genome annotation reveals a possible source of both bases: a single operon that encodes the Z synthesis enzyme PurZ and a likely hmU synthase.
 
@@ -68,43 +80,53 @@ The genome was searched for the key enzymes of Z and hmU synthesis, because cut 
 
 One wastewater phage operon may supply both 2-aminoadenine (Z) and 5-hydroxymethyluracil (hmU) or a derivative. (a) The operon encodes a likely hmU synthase and the Z synthesis enzyme PurZ, whose signature serine distinguishes it from the adenine synthesis enzyme PurA. Adenine and thymine lack the highlighted groups. Gene order, sizes, and placement are arbitrary. (b) In sequence alignments, the operon’s synthase scores 181, 142, and only 58 bits against the known or likely hmU synthases of phages nACB2, ΦW-14, and SPO1, respectively. It scores 21–52 bits (highest shown) against the control, thymidylate synthases (the usual source of thymine).
 
-**Limitations.** The synthase could instead make ordinary T, because its activity is hard to predict from sequence [3]. Six of eight genomes with a related synthase but no PurZ showed little of the hmU cut pattern.
+> **Limitations:** The synthase could instead make ordinary T, because its activity is hard to predict from sequence <sup>[[3]](#ref-3)</sup>. Six of eight genomes with a related synthase but no PurZ showed little of the hmU cut pattern.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** Pfam 38; Protein Data Bank; Wastewater metagenome assemblies
 - **Inputs** The predicted proteins were those of the wastewater phage (complete genome, assembled from the public reads of ERR14847235 with a custom program) and of a related species from a biogas fermenter (four contigs, ERR14964779). The reference enzymes were PurA, thymidylate synthases and the known or likely hmU synthases of nACB2, ΦW-14, ViI-like phages and SPO1.
 - **Method** Proteins were annotated by sequence searches and by profile searches of Pfam and the Protein Data Bank (HMMER, HHsearch and HHblits), and their active-site motifs were identified from the alignments. Genomes with a related synthase were scored for the hmU cut pattern, and a weight below 0.3 was counted as low. This cutoff was specified in advance, as were the tests for the PurZ serine and for resemblance to hmU synthases.
 - **Outputs** The closest homologs, bit scores, active-site residues, and operon position of each gene.
 
+</details>
+
 ### Evidence 4: Database searches found gene fragments of the phage in many wastewater sequencing runs but did not find any cataloged virus with both PurZ and an hmU synthase.
 
-Public sequence data were searched to determine how widespread the phage and its two synthesis genes are. Gene fragments of the phage were detected in 278 sequencing runs from 63 projects, and 221 of these runs came from wastewater. The two genes also occur together in metagenome assemblies of a related species and of further lineages, but this combination appears to be rare among cataloged viruses. Profile searches of 10,697,916 sequences in the IMG/VR database never found both genes in the same contig, although they found each gene thousands of times (PurZ in 2,998 contigs and an hmU synthase in 5,410). Nor were the two genes found together by a search for each enzyme’s diagnostic residues or in four other viral databases. Literature searches likewise did not find any genome reported to carry both Z and hmU. A survey of aquatic Z phages did link thymidylate synthase genes to DNA predicted to be modified, but it did not report hmU [4]. Although DNA has been made in the laboratory with Z [5] and even with four noncanonical nucleotides (as cited in [6]), the pairing of Z with hmU would be new in a natural genome.
+Public sequence data were searched to determine how widespread the phage and its two synthesis genes are. Gene fragments of the phage were detected in 278 sequencing runs from 63 projects, and 221 of these runs came from wastewater. The two genes also occur together in metagenome assemblies of a related species and of further lineages, but this combination appears to be rare among cataloged viruses. Profile searches of 10,697,916 sequences in the IMG/VR database never found both genes in the same contig, although they found each gene thousands of times (PurZ in 2,998 contigs and an hmU synthase in 5,410). Nor were the two genes found together by a search for each enzyme’s diagnostic residues or in four other viral databases. Literature searches likewise did not find any genome reported to carry both Z and hmU. A survey of aquatic Z phages did link thymidylate synthase genes to DNA predicted to be modified, but it did not report hmU <sup>[[4]](#ref-4)</sup>. Although DNA has been made in the laboratory with Z <sup>[[5]](#ref-5)</sup> and even with four noncanonical nucleotides (as cited in <sup>[[6]](#ref-6)</sup>), the pairing of Z with hmU would be new in a natural genome.
 
-**Limitations.** Searching by diagnostic residues could have missed genomes, because even this phage’s synthase appears to lack one required residue. At least five IMG/VR genomes were predicted to carry both genes, but none was found.
+> **Limitations:** Searching by diagnostic residues could have missed genomes, because even this phage’s synthase appears to lack one required residue. At least five IMG/VR genomes were predicted to carry both genes, but none was found.
+
+<details>
+<summary><strong>Technical Details (Data / Inputs / Method / Outputs)</strong></summary>
 
 - **Data** IMG/VR v4.1; GenBank/RefSeq viral genomes; UniProt TrEMBL
 - **Inputs** The viral databases were IMG/VR v4.1, GenBank (27,511 genomes), RefSeq, INPHARED, and UniProt TrEMBL 2026_04, supplemented with 3,416 recent NCBI viral assemblies. Metagenome assemblies of public sequencing runs were searched with four of the phage’s genes, which encode PurZ, the synthase, the polymerase, and a virion protein.
 - **Method** Open reading frames in all IMG/VR sequences of at least 5 kb were searched with two Pfam profiles (PF00709 and PF00303) and then with a profile of ten hmU synthases (cutoff 180 bits). A protein was counted as PurZ if it had Ser, Gly, Thr, Cys, or Ala in place of PurA’s Asp13. The separate search for diagnostic residues covered about 810,000 IMG/VR genomes and required Ser13 in PurZ and both Asp143 and Asn177 in the synthase (*E. coli* numbering). Literature searches covered the open-access full text of PubMed Central and bioRxiv up to October 24, 2026. The predictions of at least five genomes and of further double replacements (Z with hmU, or with a modified C or G) were specified in advance.
 - **Outputs** The presence or absence of PurZ and an hmU synthase in each genome or contig, and matches to the phage in each sequencing run.
 
-## Potential follow-ups
+</details>
+
+## Potential Follow-ups
 
 *If a phage replaces adenine with 2-aminoadenine (Z) and thymine with a 5-hydroxymethyluracil (hmU)-like base…*
 
-1. **Does hmU offset the stiffness and higher melting temperature that Z gives DNA?** Modified bases are usually explained as defenses, but a second modification may correct side effects of the first. In vitro, Z stiffens DNA and raises its melting temperature [7], which could slow packaging and strand separation. By contrast, hmU apparently lowered the melting temperature [8] of DNA from the dinoflagellate *Gyrodinium cohnii*, and in this phage hmU would sit directly opposite Z. A balance between the two bases could show how a genome changes its chemistry yet opens and bends normally.
-2. **With Z in place of adenine, does the phage recognize its promoters through hmU instead?** Replacing a base pair preserves what genes encode but may rewrite the signals that switch them on. As bacterial promoters open, a specific adenine flips into a pocket [9] of RNA polymerase’s sigma subunit, an interaction that Z may weaken. A phage protein could instead read hmU on the opposite (template) strand, much as an RNA polymerase of *Bacillus* phage AR9 recognizes that strand and requires uracil in late promoters [10]. Such a shift might show how one base replacement makes a second indispensable.
+1. **Does hmU offset the stiffness and higher melting temperature that Z gives DNA?** Modified bases are usually explained as defenses, but a second modification may correct side effects of the first. In vitro, Z stiffens DNA and raises its melting temperature <sup>[[7]](#ref-7)</sup>, which could slow packaging and strand separation. By contrast, hmU apparently lowered the melting temperature <sup>[[8]](#ref-8)</sup> of DNA from the dinoflagellate *Gyrodinium cohnii*, and in this phage hmU would sit directly opposite Z. A balance between the two bases could show how a genome changes its chemistry yet opens and bends normally.
+2. **With Z in place of adenine, does the phage recognize its promoters through hmU instead?** Replacing a base pair preserves what genes encode but may rewrite the signals that switch them on. As bacterial promoters open, a specific adenine flips into a pocket <sup>[[9]](#ref-9)</sup> of RNA polymerase’s sigma subunit, an interaction that Z may weaken. A phage protein could instead read hmU on the opposite (template) strand, much as an RNA polymerase of *Bacillus* phage AR9 recognizes that strand and requires uracil in late promoters <sup>[[10]](#ref-10)</sup>. Such a shift might show how one base replacement makes a second indispensable.
 
 ## References
 
-1. Czernecki et al. 2021, Nature Communications. “How cyanophage S-2L rejects adenine and incorporates 2-aminoadenine to saturate hydrogen bonding in its DNA.” Showed that cyanophage S-2L’s PrimPol accepts both A and Z, while phage-encoded DatZ specifically hydrolyzes dATP to deoxyadenosine, sparing dZTP and thereby excluding adenine. [Link](https://doi.org/10.1038/s41467-021-22626-x)
-2. Flodman et al. 2020, Frontiers in Microbiology. “In vitro Type II Restriction of Bacteriophage DNA With Modified Pyrimidines.” Nucleoside LC-MS analysis of *Bacillus* phage SP8 DNA confirmed 5-hydroxymethyldeoxyuridine replaced 100% of thymidine, alongside genome sequencing and restriction enzyme profiling. [Link](https://doi.org/10.3389/fmicb.2020.604618)
-3. Kropinski et al. 2018, Viruses. “The Sequence of Two Bacteriophages with Hypermodified Bases Reveals Novel Phage-Host Interactions.” Genome sequencing of *Delftia* phage ΦW-14 and *Bacillus* phage SP-15, where about half of thymine is hypermodified, identified putative hydroxymethyluracil synthases resembling thymidylate synthases. [Link](https://doi.org/10.3390/v10050217)
-4. Yang et al. 2026, Nucleic Acids Research. “Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2,6-diaminopurine biosynthesis pathway.” Enrichment of 2-aminoadenine phages from aquatic metagenomes identified 116 associated protein domains, recapitulating the dZ pathway and proposing new polymerases and nucleoside 2-deoxyribosyltransferase. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13820954/)
-5. Yang et al. 2026, Viruses. “Type II Restriction of 2-Aminoadenosine (dZ)-Modified DNA and Production of dZ-Modified Plasmid in *E. coli*.” Using Q5 polymerase and synthetic dZTP, PCR amplification of pBR322 fragments yielded DNA with 98.6% dZ incorporation by LC-MS, used to test 147 restriction enzymes. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944874/)
-6. Danchin & Fang 2016, Microbial Biotechnology. “Unknown unknowns: essential genes in quest for function.” This perspective on unassigned essential genes of the minimal *Mycoplasma mycoides* JCVI-syn3.0 noted that *Escherichia coli* had thymine replaced by 5-chlorouracil and four noncanonical nucleotides polymerized *in vivo*. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4993169/)
-7. Cristofalo et al. 2019, Biophysical Journal. “Nanomechanics of Diaminopurine-Substituted DNA.” Replacing adenine with Z (2,6-diaminopurine) raised the melting temperature and bending stiffness of DNA in vitro, although it also favored conformations other than the usual B-form helix. [Link](https://doi.org/10.1016/j.bpj.2019.01.027)
-8. Rae 1973, Proceedings of the National Academy of Sciences. “5-Hydroxymethyluracil in the DNA of a Dinoflagellate.” DNA of the dinoflagellate *Gyrodinium cohnii*, with hmU replacing about 37% of thymine, melted as though its G+C content were 35.6% rather than the actual 41.3%. [Link](https://doi.org/10.1073/pnas.70.4.1141)
-9. Karpen and DeHaseth 2015, Biomolecules. “Base Flipping in Open Complex Formation at Bacterial Promoters.” In reviewed studies of bacterial promoter opening, the −11 adenine of the nontemplate strand flipped into a hydrophobic pocket, stacking against a tyrosine of the σ70 subunit. [Link](https://doi.org/10.3390/biom5020668)
-10. Sokolova et al. 2017, Nucleic Acids Research. “A non-canonical multisubunit RNA polymerase encoded by the AR9 phage recognizes the template strand of its uracil-containing promoters.” In vitro, an RNA polymerase of phage AR9, whose DNA contains uracil, recognized the template strand of late promoters and required uracil rather than thymine at conserved positions. [Link](https://doi.org/10.1093/nar/gkx264)
+1. <a id="ref-1"></a>Czernecki et al. 2021, Nature Communications. “How cyanophage S-2L rejects adenine and incorporates 2-aminoadenine to saturate hydrogen bonding in its DNA.” Showed that cyanophage S-2L’s PrimPol accepts both A and Z, while phage-encoded DatZ specifically hydrolyzes dATP to deoxyadenosine, sparing dZTP and thereby excluding adenine. [Link](https://doi.org/10.1038/s41467-021-22626-x)
+2. <a id="ref-2"></a>Flodman et al. 2020, Frontiers in Microbiology. “In vitro Type II Restriction of Bacteriophage DNA With Modified Pyrimidines.” Nucleoside LC-MS analysis of *Bacillus* phage SP8 DNA confirmed 5-hydroxymethyldeoxyuridine replaced 100% of thymidine, alongside genome sequencing and restriction enzyme profiling. [Link](https://doi.org/10.3389/fmicb.2020.604618)
+3. <a id="ref-3"></a>Kropinski et al. 2018, Viruses. “The Sequence of Two Bacteriophages with Hypermodified Bases Reveals Novel Phage-Host Interactions.” Genome sequencing of *Delftia* phage ΦW-14 and *Bacillus* phage SP-15, where about half of thymine is hypermodified, identified putative hydroxymethyluracil synthases resembling thymidylate synthases. [Link](https://doi.org/10.3390/v10050217)
+4. <a id="ref-4"></a>Yang et al. 2026, Nucleic Acids Research. “Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2,6-diaminopurine biosynthesis pathway.” Enrichment of 2-aminoadenine phages from aquatic metagenomes identified 116 associated protein domains, recapitulating the dZ pathway and proposing new polymerases and nucleoside 2-deoxyribosyltransferase. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC13820954/)
+5. <a id="ref-5"></a>Yang et al. 2026, Viruses. “Type II Restriction of 2-Aminoadenosine (dZ)-Modified DNA and Production of dZ-Modified Plasmid in *E. coli*.” Using Q5 polymerase and synthetic dZTP, PCR amplification of pBR322 fragments yielded DNA with 98.6% dZ incorporation by LC-MS, used to test 147 restriction enzymes. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944874/)
+6. <a id="ref-6"></a>Danchin & Fang 2016, Microbial Biotechnology. “Unknown unknowns: essential genes in quest for function.” This perspective on unassigned essential genes of the minimal *Mycoplasma mycoides* JCVI-syn3.0 noted that *Escherichia coli* had thymine replaced by 5-chlorouracil and four noncanonical nucleotides polymerized *in vivo*. [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4993169/)
+7. <a id="ref-7"></a>Cristofalo et al. 2019, Biophysical Journal. “Nanomechanics of Diaminopurine-Substituted DNA.” Replacing adenine with Z (2,6-diaminopurine) raised the melting temperature and bending stiffness of DNA in vitro, although it also favored conformations other than the usual B-form helix. [Link](https://doi.org/10.1016/j.bpj.2019.01.027)
+8. <a id="ref-8"></a>Rae 1973, Proceedings of the National Academy of Sciences. “5-Hydroxymethyluracil in the DNA of a Dinoflagellate.” DNA of the dinoflagellate *Gyrodinium cohnii*, with hmU replacing about 37% of thymine, melted as though its G+C content were 35.6% rather than the actual 41.3%. [Link](https://doi.org/10.1073/pnas.70.4.1141)
+9. <a id="ref-9"></a>Karpen and DeHaseth 2015, Biomolecules. “Base Flipping in Open Complex Formation at Bacterial Promoters.” In reviewed studies of bacterial promoter opening, the −11 adenine of the nontemplate strand flipped into a hydrophobic pocket, stacking against a tyrosine of the σ70 subunit. [Link](https://doi.org/10.3390/biom5020668)
+10. <a id="ref-10"></a>Sokolova et al. 2017, Nucleic Acids Research. “A non-canonical multisubunit RNA polymerase encoded by the AR9 phage recognizes the template strand of its uracil-containing promoters.” In vitro, an RNA polymerase of phage AR9, whose DNA contains uracil, recognized the template strand of late promoters and required uracil rather than thymine at conserved positions. [Link](https://doi.org/10.1093/nar/gkx264)
 
 ## Data Sources & Public Accessions
 
@@ -112,84 +134,68 @@ Public sequence data were searched to determine how widespread the phage and its
 
 Two Tn5 libraries of one wastewater sample, holding the phage’s closed genome
 
-- [PRJEB87631](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB87631)
-- [ERR14847235](https://www.ebi.ac.uk/ena/browser/view/ERR14847235)
-- [ERR14847233](https://www.ebi.ac.uk/ena/browser/view/ERR14847233)
+**Accessions:** [`PRJEB87631`](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB87631) · [`ERR14847235`](https://www.ebi.ac.uk/ena/browser/view/ERR14847235) · [`ERR14847233`](https://www.ebi.ac.uk/ena/browser/view/ERR14847233)
 
 ### Kampala wastewater libraries
 
 Two Tn5 libraries of Kampala wastewater from a second laboratory
 
-- [PRJNA1091428](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1091428)
-- [SRR28434172](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28434172)
-- [SRR28434171](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28434171)
+**Accessions:** [`PRJNA1091428`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1091428) · [`SRR28434172`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28434172) · [`SRR28434171`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28434171)
 
 ### Indian wastewater and Philippine creek libraries
 
 Tn5 libraries of 12 Indian samples, a second Indian study, and one Philippine sample
 
-- [PRJNA1415085](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1415085)
-- [PRJEB81436](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB81436)
-- [SRR26638712](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26638712)
+**Accessions:** [`PRJNA1415085`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1415085) · [`PRJEB81436`](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB81436) · [`SRR26638712`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR26638712)
 
 ### Libraries without Tn5
 
 Two libraries not cut by Tn5, one of which could test only the Z pattern, and two sister libraries that supplied a T reference
 
-- [ERR12949664](https://www.ebi.ac.uk/ena/browser/view/ERR12949664)
-- [PRJEB111150](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB111150)
-- [ERR16981134](https://www.ebi.ac.uk/ena/browser/view/ERR16981134)
-- [ERR16981118](https://www.ebi.ac.uk/ena/browser/view/ERR16981118)
-- [ERR16981121](https://www.ebi.ac.uk/ena/browser/view/ERR16981121)
+**Accessions:** [`ERR12949664`](https://www.ebi.ac.uk/ena/browser/view/ERR12949664) · [`PRJEB111150`](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB111150) · [`ERR16981134`](https://www.ebi.ac.uk/ena/browser/view/ERR16981134) · [`ERR16981118`](https://www.ebi.ac.uk/ena/browser/view/ERR16981118) · [`ERR16981121`](https://www.ebi.ac.uk/ena/browser/view/ERR16981121)
 
 ### Reference phage libraries
 
 *Bacillus* phages Adastra and SPO1 (hmU), a soil relative of Adastra, cultured *Acinetobacter* phages with Z, and an Indian sample with PurZ-encoding contigs
 
-- [SRR28968994](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28968994)
-- [PRJNA932315](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA932315)
-- [SRR23373753](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373753)
-- [SRR23373810](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373810)
-- [SRR23373833](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373833)
-- [SRR32578187](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32578187)
-- [SRR12622056](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12622056)
-- [SRR19546428](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19546428)
-- [SRR37020607](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37020607)
+**Accessions (9 total):** [`SRR28968994`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28968994) · [`PRJNA932315`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA932315) · [`SRR23373753`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373753) · [`SRR23373810`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373810) · [`SRR23373833`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373833) · [`SRR32578187`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32578187) …
+
+<details>
+<summary>Show all 9 accessions</summary>
+
+[`SRR28968994`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR28968994) · [`PRJNA932315`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA932315) · [`SRR23373753`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373753) · [`SRR23373810`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373810) · [`SRR23373833`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR23373833) · [`SRR32578187`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR32578187) · [`SRR12622056`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR12622056) · [`SRR19546428`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR19546428) · [`SRR37020607`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR37020607)
+
+</details>
 
 ### Second species
 
 Assembly from a Dutch biogas fermenter and sludge digester Tn5 libraries
 
-- [ERR14964779](https://www.ebi.ac.uk/ena/browser/view/ERR14964779)
-- [SRR11235434](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11235434)
+**Accessions:** [`ERR14964779`](https://www.ebi.ac.uk/ena/browser/view/ERR14964779) · [`SRR11235434`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR11235434)
 
 ### Phage chimera sequencing run
 
 Tn5 library holding a contig that joins a Z phage to a second phage
 
-- [SRR25891146](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25891146)
+**Accessions:** [`SRR25891146`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR25891146)
 
 ### Sri Lankan sewage nanopore run
 
 Nanopore reads of sewage in which misreading rates at A and T were compared
 
-- [SRR31851543](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31851543)
+**Accessions:** [`SRR31851543`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR31851543)
 
 ### Algal Tn5 libraries
 
 Tn5 libraries of one algal study, among them the dinoflagellate *Amphidinium carterae*
 
-- [SRP228315](https://www.ncbi.nlm.nih.gov/sra/?term=SRP228315)
-- [SRR14100002](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14100002)
+**Accessions:** [`SRP228315`](https://www.ncbi.nlm.nih.gov/sra/?term=SRP228315) · [`SRR14100002`](https://www.ncbi.nlm.nih.gov/sra/?term=SRR14100002)
 
 ### Protein Data Bank
 
 Known structures compared with models of the synthase and dUTPase-like enzyme
 
-- [5JNH](https://www.rcsb.org/structure/5JNH)
-- [5B6E](https://www.rcsb.org/structure/5B6E)
-- [6AUJ](https://www.rcsb.org/structure/6AUJ)
-- [1W2Y](https://www.rcsb.org/structure/1W2Y)
+**Accessions:** [`5JNH`](https://www.rcsb.org/structure/5JNH) · [`5B6E`](https://www.rcsb.org/structure/5B6E) · [`6AUJ`](https://www.rcsb.org/structure/6AUJ) · [`1W2Y`](https://www.rcsb.org/structure/1W2Y)
 
 ### Acknowledgment
 
@@ -197,12 +203,15 @@ For the Joint Genome Institute data used here: these sequence data were produced
 
 ## Related Conjectures
 
-- [#28 — A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine](../../01-genetic-codes/c028/README.md) *(Chapter I: New nucleotides and genetic codes)*
-- [#280 — Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense](../../01-genetic-codes/c280/README.md) *(Chapter I: New nucleotides and genetic codes)*
-- [#255 — Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA](../../01-genetic-codes/c255/README.md) *(Chapter I: New nucleotides and genetic codes)*
-- [#221 — Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages](../../01-genetic-codes/c221/README.md) *(Chapter I: New nucleotides and genetic codes)*
+- [#28 — A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine](../../01-genetic-codes/c028/README.md) ([中文版](../../01-genetic-codes/c028/README.zh.md)) *(Chapter I: New nucleotides and genetic codes)*
+- [#280 — Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense](../../01-genetic-codes/c280/README.md) ([中文版](../../01-genetic-codes/c280/README.zh.md)) *(Chapter I: New nucleotides and genetic codes)*
+- [#255 — Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA](../../01-genetic-codes/c255/README.md) ([中文版](../../01-genetic-codes/c255/README.zh.md)) *(Chapter I: New nucleotides and genetic codes)*
+- [#221 — Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages](../../01-genetic-codes/c221/README.md) ([中文版](../../01-genetic-codes/c221/README.zh.md)) *(Chapter I: New nucleotides and genetic codes)*
 
 ## Local Assets (SHA-256 Verified)
+
+<details>
+<summary><strong>View all 4 verified figure/asset files</strong></summary>
 
 | File | Kind | Size | SHA-256 |
 |---|---|---:|---|
@@ -210,6 +219,8 @@ For the Joint Genome Institute data used here: these sequence data were produced
 | [`figures/ev-cuts-chart.svg`](./figures/ev-cuts-chart.svg) | `evidence_figure` | 18.3 KB | `dfdee98caa0c4ed6…` |
 | [`figures/ev-operon-chart.svg`](./figures/ev-operon-chart.svg) | `evidence_figure` | 23.2 KB | `d1ec4681a44a5d98…` |
 | [`share.png`](./share.png) | `share_card` | 40.8 KB | `784def9a5445fa19…` |
+
+</details>
 
 ## Citation
 
